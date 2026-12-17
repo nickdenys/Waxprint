@@ -14,6 +14,14 @@ Personal iPhone app that identifies the exact Discogs release of a vinyl record.
 
 The orb is Linux and has no Xcode. Build, test, and archive on the Mac satellite (`mac_sidecar`, image `macos-27`). Ask Nick before registering a bundle ID or uploading a TestFlight build.
 
+Run the tests with:
+
+```sh
+xcodebuild test -project Waxprint.xcodeproj -scheme Waxprint -destination 'platform=iOS Simulator,name=iPhone 17' CODE_SIGNING_ALLOWED=NO
+```
+
+The project uses folder-synced groups, so new files in `Waxprint/` and `WaxprintTests/` join their target without editing `project.pbxproj`.
+
 ## Docs
 
 Keep `docs/backlog.md` current: tick items and update each slice's status line as work lands.
