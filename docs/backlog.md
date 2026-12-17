@@ -1,0 +1,113 @@
+# Waxprint backlog
+
+The app gets built in five slices. Each one ends with something Nick can use on his iPhone through TestFlight, and each has a test with real records that decides when it's done. **Every slice is measured against the 20 test records below, picked from Nick's own Discogs collection.** Nick confirmed that each entry is the exact pressing he owns.
+
+The order follows the [design](design.md). The barcode path comes first because it's the simplest whole flow. Voice comes after taps work, so voice bugs and narrowing bugs never show up at the same time. Starting without a barcode comes last, because it reuses everything before it and adds the most Discogs requests. The targets come from the [PRD](prd.md).
+
+## Setup comes before slice 1
+
+Status: Todo
+
+Nick's part:
+
+- [ ] Claim the Max API credits (claude.ai → Settings → Billing → API credits), link a Console organization, and create an API key
+- [ ] Create a Discogs personal access token (Discogs settings → Developers)
+- [x] Pick 20 test records, 10 with a barcode and 10 without (picked from the collection; see the table below)
+- [x] Confirm each test record's collection entry is the exact pressing you own, and that you have all 20 at hand
+- [ ] Add the app as "Waxprint" at App Store Connect → Apps → New App, once its bundle ID is registered
+
+Build side:
+
+- [ ] Create the Xcode project `Waxprint` (SwiftUI, iOS 27, no third-party packages) and register the bundle ID
+- [ ] Upload a first empty build to TestFlight and install it on Nick's iPhone
+- [ ] Write a script that downloads the 20 test releases (and their masters' version lists) from Discogs into the repo, for the tests
+
+## The test records are the hardest albums in Nick's collection
+
+All 20 come from albums with 100 to 778 vinyl versions on Discogs, which is where picking the exact pressing takes longest. The barcoded ones cover new reissues, colored vinyl, and pressings from Russia and Japan. Some barcodes match up to 12 releases. The ones without a barcode are 1960s to 1980s pressings from the UK, US, the Netherlands, Germany, and Japan, which is where runout codes and pressing plants decide the answer.
+
+| # | Record | Release | Vinyl versions | Why it's a good test |
+| --- | --- | --- | --- | --- |
+| 1 | The Beatles – Sgt. Pepper's (2021) | [22397635](https://www.discogs.com/release/22397635) | 778 | Barcode matches 12 releases |
+| 2 | The Beatles – Abbey Road (2019) | [14186441](https://www.discogs.com/release/14186441) | 614 | Barcode matches 7 releases |
+| 3 | The Beatles – The Beatles (2018) | [12770560](https://www.discogs.com/release/12770560) | 607 | Barcode matches 2; 20 runout entries |
+| 4 | Pink Floyd – Wish You Were Here (2016) | [25885156](https://www.discogs.com/release/25885156) | 493 | Barcode matches 10; 42 runout entries |
+| 5 | Black Sabbath – Paranoid (2024) | [30448664](https://www.discogs.com/release/30448664) | 320 | Red with black splatter; barcode matches 1 |
+| 6 | The Rolling Stones – Beggars Banquet (2023) | [26830400](https://www.discogs.com/release/26830400) | 294 | Multicolored vinyl; barcode matches 2 |
+| 7 | The Doors – Strange Days (2012) | [3738125](https://www.discogs.com/release/3738125) | 206 | Barcode matches 2 |
+| 8 | John Coltrane – A Love Supreme (2017) | [10136969](https://www.discogs.com/release/10136969) | 178 | Russian pressing; barcode matches 1 |
+| 9 | John Williams – Star Wars (2026) | [35764129](https://www.discogs.com/release/35764129) | 100 | Japanese, blue translucent; barcode matches 2 |
+| 10 | David Bowie – Station To Station (2021) | [17031126](https://www.discogs.com/release/17031126) | 100 | White vinyl; barcode matches 2 |
+| 11 | The Beatles – A Hard Day's Night (UK 1964) | [649306](https://www.discogs.com/release/649306) | 597 | No barcode; 34 runout entries |
+| 12 | The Beatles – Revolver (NL 1966) | [16062221](https://www.discogs.com/release/16062221) | 587 | No barcode; Dutch pressing, no plant listed |
+| 13 | The Beatles – Help! (UK 1965) | [9131502](https://www.discogs.com/release/9131502) | 486 | No barcode; only 2 runout entries |
+| 14 | The Beatles – Magical Mystery Tour (US 1967) | [3352599](https://www.discogs.com/release/3352599) | 337 | No barcode; Scranton plant; 38 runout entries |
+| 15 | The Rolling Stones – Let It Bleed (US 1969) | [4730551](https://www.discogs.com/release/4730551) | 311 | No barcode; Shelley plant |
+| 16 | Carole King – Tapestry (DE 1971) | [387851](https://www.discogs.com/release/387851) | 276 | No barcode; German pressing |
+| 17 | David Bowie – Ziggy Stardust (UK 1980) | [5377358](https://www.discogs.com/release/5377358) | 244 | No barcode; UK reissue |
+| 18 | Dire Straits – Making Movies (NL 1980) | [945645](https://www.discogs.com/release/945645) | 168 | No barcode; 26 runout entries |
+| 19 | Eric Clapton – 461 Ocean Boulevard (JP 1980) | [5749729](https://www.discogs.com/release/5749729) | 173 | No barcode; Japanese pressing |
+| 20 | Rush – 2112 (US 1976) | [13580485](https://www.discogs.com/release/13580485) | 139 | No barcode; Terre Haute plant |
+
+## Slice 1: Scan a barcode and see the matching releases
+
+Status: Todo
+
+- [ ] Settings screen for the Discogs token and Anthropic API key, stored in the Keychain
+- [ ] Discogs client: the token header, a fixed `User-Agent`, and the throttle that stays under 50 requests a minute
+- [ ] Look up the username with `GET /oauth/identity` and save it
+- [ ] Barcode scanner (VisionKit, EAN-13 and UPC-A)
+- [ ] Search by barcode, limited to vinyl releases
+- [ ] Candidate list: cover thumbnail, title, country, year, label and catalog number, format
+- [ ] Tapping a candidate opens it in the Discogs app
+
+**Done when** scanning each of the 10 barcoded test records shows a list that contains the correct release.
+
+## Slice 2: Narrow down to one release with taps
+
+Status: Todo
+
+- [ ] Narrowing engine: the candidate list, how each detail splits it, and the record of which answers kept each release
+- [ ] Load full release details once 30 or fewer candidates are left, cached on disk
+- [ ] Claude client using structured outputs: next question, and which candidates an answer fits
+- [ ] Question screen: big answer buttons, a text field, and "I can't tell" / "skip"
+- [ ] Result screen with the evidence, plus the side-by-side comparison when the list stops shrinking
+- [ ] Unit tests for the engine on the saved test data, with recorded Claude replies
+
+**Done when** all 10 barcoded test records end on the correct release, none ends on a wrong single release, and the app needs 5 questions or fewer on average.
+
+## Slice 3: Answer by voice
+
+Status: Todo
+
+- [ ] Speak each question aloud
+- [ ] Listen automatically after the question, in English, and stop when Nick stops talking
+- [ ] Prime recognition with the words in the remaining candidates' runouts
+- [ ] Runout matcher: normalize the transcript, score it against each candidate's runouts, ask Claude when two are close
+- [ ] Ask about the single differing character when the matcher still can't decide
+- [ ] Unit tests for the matcher with real transcripts Nick records while reading the test runouts
+
+**Done when** Nick identifies the 10 barcoded test records without touching the phone after the scan, in under 1 minute on average.
+
+## Slice 4: Add the record to the collection
+
+Status: Todo
+
+- [ ] Load folders and custom fields once per launch
+- [ ] Duplicate warning when the release is already in the collection
+- [ ] Add to the chosen folder, then set media condition, sleeve condition, and notes
+- [ ] Retry a single failed field without adding the release twice
+- [ ] Remember the last folder; accept condition by voice ("very good plus")
+
+**Done when** 3 test records show up in the Discogs app in the right folder with the right condition and notes, each added in under 15 seconds after the match.
+
+## Slice 5: Start without a barcode
+
+Status: Todo
+
+- [ ] Start from a catalog number, spoken or typed
+- [ ] Start from artist and title: find the master and list its vinyl versions
+- [ ] Ask about country, label, catalog number, and year before loading any full details
+- [ ] Engine tests on the 10 no-barcode test records
+
+**Done when** the full 20-record test passes: at least 19 correct, no wrong single match, 5 questions or fewer on average, and under 1 minute on average.

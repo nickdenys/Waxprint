@@ -1,0 +1,19 @@
+# Waxprint
+
+Personal iPhone app that identifies the exact Discogs release of a vinyl record. Read `docs/prd.md`, `docs/design.md`, and `docs/backlog.md` before changing behavior; the design's ADRs are binding unless Nick changes them.
+
+## Rules
+
+- SwiftUI, iOS 27 minimum, no third-party packages, no server.
+- The narrowing engine is plain Swift and owns the candidate list. Claude only words questions and interprets answers; it never removes a release on its own (ADR 3).
+- Stay under 50 Discogs requests per rolling minute and cache release details on disk (ADR 4).
+- Never commit or paste secrets. The Discogs token and Anthropic API key are Amp secrets (`DISCOGS_TOKEN`, `ANTHROPIC_API_KEY`) in development and live in the Keychain in the app.
+- Tests run against saved Discogs data for the 20 test records in `docs/backlog.md`, with recorded Claude replies.
+
+## Building
+
+The orb is Linux and has no Xcode. Build, test, and archive on the Mac satellite (`mac_sidecar`, image `macos-27`). Ask Nick before registering a bundle ID or uploading a TestFlight build.
+
+## Docs
+
+Keep `docs/backlog.md` current: tick items and update each slice's status line as work lands.
