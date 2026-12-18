@@ -51,14 +51,14 @@ All 20 come from albums with 100 to 778 vinyl versions on Discogs, which is wher
 
 ## Slice 1: Scan a barcode and see the matching releases
 
-Status: Todo
+Status: Doing. Everything is built. Searching the live API with the app's client lists the right release for all 10 barcoded test records. The unticked items are built but not yet tried in the running app. The scanner needs a real iPhone, because the simulator has no camera.
 
 - [ ] Settings screen for the Discogs token and Anthropic API key, stored in the Keychain
-- [ ] Discogs client: the token header, a fixed `User-Agent`, and the throttle that stays under 50 requests a minute
-- [ ] Look up the username with `GET /oauth/identity` and save it
+- [x] Discogs client: the token header, a fixed `User-Agent`, and the throttle that stays under 50 requests a minute
+- [x] Look up the username with `GET /oauth/identity` and save it
 - [ ] Barcode scanner (VisionKit, EAN-13 and UPC-A)
-- [ ] Search by barcode, limited to vinyl releases
-- [ ] Candidate list: cover thumbnail, title, country, year, label and catalog number, format
+- [x] Search by barcode, limited to vinyl releases
+- [x] Candidate list: cover thumbnail, title, country, year, label and catalog number, format
 - [ ] Tapping a candidate opens it in the Discogs app
 
 **Done when** scanning each of the 10 barcoded test records shows a list that contains the correct release.

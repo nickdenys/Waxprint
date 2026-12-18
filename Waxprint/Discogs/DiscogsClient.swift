@@ -1,0 +1,76 @@
+import Foundation
+
+enum DiscogsError: LocalizedError {
+    case missingToken
+    case unauthorized
+    case http(Int)
+
+    var errorDescription: String? {
+        switch self {
+        case .missingToken: "Add your Discogs token in Settings."
+        case .unauthorized: "Discogs rejected the token. Check it in Settings."
+        case .http(let status): "Discogs returned an error (\(status))."
+        }
+    }
+}
+
+/// Talks to the Discogs API with Nick's personal token (ADR 2), throttled under
+/// 50 requests per rolling minute (ADR 4).
+actor DiscogsClient {
+    static let userAgent = "Waxprint/0.1 +https://github.com/nickdenys/Waxprint"
+    private static let baseURL = URL(string: "https://api.discogs.com")!
+
+    private let token: String
+    private let session: URLSession
+    private var limiter = RateLimiter()
+
+    init(token: String, session: URLSession = .shared) {
+        self.token = token
+        self.session = session
+    }
+
+    func identity() async throws -> DiscogsIdentity {
+        try await get("oauth/identity")
+    }
+
+    /// Vinyl releases whose barcode matches the scanned one.
+    func releases(barcode: String) async throws -> [SearchResult] {
+        let page: SearchPage = try await get("database/search", query: [
+            URLQueryItem(name: "barcode", value: barcode),
+            URLQueryItem(name: "type", value: "release"),
+            URLQueryItem(name: "format", value: "Vinyl"),
+            URLQueryItem(name: "per_page", value: "100"),
+        ])
+        return page.results
+    }
+
+    private func get<T: Decodable>(_ path: String, query: [URLQueryItem] = []) async throws -> T {
+        var url = Self.baseURL.appending(path: path)
+        if !query.isEmpty { url.append(queryItems: query) }
+        var request = URLRequest(url: url)
+        request.setValue("Discogs token=\(token)", forHTTPHeaderField: "Authorization")
+        request.setValue(Self.userAgent, forHTTPHeaderField: "User-Agent")
+
+        for _ in 0..<5 {
+            let wait = limiter.delay(at: .now)
+            if wait > 0 { try await Task.sleep(for: .seconds(wait)) }
+            limiter.recordRequest(at: .now)
+
+            let (data, response) = try await session.data(for: request)
+            let http = response as! HTTPURLResponse
+            let remaining = http.value(forHTTPHeaderField: "X-Discogs-Ratelimit-Remaining").flatMap { Int($0) }
+            switch http.statusCode {
+            case 200..<300:
+                limiter.recordResponse(remaining: remaining)
+                return try JSONDecoder().decode(T.self, from: data)
+            case 429:
+                limiter.recordResponse(remaining: 0)
+            case 401, 403:
+                throw DiscogsError.unauthorized
+            default:
+                throw DiscogsError.http(http.statusCode)
+            }
+        }
+        throw DiscogsError.http(429)
+    }
+}
