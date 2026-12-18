@@ -79,14 +79,14 @@ Status: Doing. The engine and screens work without Claude, using questions the a
 
 ## Slice 3: Answer by voice
 
-Status: Todo
+Status: Doing. Everything except Claude's part is built, but voice is untested: the simulator has no microphone or speech model, so listening needs Nick's iPhone. On the saved data, 198 simulated readings that differ from Discogs' text (started elsewhere on the circle, misheard, or both) never lost the true release, and 142 removed at least one other release. A runout question also takes a typed runout. Claude's help for close runouts waits for the Anthropic API key.
 
-- [ ] Speak each question aloud
-- [ ] Listen automatically after the question, in English, and stop when Nick stops talking
-- [ ] Prime recognition with the words in the remaining candidates' runouts
-- [ ] Runout matcher: normalize the transcript, score it against each candidate's runouts, ask Claude when two are close
-- [ ] Ask about the single differing character when the matcher still can't decide
-- [ ] Unit tests for the matcher with real transcripts Nick records while reading the test runouts
+- [x] Speak each question aloud
+- [x] Listen automatically after the question, in English, and stop when Nick stops talking (built, untested on a device: waits 8 s for him to start, ends after a 1.5 s pause, or 3 s on runout questions)
+- [x] Prime recognition with the words in the remaining candidates' runouts
+- [ ] Runout matcher: normalize the transcript, score it against each candidate's runouts, ask Claude when two are close (done except asking Claude; a reading within one character of two releases keeps both)
+- [ ] Ask about the single differing character when the matcher still can't decide (not built: the engine asks yes/no about whole runout words, such as "21", not single characters)
+- [ ] Unit tests for the matcher with real transcripts Nick records while reading the test runouts (tests use simulated transcripts so far)
 
 **Done when** Nick identifies the 10 barcoded test records without touching the phone after the scan, in under 1 minute on average.
 

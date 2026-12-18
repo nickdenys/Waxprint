@@ -254,6 +254,8 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Waxprint;
 				INFOPLIST_KEY_NSCameraUsageDescription = "Waxprint scans the barcode on a record sleeve.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Waxprint listens to your answers, such as the runout you read out loud.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Waxprint turns your spoken answers into text on your iPhone.";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -284,6 +286,8 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Waxprint;
 				INFOPLIST_KEY_NSCameraUsageDescription = "Waxprint scans the barcode on a record sleeve.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Waxprint listens to your answers, such as the runout you read out loud.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Waxprint turns your spoken answers into text on your iPhone.";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;

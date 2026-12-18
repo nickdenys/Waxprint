@@ -79,6 +79,19 @@ nonisolated struct NarrowingEngine: Sendable {
         steps.append(Step(detail: question.detail, answer: answer, removed: removed))
     }
 
+    /// Nick read a runout on `side`. Keeps the candidates it fits (ADR 5);
+    /// returns false and removes no one when it fits nothing clearly. A reading
+    /// given in reply to `question` counts as its answer, so it isn't asked again.
+    mutating func read(_ transcript: String, side: String?, answering question: Question? = nil) -> Bool {
+        guard let fits = RunoutMatcher.match(transcript, side: side, candidates: candidates) else { return false }
+        if let question { asked.insert(question.detail) }
+        let removed = candidates.filter { !fits.contains($0.id) }.map(\.id)
+        candidates.removeAll { removed.contains($0.id) }
+        fruitlessInARow = removed.isEmpty ? fruitlessInARow + 1 : 0
+        steps.append(Step(detail: Detail(kind: .runoutReading, side: side), answer: transcript, removed: removed))
+        return true
+    }
+
     /// "I can't tell": never ask this detail again.
     mutating func skip(_ question: Question) {
         asked.insert(question.detail)

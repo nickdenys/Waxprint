@@ -10,6 +10,9 @@ struct NarrowingView: View {
     @State private var engine: NarrowingEngine
     @State private var loading = true
     @State private var error: String?
+    @State private var voice = Voice()
+    @State private var heard: String?
+    @AppStorage("voiceAnswers") private var voiceOn = true
 
     /// Full details (runouts, plants, colors) load only for this many or fewer (ADR 4).
     static let detailLimit = 30
@@ -26,12 +29,18 @@ struct NarrowingView: View {
             } else if let match = engine.match {
                 ResultView(candidate: match, steps: engine.steps)
             } else if let question = engine.nextQuestion() {
-                QuestionView(question: question, remaining: engine.candidates.count) { answer in
+                QuestionView(question: question, heard: heard) { answer in
                     withAnimation {
                         if let answer { engine.answer(question, with: answer) } else { engine.skip(question) }
                     }
+                } onRunout: { typed in
+                    withAnimation { engine.read(typed, side: question.detail.side, answering: question) }
                 }
                 .id(question)
+                // One turn per step, so a repeated question is spoken again.
+                .task(id: voiceOn ? Turn(question: question, step: engine.steps.count) : nil) {
+                    await converse(voiceOn ? question : nil)
+                }
             } else {
                 ComparisonView(engine: engine)
             }
@@ -41,7 +50,52 @@ struct NarrowingView: View {
         .safeAreaInset(edge: .bottom) {
             if let error { Text(error).font(.footnote).foregroundStyle(.red).padding() }
         }
+        .toolbar {
+            Button(voiceOn ? "Voice on" : "Voice off", systemImage: voiceOn ? "mic.fill" : "mic.slash") {
+                voiceOn.toggle()
+                if !voiceOn { voice.finish() }
+            }
+        }
         .task { await loadDetails() }
+        .onDisappear { voice.finish() }
+    }
+
+    private struct Turn: Hashable {
+        let question: NarrowingEngine.Question
+        let step: Int
+    }
+
+    /// Speaks the question, then listens and answers it from what Nick says.
+    /// The buttons keep working throughout; a tap cancels this turn.
+    private func converse(_ question: NarrowingEngine.Question?) async {
+        heard = nil
+        guard let question else { return }
+        await voice.speak(question.detail.prompt)
+        guard !Task.isCancelled else { return }
+        let side = question.detail.side
+        let vocabulary = RunoutMatcher.vocabulary(side: side, candidates: engine.candidates)
+        // Reading a runout takes longer, with pauses while tilting the record.
+        let pause: Duration = question.detail.kind == .runout ? .seconds(3) : .seconds(1.5)
+        let said: String
+        do {
+            said = try await voice.listen(vocabulary: vocabulary, pause: pause)
+        } catch {
+            guard !Task.isCancelled else { return }
+            heard = (error as? VoiceError)?.localizedDescription ?? "Voice answers aren\u{2019}t available right now. Tap your answers."
+            return
+        }
+        guard !Task.isCancelled, !said.isEmpty else { return }
+        heard = "Heard \u{201C}\(said)\u{201D}"
+        withAnimation {
+            switch SpokenAnswer.parse(said, options: question.options) {
+            case .option(let answer): engine.answer(question, with: answer)
+            case .cantTell: engine.skip(question)
+            case nil:
+                // A whole runout read out loud answers a runout question too.
+                if question.detail.kind == .runout, engine.read(said, side: side, answering: question) { return }
+                heard = "Didn\u{2019}t catch an answer in \u{201C}\(said)\u{201D}. Tap one instead."
+            }
+        }
     }
 
     private func loadDetails() async {
@@ -64,9 +118,15 @@ struct NarrowingView: View {
 
 private struct QuestionView: View {
     let question: NarrowingEngine.Question
-    let remaining: Int
+    /// What voice recognition heard, or why it isn't listening.
+    let heard: String?
     /// The chosen option, or nil for "I can't tell".
     let onAnswer: (String?) -> Void
+    /// A runout Nick typed; returns false when it matches no release.
+    let onRunout: (String) -> Bool
+
+    @State private var typed = ""
+    @State private var noMatch = false
 
     var body: some View {
         VStack(spacing: 24) {
@@ -74,7 +134,24 @@ private struct QuestionView: View {
             Text(question.detail.prompt)
                 .font(.title2.weight(.semibold))
                 .multilineTextAlignment(.center)
+            if let heard {
+                Text(heard).font(.callout).foregroundStyle(.secondary).multilineTextAlignment(.center)
+            }
             Spacer()
+            if question.detail.kind == .runout {
+                VStack(alignment: .leading, spacing: 4) {
+                    TextField(question.detail.side.map { "Or type the side \($0) runout" } ?? "Or type the runout", text: $typed)
+                        .textFieldStyle(.roundedBorder)
+                        .textInputAutocapitalization(.characters)
+                        .autocorrectionDisabled()
+                        .submitLabel(.done)
+                        .onSubmit { noMatch = !onRunout(typed) }
+                    if noMatch {
+                        Text("That doesn\u{2019}t match any release\u{2019}s runout closely enough.")
+                            .font(.footnote).foregroundStyle(.red)
+                    }
+                }
+            }
             VStack(spacing: 12) {
                 ForEach(question.options, id: \.self) { option in
                     Button { onAnswer(option) } label: {

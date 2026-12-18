@@ -6,6 +6,8 @@ nonisolated struct Detail: Hashable, Sendable {
     enum Kind: Int, Comparable, Sendable {
         // Listed in the order the engine prefers when two questions split equally well.
         case country, catalogNumber, label, feature, runout, pressingPlant
+        /// Nick read a whole runout; never asked by the table.
+        case runoutReading
 
         static func < (a: Kind, b: Kind) -> Bool { a.rawValue < b.rawValue }
     }
@@ -34,6 +36,7 @@ nonisolated struct Detail: Hashable, Sendable {
         case .runout:
             if let side { return "Does the side \(side) runout include \u{201C}\(v)\u{201D}?" }
             return "Does either runout include \u{201C}\(v)\u{201D}?"
+        case .runoutReading: return "Read me the \(side.map { "side \($0) " } ?? "")runout."
         }
     }
 
@@ -47,6 +50,7 @@ nonisolated struct Detail: Hashable, Sendable {
         case .label: return "Label \u{201C}\(v)\u{201D}"
         case .feature: return "Shows \u{201C}\(v)\u{201D}"
         case .runout: return "\(side.map { "Side \($0) runout" } ?? "Runout") includes \u{201C}\(v)\u{201D}"
+        case .runoutReading: return side.map { "Side \($0) runout" } ?? "Runout"
         }
     }
 }
@@ -141,7 +145,7 @@ nonisolated enum DetailTable {
     }
 
     /// "Runout side A, variant 1", "B side", "Runout A etched" → the side letter.
-    private static func side(in description: String) -> String? {
+    static func side(in description: String) -> String? {
         let patterns = [#/side\s*([a-h])\b/#, #/\b([a-h])[\s-]*side\b/#, #/runout\s+([a-h])\b/#, #/^([a-h])\b/#]
         for pattern in patterns {
             if let match = description.firstMatch(of: pattern) { return match.1.uppercased() }
