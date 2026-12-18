@@ -188,6 +188,9 @@ private struct ResultView: View {
                         .font(.subheadline).foregroundStyle(.secondary)
                 }
                 Button("Open in Discogs", systemImage: "arrow.up.forward.app") { openURL(candidate.summary.discogsURL) }
+                NavigationLink { AddToCollectionView(candidate: candidate) } label: {
+                    Label("Add to collection", systemImage: "plus.circle")
+                }
             } header: {
                 Text("Match")
             }
@@ -220,6 +223,9 @@ private struct ComparisonView: View {
                         }
                     }
                     .tint(.primary)
+                    NavigationLink { AddToCollectionView(candidate: candidate) } label: {
+                        Label("Add this one to collection", systemImage: "plus.circle")
+                    }
                 }
             } header: {
                 Text("Nothing left to ask tells these apart")

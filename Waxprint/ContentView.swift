@@ -54,7 +54,10 @@ struct ContentView: View {
                         .padding()
                 }
             }
-            .task { await model.loadUsernameIfNeeded() }
+            .task {
+                await model.loadUsernameIfNeeded()
+                await model.loadCollectionIfNeeded()
+            }
         }
     }
 

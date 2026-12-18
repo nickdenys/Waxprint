@@ -21,15 +21,21 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
     /// Speaks `text` and returns when it's done or interrupted.
     func speak(_ text: String) async {
         stopSpeaking()
-        let session = AVAudioSession.sharedInstance()
-        try? session.setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .duckOthers])
-        try? session.setActive(true)
+        Self.activateSession()
         let utterance = AVSpeechUtterance(string: text)
         utterance.voice = AVSpeechSynthesisVoice(language: "en-US")
         await withCheckedContinuation { done in
             speaking = (ObjectIdentifier(utterance), done)
             synthesizer.speak(utterance)
         }
+    }
+
+    /// Speaker output and microphone input. The capture session doesn't set
+    /// this up itself, so listening calls it too.
+    nonisolated static func activateSession() {
+        let session = AVAudioSession.sharedInstance()
+        try? session.setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .duckOthers])
+        try? session.setActive(true)
     }
 
     func stopSpeaking() {
@@ -68,6 +74,7 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         guard await AVCaptureDevice.requestAccess(for: .audio), let microphone = AVCaptureDevice.default(for: .audio) else {
             throw VoiceError.noMicrophone
         }
+        Self.activateSession()
         let transcriber = DictationTranscriber(locale: Locale(identifier: "en_US"), preset: .shortDictation)
         let detector = SpeechDetector(detectionOptions: .init(sensitivityLevel: .medium), reportResults: true)
         let modules: [any SpeechModule] = [transcriber, detector]

@@ -92,13 +92,13 @@ Status: Doing. Everything except Claude's part is built, but voice is untested: 
 
 ## Slice 4: Add the record to the collection
 
-Status: Todo
+Status: Doing. Everything is built. Folders, fields, and the duplicate warning work against Nick's live collection in the simulator (Sgt. Pepper shows "Already in your collection in Pop / Rock"). Adding and setting fields are tested only against a stubbed Discogs, because nothing gets written to the real collection without Nick's OK; whether Discogs accepts the field value as a JSON body is only confirmed by the done test. The done test needs Nick to add 3 records. Saying a condition needs the iPhone's microphone.
 
-- [ ] Load folders and custom fields once per launch
-- [ ] Duplicate warning when the release is already in the collection
-- [ ] Add to the chosen folder, then set media condition, sleeve condition, and notes
-- [ ] Retry a single failed field without adding the release twice
-- [ ] Remember the last folder; accept condition by voice ("very good plus")
+- [x] Load folders and custom fields once per launch
+- [x] Duplicate warning when the release is already in the collection
+- [x] Add to the chosen folder, then set media condition, sleeve condition, and notes (tested against a stub)
+- [x] Retry a single failed field without adding the release twice (also when an add went through but its reply was lost, or Nick left and came back; the copy keeps the folder it actually went to)
+- [x] Remember the last folder; accept condition by voice ("very good plus") (voice untested on a device)
 
 **Done when** 3 test records show up in the Discogs app in the right folder with the right condition and notes, each added in under 15 seconds after the match.
 

@@ -67,3 +67,52 @@ nonisolated struct Release: Decodable, Identifiable, Hashable, Sendable {
 nonisolated struct SearchPage: Decodable, Sendable {
     let results: [SearchResult]
 }
+
+nonisolated struct CollectionFolder: Decodable, Identifiable, Hashable, Sendable {
+    let id: Int
+    let name: String
+    let count: Int
+}
+
+nonisolated struct FoldersPage: Decodable, Sendable {
+    let folders: [CollectionFolder]
+}
+
+/// A notes field on a collection copy: Media Condition and Sleeve Condition
+/// (dropdowns), Notes (textarea), and any custom fields Nick made.
+nonisolated struct CollectionField: Decodable, Identifiable, Hashable, Sendable {
+    let id: Int
+    let name: String
+    let type: String
+    let position: Int
+    let options: [String]?
+
+    var isDropdown: Bool { type == "dropdown" }
+}
+
+nonisolated struct FieldsPage: Decodable, Sendable {
+    let fields: [CollectionField]
+}
+
+/// One copy of a release in Nick's collection.
+nonisolated struct CollectionInstance: Decodable, Hashable, Sendable {
+    let id: Int
+    let folderID: Int
+
+    enum CodingKeys: String, CodingKey {
+        case id = "instance_id"
+        case folderID = "folder_id"
+    }
+}
+
+nonisolated struct InstancesPage: Decodable, Sendable {
+    let releases: [CollectionInstance]
+}
+
+nonisolated struct AddedInstance: Decodable, Sendable {
+    let instanceID: Int
+
+    enum CodingKeys: String, CodingKey {
+        case instanceID = "instance_id"
+    }
+}

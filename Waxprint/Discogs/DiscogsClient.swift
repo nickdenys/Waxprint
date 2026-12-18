@@ -61,14 +61,48 @@ actor DiscogsClient {
 
     private static let releaseCache = URL.cachesDirectory.appending(path: "releases")
 
+    // MARK: Collection (ADR 6)
+
+    func folders(user: String) async throws -> [CollectionFolder] {
+        let page: FoldersPage = try await get("users/\(user)/collection/folders")
+        return page.folders
+    }
+
+    func fields(user: String) async throws -> [CollectionField] {
+        let page: FieldsPage = try await get("users/\(user)/collection/fields")
+        return page.fields.sorted { $0.position < $1.position }
+    }
+
+    /// Nick's copies of this release already in his collection.
+    func instances(user: String, releaseID: Int) async throws -> [CollectionInstance] {
+        let page: InstancesPage = try await get("users/\(user)/collection/releases/\(releaseID)")
+        return page.releases
+    }
+
+    /// Adds a copy to a folder and returns its instance ID.
+    func add(user: String, folderID: Int, releaseID: Int) async throws -> Int {
+        let data = try await getData("users/\(user)/collection/folders/\(folderID)/releases/\(releaseID)", method: "POST")
+        return try JSONDecoder().decode(AddedInstance.self, from: data).instanceID
+    }
+
+    func setField(user: String, folderID: Int, releaseID: Int, instanceID: Int, fieldID: Int, value: String) async throws {
+        let path = "users/\(user)/collection/folders/\(folderID)/releases/\(releaseID)/instances/\(instanceID)/fields/\(fieldID)"
+        _ = try await getData(path, method: "POST", body: try JSONEncoder().encode(["value": value]))
+    }
+
     private func get<T: Decodable>(_ path: String, query: [URLQueryItem] = []) async throws -> T {
         try JSONDecoder().decode(T.self, from: await getData(path, query: query))
     }
 
-    private func getData(_ path: String, query: [URLQueryItem] = []) async throws -> Data {
+    private func getData(_ path: String, query: [URLQueryItem] = [], method: String = "GET", body: Data? = nil) async throws -> Data {
         var url = Self.baseURL.appending(path: path)
         if !query.isEmpty { url.append(queryItems: query) }
         var request = URLRequest(url: url)
+        request.httpMethod = method
+        if let body {
+            request.httpBody = body
+            request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        }
         request.setValue("Discogs token=\(token)", forHTTPHeaderField: "Authorization")
         request.setValue(Self.userAgent, forHTTPHeaderField: "User-Agent")
 

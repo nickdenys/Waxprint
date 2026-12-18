@@ -114,3 +114,26 @@ struct SpokenAnswerTests {
         #expect(SpokenAnswer.parse("Let me tell us… it's UK", options: ["UK", "US"]) == nil)
     }
 }
+
+struct ConditionGradeTests {
+    static let media = ["Mint (M)", "Near Mint (NM or M-)", "Very Good Plus (VG+)", "Very Good (VG)", "Good Plus (G+)", "Good (G)", "Fair (F)", "Poor (P)"]
+
+    @Test func spokenGradesPickTheLongestName() {
+        #expect(SpokenAnswer.grade("very good plus", options: Self.media) == "Very Good Plus (VG+)")
+        #expect(SpokenAnswer.grade("V G plus", options: Self.media) == "Very Good Plus (VG+)")
+        #expect(SpokenAnswer.grade("VG+", options: Self.media) == "Very Good Plus (VG+)")
+        #expect(SpokenAnswer.grade("it's near mint", options: Self.media) == "Near Mint (NM or M-)")
+        #expect(SpokenAnswer.grade("M minus", options: Self.media) == "Near Mint (NM or M-)")
+        #expect(SpokenAnswer.grade("Mint", options: Self.media) == "Mint (M)")
+        #expect(SpokenAnswer.grade("good", options: Self.media) == "Good (G)")
+        #expect(SpokenAnswer.grade("generic", options: ["Generic", "No Cover"] + Self.media) == "Generic")
+        #expect(SpokenAnswer.grade("purple", options: Self.media) == nil)
+        #expect(SpokenAnswer.grade("mint minus", options: Self.media) == "Near Mint (NM or M-)")
+        #expect(SpokenAnswer.grade("M-", options: Self.media) == "Near Mint (NM or M-)")
+        #expect(SpokenAnswer.grade("near-mint", options: Self.media) == "Near Mint (NM or M-)")
+        #expect(SpokenAnswer.grade("G plus", options: Self.media) == "Good Plus (G+)")
+        // Two grades named: no answer rather than a guess.
+        #expect(SpokenAnswer.grade("VG, sleeve G plus", options: Self.media) == nil)
+        #expect(SpokenAnswer.grade("not VG plus, just VG", options: Self.media) == nil)
+    }
+}
