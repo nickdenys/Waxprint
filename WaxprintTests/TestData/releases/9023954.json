@@ -1,0 +1,25 @@
+{
+  "id": 9023954,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [],
+  "companies": []
+}

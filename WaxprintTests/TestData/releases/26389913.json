@@ -1,0 +1,78 @@
+{
+  "id": 26389913,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Gatefold, Jacksonville Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Pressing Plant ID",
+      "value": "0",
+      "description": "Runouts"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP/BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1 2835 A9 #3 2 MASTERED BY CAPITOL 0",
+      "description": "Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835 F50 #5 MASTERED BY CAPITOL KI 0",
+      "description": "Runout B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Capitol Industries-EMI, Inc.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "EMI",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Jacksonville",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 12727605,
+  "title": "The Rise And The Fall Of Ziggy Stardust And The Spiders From Mars",
+  "country": null,
+  "year": 0,
+  "labels": [
+    {
+      "name": "RCA Victor",
+      "catno": "LSP-4702"
+    },
+    {
+      "name": "RCA International",
+      "catno": "NL-13843"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Gatefold Sleeve"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "STEMRA"
+    },
+    {
+      "type": "Other",
+      "value": "5/LSP4702",
+      "description": "On sleeve"
+    }
+  ],
+  "companies": []
+}

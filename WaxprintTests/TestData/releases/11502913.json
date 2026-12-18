@@ -1,0 +1,60 @@
+{
+  "id": 11502913,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9363",
+      "description": "A Side Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9364",
+      "description": "B Side Label"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Sterling Sound",
+      "entity_type_name": "Mastered At"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Terre Haute",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Nanker Phelge Music Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "London Records, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Gideon Music, Inc.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

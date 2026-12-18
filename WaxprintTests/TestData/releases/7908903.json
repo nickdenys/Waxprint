@@ -1,0 +1,90 @@
+{
+  "id": 7908903,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Green Label, Jacksonville, Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Pressing Plant ID",
+      "value": "O or 0",
+      "description": "Runouts"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP",
+      "description": "Side A tracks"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI",
+      "description": "Side B tracks"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Label side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL 1-2835 B14   O",
+      "description": "Var. 1: Side A runout "
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMA(T)L-2-2835-A11  O",
+      "description": "Var. 1: Side B runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL 1-2835 A15 O",
+      "description": "Var. 2: Side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL 2-2835 B12#2 O",
+      "description": "Var. 2: Side B runout"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Jacksonville",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

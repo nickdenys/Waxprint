@@ -1,0 +1,112 @@
+{
+  "id": 22877231,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Club Edition",
+        "Stereo"
+      ],
+      "text": "Pitman Pressing, Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Price Code",
+      "value": "0698",
+      "description": "On Spine"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "P",
+      "description": "Runouts"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP"
+    },
+    {
+      "type": "Other",
+      "value": "CRC",
+      "description": "Printed on Back Bottom Right Hand Corner"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A",
+      "description": "Side A Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B",
+      "description": "Side B Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A-1D COLUMBIA NY P 0",
+      "description": "Side A Runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B-12 0 MASTERDISK HW P      ",
+      "description": "Side B Runout"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Columbia House",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "PolyGram Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "PolyGram Records, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "PolyGram Records, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Recorded At"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Mixed At"
+    },
+    {
+      "name": "Core Music Publishing",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Pitman",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Customatrix",
+      "entity_type_name": "Mastered At"
+    },
+    {
+      "name": "Columbia Mastering",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

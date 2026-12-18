@@ -1,0 +1,120 @@
+{
+  "id": 5377358,
+  "title": "The Rise And Fall Of Ziggy Stardust And The Spiders From Mars",
+  "country": "UK",
+  "year": 1980,
+  "labels": [
+    {
+      "name": "RCA International",
+      "catno": "INTS 5063"
+    },
+    {
+      "name": "RCA International",
+      "catno": "NL 13843"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Price Code",
+      "value": "YY",
+      "description": "Boxed"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B",
+      "description": "Label side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BILBO TA1PE INTS 5063 - A - 1T AIR W",
+      "description": "Runout side A, etched, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 - B 1T BILBO TA1PE W A3A",
+      "description": "Runout side B, etched, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 - A - 1T 'W' AIC BILBO . TA1PE",
+      "description": "Runout side A, etched, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 - B - 1T BILBO . TA1PE 'W' A3 X",
+      "description": "Runout side B, etched, variant 2"
+    }
+  ],
+  "companies": [
+    {
+      "name": "GEM (6)",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "RCA Corporation",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Robert Stace",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Mainman Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chrysalis Music Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Bowie",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Rondor Music (London) Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Trident Studios",
+      "entity_type_name": "Produced At"
+    },
+    {
+      "name": "Tape One",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Main Artery Studio",
+      "entity_type_name": "Designed At"
+    }
+  ],
+  "master_id": 1561
+}

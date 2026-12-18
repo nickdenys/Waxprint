@@ -1,0 +1,103 @@
+{
+  "id": 37489182,
+  "title": "2112",
+  "country": "US",
+  "year": 1979,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Gatefold, PRC, Compton Pressing, 26"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM 1 1079 AS",
+      "description": "Side 1 center label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM 1 1079 BS",
+      "description": "Side 2 center label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A-PRC-R̷-3-1-1-11 W MASTERDISK BK",
+      "description": "Side 1 etched runout (MASTERDISK stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B-PRC-C-1-1-1 MASTERDISK",
+      "description": "Side 2 etched runout (MASTERDISK stamped)"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "26",
+      "description": "On labels"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP"
+    },
+    {
+      "type": "Price Code",
+      "value": "0698",
+      "description": "On spine"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Recorded At"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Mixed At"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "PRC Recording Company, Compton, CA",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "PolyGram Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "PolyGram Records, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Core Music Publishing",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Copyright (c)"
+    }
+  ]
+}

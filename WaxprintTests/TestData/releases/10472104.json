@@ -1,0 +1,93 @@
+{
+  "id": 10472104,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1965,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2",
+      "description": "Runout, side A, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2",
+      "description": "Runout, side B, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.449",
+      "description": "Label, side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.550",
+      "description": "Label, side B"
+    },
+    {
+      "type": "Other",
+      "value": "K/T",
+      "description": "Tax code, side B label, embossed"
+    },
+    {
+      "type": "Rights Society",
+      "value": "NCB"
+    },
+    {
+      "type": "Rights Society",
+      "value": "Mecolico"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM"
+    },
+    {
+      "type": "Other",
+      "value": "PCS 3071"
+    },
+    {
+      "type": "Other",
+      "value": "6509",
+      "description": "Sleeve print date"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Northern Songs",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Lark Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Essex Music",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

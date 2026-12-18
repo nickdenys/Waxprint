@@ -1,0 +1,59 @@
+{
+  "id": 31647821,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 1964,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "Ernest J. Day Sleeve, J Tax Code"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Other",
+      "value": "J",
+      "description": "Embosed UK purchase tax code, side b"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N HP 2",
+      "description": "Stamped side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N 4 AO R",
+      "description": "Stamped side B, “R” crossed out"
+    }
+  ],
+  "companies": [
+    {
+      "name": "E.M.I. Records Limited",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Ernest J. Day & Co. Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Ernest J. Day & Co. Ltd.",
+      "entity_type_name": "Made By"
+    },
+    {
+      "name": "The Parlophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    }
+  ]
+}

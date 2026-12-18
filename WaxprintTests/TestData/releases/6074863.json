@@ -1,0 +1,126 @@
+{
+  "id": 6074863,
+  "title": "Revolver",
+  "country": "Worldwide",
+  "year": 2014,
+  "labels": [
+    {
+      "name": "Apple Records",
+      "catno": "0602537825769"
+    },
+    {
+      "name": "Universal Music Catalogue",
+      "catno": "0602537825769"
+    },
+    {
+      "name": "Parlophone",
+      "catno": "PMC 7009"
+    },
+    {
+      "name": "Parlophone",
+      "catno": "5099963380415"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Mono"
+      ],
+      "text": "180g"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "6 02537 82576 9",
+      "description": "Sticker on shrink, text"
+    },
+    {
+      "type": "Barcode",
+      "value": "602537825769",
+      "description": "Sticker on shrink, scanned"
+    },
+    {
+      "type": "Rights Society",
+      "value": "SDRM BIEM"
+    },
+    {
+      "type": "Label Code",
+      "value": "LC01846"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BD11539-01 A1 G.E. M 6338041",
+      "description": "Runout side A, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "D1 M -1 BD11539-01 B1 6338041",
+      "description": "Runout side B, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BD11539-01 A1 G.E. M 6338041 2=",
+      "description": "Runout side A, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BD11539-01 B1 D1 i...i 6338041 3‖",
+      "description": "Runout side B, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BD11539-01 A1 G.E. V=V M 6338041",
+      "description": "Runout side A, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BD11539-01 D1 V1 i...i 6338041",
+      "description": "Runout side B, variant 3"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Calderstone Productions Limited",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Calderstone Productions Limited",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Universal Music Group",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Apple Corps Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Apple Corps Ltd.",
+      "entity_type_name": "Licensed To"
+    },
+    {
+      "name": "Abbey Road Studios",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Optimal Media GmbH",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Sony/ATV Music Publishing LLC",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Abbey Road Studios",
+      "entity_type_name": "Mastered At"
+    }
+  ]
+}

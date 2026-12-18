@@ -1,0 +1,42 @@
+{
+  "id": 11508438,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "(Side A / Etched) SRM-1-1079-A PRC-R-2 1 1` HW"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "( Side B / Etched) SRM-1-1079-B-PRC-R-2 1 1 HW"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "( Both A & B Stamped) Masterdisk"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

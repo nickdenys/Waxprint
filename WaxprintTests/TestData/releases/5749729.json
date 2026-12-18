@@ -1,0 +1,64 @@
+{
+  "id": 5749729,
+  "title": "461 Ocean Boulevard ",
+  "country": "Japan",
+  "year": 1980,
+  "labels": [
+    {
+      "name": "RSO",
+      "catno": "MWX 4033"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "MW-2098A MWX-4033A A-4-3",
+      "description": "Runout, A Side, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MW-2098B MWX-4033B A-4-4",
+      "description": "Runout, B Side, stamped"
+    },
+    {
+      "type": "Price Code",
+      "value": "¥1,500",
+      "description": "List price"
+    },
+    {
+      "type": "Rights Society",
+      "value": "JASRAC"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Polydor K.K.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Polydor K.K.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Criteria Recording Studios",
+      "entity_type_name": "Recorded At"
+    },
+    {
+      "name": "RSO Records, Inc.",
+      "entity_type_name": "Licensed To"
+    }
+  ],
+  "master_id": 69859
+}

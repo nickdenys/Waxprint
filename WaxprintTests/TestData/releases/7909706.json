@@ -1,0 +1,85 @@
+{
+  "id": 7909706,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Green Label, Winchester Pressing, Mono Text"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Label Side 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-P1 #1  —◁",
+      "description": "Side A runout etching, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-P1 —◁",
+      "description": "Side B runout etching, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-P1 —◁",
+      "description": "Side A runout etching, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-P1  —◁",
+      "description": "Side B runout etching, variant 2"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP",
+      "description": "Side A tracks"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI",
+      "description": "Side B tracks"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Winchester",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

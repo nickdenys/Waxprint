@@ -1,0 +1,91 @@
+{
+  "id": 3541577,
+  "title": "Revolver",
+  "country": "Netherlands",
+  "year": 1966,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 7009"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Misprint",
+        "Mono"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BIEM",
+      "description": "Boxed"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 605",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 606",
+      "description": "Label side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX - 605 - 2  B1 ",
+      "description": "Runout side A, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX - 606 - 2  CVI / I / 81",
+      "description": "Runout side B, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX - 605 - 2 CVI / I / 21",
+      "description": "Runout side A, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX - 606 - 2 CVI / I / 21 ",
+      "description": "Runout side B, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 605 - 2 CVI/2/ 23 /IVC",
+      "description": "Runout side A, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 606 - 2 CVI /m2/ 23 /IVC ",
+      "description": "Runout side B, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 605 - 2 CVI/2/ 42 IVC",
+      "description": "Runout side A, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 606 - 2 CVI /m2/ 01 IVC ",
+      "description": "Runout side B, variant 4"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Habo",
+      "entity_type_name": "Made By"
+    },
+    {
+      "name": "Habo",
+      "entity_type_name": "Printed By"
+    }
+  ]
+}

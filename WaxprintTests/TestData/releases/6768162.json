@@ -1,0 +1,37 @@
+{
+  "id": 6768162,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "A-1 ◁ SRM-1-1079-A-K",
+      "description": "Side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "A-1 ◁ SRM-1-1079-B-K",
+      "description": "Side B"
+    }
+  ],
+  "companies": []
+}

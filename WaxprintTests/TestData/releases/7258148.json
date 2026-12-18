@@ -1,0 +1,147 @@
+{
+  "id": 7258148,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1967,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Los Angeles,Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label Side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Label Side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B4. 1",
+      "description": "Variant 1: Runout Side 1, Etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B-4: CJ 2",
+      "description": "Variant 1: Runout Side 2, Etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "Star ✼",
+      "description": "Variant 1: Runout Both Sides, Stamped "
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B-4 1(sideways) ✲",
+      "description": "Variant 2: Runout Side 1, Etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B-2  1(sideways)   ✲",
+      "description": "Variant 2: Runout Side 2, Etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A-3: 1(sideways) 2 ✼",
+      "description": "Variant 3: Runout Side 1, Etched; AL etched over ST; (sideways 1,✼ is stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B-4: 1(sideways) ✼",
+      "description": "Variant 3: Runout Side 2, Etched; AL etched over ST; (sideways 1,✼ is stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A-1• 1 ✼",
+      "description": "Variant 4: Runout Side 1, Etched; AL etched over ST; (sideways 1,✼ is stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B-2• 1 ✼",
+      "description": "Variant 4: Runout Side 2, Etched; AL etched over ST; (sideways 1,✼ is stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B-4: 1* 2",
+      "description": "Variant 5: Runout Side 1, Etched/stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A-3. 1 *",
+      "description": "Variant 5: Runout Side 2, Etched/stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": " SMAL-1-2835-b-2 1 ✼",
+      "description": "Variant 6: Runout Side 1, Etched; AL etched over ST; (sideways 1,✼ is stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-a-3 2 ✼",
+      "description": "Variant 6: Runout Side 2, Etched; AL etched over ST; (sideways 1,✼ is stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMA(S)L(T)-2-2835-B-4• 1 ✼",
+      "description": "Variant 7: Runout Side 1, Etched; AL etched over ST; (sideways 1,✼ is stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMA(S)L(T)-2-2835-B-2• 1 ✼",
+      "description": "Variant 7: Runout Side 2, Etched; AL etched over ST; (sideways 1,✼ is stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMA(S)L(T)-1-2835-A-3• 1 ✼",
+      "description": "Variant 8: Runout Side 1, Etched; AL etched over ST;  (1 is right-side up, ✼ is stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMA(S)L(T)-2-2835-B-4: 1 ✼ 2",
+      "description": "Variant 8: Runout Side 2, Etched; AL etched over ST; (sideways 1,✼ is stamped)"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records Pressing Plant, Los Angeles",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

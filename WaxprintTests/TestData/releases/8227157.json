@@ -1,0 +1,46 @@
+{
+  "id": 8227157,
+  "title": "The Rise And Fall Of Ziggy Stardust And The Spiders From Mars",
+  "country": "UK",
+  "year": 0,
+  "labels": [
+    {
+      "name": "RCA Victor (2)",
+      "catno": "SF 8287"
+    },
+    {
+      "name": "RCA Victor (2)",
+      "catno": "LSP 4702"
+    },
+    {
+      "name": "RCA Victor (2)",
+      "catno": "LSP-4702"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Unofficial Release"
+      ],
+      "text": "Gray Marbled"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "2SD01-A1",
+      "description": "A-side, variation 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "2SD01-B1",
+      "description": "B-side, variation 1"
+    }
+  ],
+  "companies": []
+}

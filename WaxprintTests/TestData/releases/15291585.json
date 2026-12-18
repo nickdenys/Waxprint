@@ -1,0 +1,41 @@
+{
+  "id": 15291585,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 1964,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "KT Tax Code"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N",
+      "description": "A-side runout, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N",
+      "description": "B-side runout, stamped"
+    },
+    {
+      "type": "Other",
+      "value": "(Tax code Embossed on A-side label): KT"
+    }
+  ],
+  "companies": []
+}

@@ -1,0 +1,85 @@
+{
+  "id": 26397926,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1965,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "KT Tax Code Side 1 Serif Label"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Other",
+      "value": "KT ",
+      "description": "Tax Code, Embossed Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 7 WH",
+      "description": "Stamped, Side A Runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 3 MP",
+      "description": "Stamped, Side B Runout, variant 1"
+    },
+    {
+      "type": "Rights Society",
+      "value": "NCB"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM"
+    },
+    {
+      "type": "Rights Society",
+      "value": "Mecolico"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 5 LD",
+      "description": "Stamped, Side A Runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 18 HO",
+      "description": "Stamped, Side B Runout, variant 2"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Garrod & Lofthouse",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Northern Songs",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Lark Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Essex Music",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": 12975834,
+  "title": "Making Movies",
+  "country": "Netherlands",
+  "year": 1980,
+  "labels": [
+    {
+      "name": "Vertigo",
+      "catno": "6359 034"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Label Code",
+      "value": "LC 1633",
+      "description": "On both sides"
+    },
+    {
+      "type": "Rights Society",
+      "value": "STEMRA",
+      "description": "Boxed on A-side"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 1138 04",
+      "description": "Side A runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 1139 04",
+      "description": "Side B runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 1132 04",
+      "description": "Side A runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 1139 04",
+      "description": "Side B runout, variant 2"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Straitjacket Songs Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Rondor Music (London) Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chappell Music Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Copyright Control",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Phonogram",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonogram Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Phonogram Ltd.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "PRS Baarn",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

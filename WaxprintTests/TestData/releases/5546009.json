@@ -1,0 +1,97 @@
+{
+  "id": 5546009,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1967,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Los Angeles Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL2-2835",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A1",
+      "description": "Variant 1 Runout A etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A3",
+      "description": "Variant 1 Runout B etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A-1   2 ✲",
+      "description": "Variant 2 Runout A etched (2 ✲ stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B-29 1 ✲",
+      "description": "Variant 2 Runout B etched (1✲ stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "✲",
+      "description": "Stamped in runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2-2835-A-3: 1 * ",
+      "description": "Variant 3 Side 1 etched runout with stamped * and 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B-4- 1 *",
+      "description": "Variant 3 Side 2 etched runout with stamped * and 1"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records Pressing Plant, Los Angeles",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

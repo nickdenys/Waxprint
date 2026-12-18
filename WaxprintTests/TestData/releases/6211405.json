@@ -1,0 +1,48 @@
+{
+  "id": 6211405,
+  "title": "Revolver",
+  "country": null,
+  "year": 0,
+  "labels": [
+    {
+      "name": "Odeon (2)",
+      "catno": "BTL 1002"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Unofficial Release",
+        "Mono"
+      ],
+      "text": "Clear/Blue"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "B-R007-AI",
+      "description": "Side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "B-R007-BI",
+      "description": "Side B"
+    },
+    {
+      "type": "Other",
+      "value": "XEX 605",
+      "description": "Label, Side A"
+    },
+    {
+      "type": "Other",
+      "value": "XEX 606",
+      "description": "Label, Side B"
+    }
+  ],
+  "companies": []
+}

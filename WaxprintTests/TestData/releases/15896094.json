@@ -1,0 +1,137 @@
+{
+  "id": 15896094,
+  "title": "Making Movies",
+  "country": "Netherlands",
+  "year": 1980,
+  "labels": [
+    {
+      "name": "Vertigo",
+      "catno": "6359 034"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "STEMRA",
+      "description": "Boxed on A-side"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034.1.",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034.2.",
+      "description": "Side B label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 1147 04",
+      "description": "Variant 1, side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 1141 04",
+      "description": "Variant 1, side B runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 5 670 03 125 ",
+      "description": "Variant 2, side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗ 1980 670 163 06",
+      "description": "Variant 2, side B runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 1132 04",
+      "description": "Variant 3, side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 1134 04",
+      "description": "Variant 3, side B runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 5 670 03 12",
+      "description": "Variant 4, side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗1980 670 164 06",
+      "description": "Variant 4, side B runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 5 670 03 1213",
+      "description": "Variant 5, side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗1980 670 1149 04",
+      "description": "Variant 5, side B runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 5 670 03 1212",
+      "description": "Variant 6, side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗1980 670 1151 04",
+      "description": "Variant 6, side B runout"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Straitjacket Songs Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Rondor Music (London) Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chappell Music Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Copyright Control",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Phonogram",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonogram Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Phonogram Ltd.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "PRS Baarn",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "PRS Baarn",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

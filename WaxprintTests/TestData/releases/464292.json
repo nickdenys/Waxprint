@@ -1,0 +1,96 @@
+{
+  "id": 464292,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1967,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Los Angeles Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "ASCAP",
+      "description": "A1 to A6"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI",
+      "description": "B1 to B5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL1-2835",
+      "description": "Matrix A, on label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL2-2835",
+      "description": "Matrix B, on label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B-2• 1  ✲",
+      "description": "Runout A etched / 1 ✲ stamped variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B-4• 1  ✲",
+      "description": "Runout B etched / 1 ✲ stamped variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B-4• 3 ✲",
+      "description": "Runout A etched / 1 ✲ stamped variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B-4: 2 ✲",
+      "description": "Runout B etched / 1 ✲ stamped variant 2"
+    }
+  ],
+  "companies": [
+    {
+      "name": "NEMS Enterprises Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Los Angeles",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Comet Music Corp.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

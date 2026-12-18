@@ -1,0 +1,109 @@
+{
+  "id": 9283512,
+  "title": "Making Movies",
+  "country": "Netherlands",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Vertigo",
+      "catno": "800 050-1"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Repress"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "042280005014"
+    },
+    {
+      "type": "Price Code",
+      "value": "PG 281"
+    },
+    {
+      "type": "Label Code",
+      "value": "LC1633"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM STEMRA"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034.1",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034.2",
+      "description": "Side B label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 5 670 03 12 28",
+      "description": "Side A runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 Ⓟ1980 670 1624 06",
+      "description": "Side B runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 5 670 03 1222",
+      "description": "Side A runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 Ⓟ1980 670 1617 06",
+      "description": "Side B runout, variant 2"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Rondor Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Straitjacket Songs Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Williamson Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chariscourt Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chappell Music Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Phonogram Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Phonogram Ltd. (London)",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Phonogram",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "PRS Baarn",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

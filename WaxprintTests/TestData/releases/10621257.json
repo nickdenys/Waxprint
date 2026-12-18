@@ -1,0 +1,59 @@
+{
+  "id": 10621257,
+  "title": "Tapestry",
+  "country": "Germany",
+  "year": 0,
+  "labels": [
+    {
+      "name": "A&M Records",
+      "catno": "85 337 IT"
+    },
+    {
+      "name": "Ode Records (2)",
+      "catno": "85 337 IT"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Repress",
+        "Stereo"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "C 85 337 A",
+      "description": "Side A Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "C 85 337 B",
+      "description": "Side B Label"
+    },
+    {
+      "type": "Rights Society",
+      "value": "GEMA"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Ariola Eurodisc GmbH",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Mohndruck Reinhard Mohn OHG",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "A&M Studios",
+      "entity_type_name": "Recorded At"
+    }
+  ]
+}

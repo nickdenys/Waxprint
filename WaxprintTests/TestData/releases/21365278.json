@@ -1,0 +1,81 @@
+{
+  "id": 21365278,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Bestway Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Pressing Plant ID",
+      "value": "BW",
+      "description": "In label matrix"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9363-BW",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9364-BW",
+      "description": "Side B label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9363-2   11-11-69 Bestway",
+      "description": "Side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9364-2   11-11-69 Bestway",
+      "description": "Side B runout"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Nanker Phelge Music Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "London Records, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Gideon Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Nice Songs",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Noma Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Bestway Products Inc.",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

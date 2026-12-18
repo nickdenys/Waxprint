@@ -1,0 +1,60 @@
+{
+  "id": 24833888,
+  "title": "Tapestry",
+  "country": "Germany",
+  "year": 2021,
+  "labels": [
+    {
+      "name": "Ode Records (2)",
+      "catno": "none"
+    },
+    {
+      "name": "Epic",
+      "catno": "none"
+    },
+    {
+      "name": "Sony Music",
+      "catno": "none"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "gatefold "
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "8032484309586",
+      "description": "scanner on back sleeve"
+    },
+    {
+      "type": "Barcode",
+      "value": "9772724389983",
+      "description": "scanner on price sticker "
+    },
+    {
+      "type": "Barcode",
+      "value": "20006",
+      "description": "scanner catalogo"
+    },
+    {
+      "type": "Other",
+      "value": "COM 236",
+      "description": "on back sleeve"
+    },
+    {
+      "type": "Other",
+      "value": "2724 - 3893",
+      "description": "ISSN on price sticker"
+    }
+  ],
+  "companies": []
+}

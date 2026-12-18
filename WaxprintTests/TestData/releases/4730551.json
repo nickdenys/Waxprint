@@ -1,0 +1,72 @@
+{
+  "id": 4730551,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ],
+      "text": "Shelley Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9363-2 11-11-69 Shelley",
+      "description": "Side A etched variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9364-2 11-69 Shelley",
+      "description": "Side B etched variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL - 9363 - 2 Shelley 11-13-69",
+      "description": "Side A etched variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL - 9364 - 2 11-69 Shelley",
+      "description": "Side B etched variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9363-2 -11-11-69 (Ƨ) Shelley",
+      "description": "Side A etched variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL - 9364 - 2 11-69 11-13-69 Shelley",
+      "description": "Side B etched variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AUDIO  XZAL-9363-2 -  (Ƨ) 11-20-69  ",
+      "description": "Side A etched variant 4 (MASTERDISK stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "Shelley    XZAL - 9364 - 2    11-69   (Ƨ)  11-13-69 ",
+      "description": "Side B etched variant 4"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Shelley Products",
+      "entity_type_name": "Pressed By"
+    }
+  ],
+  "master_id": 52967
+}

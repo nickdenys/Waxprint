@@ -1,0 +1,116 @@
+{
+  "id": 4556714,
+  "title": "2112",
+  "country": "US",
+  "year": 1979,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "PRC, Compton Press 26"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 A-PRC-1-1-111 MASTERDISK G.K. PRC",
+      "description": "A Side, Variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-PRC-1-1-111 MASTERDISK G.K. PRC",
+      "description": "B Side, Variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 A-PRC-1-1-111 35  MASTERDISK G.K. PRC               ",
+      "description": "A Side, Variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-PRC-1-1-11 36  MASTERDISK G.K. PRC",
+      "description": "B Side, Variant 2"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "26",
+      "description": "On labels"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP"
+    },
+    {
+      "type": "Price Code",
+      "value": "0698",
+      "description": "On spine"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 A-PRC-1-1-111 MASTERDISK G.K. PRC",
+      "description": "A Side, Variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B-PRC-C-1-1-1 MASTERDISK",
+      "description": "B Side, Variant 3"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Recorded At"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Mixed At"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "PRC Recording Company, Compton, CA",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "PolyGram Distribution, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Core Music Publishing",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Copyright (c)"
+    }
+  ]
+}

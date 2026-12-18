@@ -1,0 +1,87 @@
+{
+  "id": 3563494,
+  "title": "461 Ocean Boulevard",
+  "country": "Japan",
+  "year": 1974,
+  "labels": [
+    {
+      "name": "RSO",
+      "catno": "MW 2098"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "(X) MW-2098A A - 3 - 19 CA9K18 D9(K)",
+      "description": "Runout side A variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MW-2098B A - 1 - 18",
+      "description": "Runout side B variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "〄 MW-2098A A - 1 - 12  J4",
+      "description": "Runout side A variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MW-2098B A - 1 - 12",
+      "description": "Runout side B variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MW-2098A A-3-8 LK4 〄",
+      "description": "Runout side A variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MW-2098B A-2-14",
+      "description": "Runout side B variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MW-2098A  A-2-5  I4 〄",
+      "description": "Runout side A variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MW-2098B  A-2-5",
+      "description": "Runout side B variant 4"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Robert Stigwood Organisation",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Polydor K.K.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "RSO Records",
+      "entity_type_name": "Licensed From"
+    },
+    {
+      "name": "Polydor K.K.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Criteria Recording Studios",
+      "entity_type_name": "Recorded At"
+    }
+  ]
+}

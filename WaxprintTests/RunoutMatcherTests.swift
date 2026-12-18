@@ -113,6 +113,21 @@ struct SpokenAnswerTests {
         #expect(SpokenAnswer.parse("Russia", options: countries) == nil)
         #expect(SpokenAnswer.parse("Let me tell us… it's UK", options: ["UK", "US"]) == nil)
     }
+
+    @Test func decadesBySpokenName() {
+        let decades = ["1960s", "1970s", "2010s"]
+        #expect(SpokenAnswer.parse("the seventies", options: decades) == .option("1970s"))
+        #expect(SpokenAnswer.parse("Late ’60s I think", options: decades) == .option("1960s"))
+        #expect(SpokenAnswer.parse("1970's", options: decades) == .option("1970s"))
+        #expect(SpokenAnswer.parse("twenty tens", options: decades) == .option("2010s"))
+        #expect(SpokenAnswer.parse("the eighties", options: decades) == nil)
+    }
+
+    @Test func spokenCatalogNumbers() {
+        #expect(SpokenAnswer.catalogNumber("P M C one two three oh") == "PMC 1230")
+        #expect(SpokenAnswer.catalogNumber("S M A L dash two eight three five") == "SMAL 2835")
+        #expect(SpokenAnswer.catalogNumber("SRM 1 1079") == "SRM 11079")
+    }
 }
 
 struct ConditionGradeTests {

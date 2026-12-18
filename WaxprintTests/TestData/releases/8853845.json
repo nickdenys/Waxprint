@@ -1,0 +1,31 @@
+{
+  "id": 8853845,
+  "title": "¡Yeah Yeah Yeah, Paul, John, George Y Ringo!",
+  "country": null,
+  "year": 0,
+  "labels": [
+    {
+      "name": "Odeon (2)",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Unofficial Release"
+      ],
+      "text": "Coloured "
+    }
+  ],
+  "identifiers": [],
+  "companies": [
+    {
+      "name": "Industrias Electricas Y Musicales Peruanas S.A.",
+      "entity_type_name": "Record Company"
+    }
+  ]
+}

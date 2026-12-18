@@ -1,0 +1,79 @@
+{
+  "id": 10200092,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1966,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2   GTA   2   ",
+      "description": "Side A, stamped variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2   GHT",
+      "description": "Side A, stamped variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2   GHL   4 ",
+      "description": "Side B, stamped variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2   RGO  8",
+      "description": "Side B, stamped variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.549",
+      "description": "Label Side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.550",
+      "description": "Label Side B"
+    },
+    {
+      "type": "Other",
+      "value": "K T ",
+      "description": "Label Side B Tax Code"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM/NCB/Mecolico"
+    },
+    {
+      "type": "Other",
+      "value": "6509  ",
+      "description": "Printer code on lower r/h side of sleeve rear "
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    }
+  ]
+}

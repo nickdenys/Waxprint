@@ -1,0 +1,78 @@
+{
+  "id": 26780996,
+  "title": "2112",
+  "country": "US",
+  "year": 1979,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "Pitman Pressing "
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A",
+      "description": "Side A Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B",
+      "description": "Side B Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A MASTERDISK HW A3 P",
+      "description": "Side A, Runout "
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-12 MASTERDISK  HW A P",
+      "description": "Side B, Runout "
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "Masterdisk",
+      "description": "Side A & B stamped"
+    },
+    {
+      "type": "Price Code",
+      "value": "0698",
+      "description": "Bottom of Spine"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "PolyGram Distribution, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Pitman",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Mastered At"
+    }
+  ]
+}

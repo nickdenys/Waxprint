@@ -1,0 +1,72 @@
+{
+  "id": 4980170,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 1964,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "Ernest J. Day Sleeve"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "(XEX.481)",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "(XEX.481)",
+      "description": "Label side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N A DM",
+      "description": "Runout stamp side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N A DH",
+      "description": "Runout stamp side B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Electric & Musical Industries Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "E.M.I. Records Limited",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "The Parlophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Ernest J. Day & Co. Ltd.",
+      "entity_type_name": "Made By"
+    },
+    {
+      "name": "Ernest J. Day & Co. Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Northern Songs Music Ltd.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

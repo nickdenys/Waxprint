@@ -1,0 +1,68 @@
+{
+  "id": 7046607,
+  "title": "2112",
+  "country": "US",
+  "year": 1976,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ],
+      "text": "Terre Haute Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "JAMF",
+      "description": "Both sides, stamped, variant 1 & 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT-A2-SRM-1-1079",
+      "description": "Side A, runout, etched, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT B2-SRM-1-1079 ",
+      "description": "Side B, runout, etched, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT-A1-SRM-1-1079",
+      "description": "Side A, runout, etched, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT B2-SRM-1-1079 ",
+      "description": "Side B, runout, etched, variant 2"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Terre Haute",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

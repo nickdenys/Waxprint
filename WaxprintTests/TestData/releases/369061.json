@@ -1,0 +1,169 @@
+{
+  "id": 369061,
+  "title": "The Rise And Fall Of Ziggy Stardust And The Spiders From Mars",
+  "country": "UK",
+  "year": 1980,
+  "labels": [
+    {
+      "name": "RCA International",
+      "catno": "INTS 5063"
+    },
+    {
+      "name": "RCA International",
+      "catno": "NL 13843"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Price Code",
+      "value": "YY"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "(NL 13843 A)",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "(NL 13843 B)",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A-1 4",
+      "description": "Side A runout stamped variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B-1 01",
+      "description": "Side B runout stamped variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A-1 3 1",
+      "description": "Side A runout stamped variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B-1 8 1",
+      "description": "Side B runout stamped variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A-1 1 5",
+      "description": "Side A runout stamped variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B-1 2 9",
+      "description": "Side B runout stamped variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A-1 1 8",
+      "description": "Side A runout stamped variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B-1 3 4",
+      "description": "Side B runout stamped variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A-1 4",
+      "description": "Side A runout stamped variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B-1 4",
+      "description": "Side B runout stamped variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A-1 1 1 I",
+      "description": "Side A runout stamped variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B-1 4",
+      "description": "Side B runout stamped variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A-1 3",
+      "description": "Side A runout stamped variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B-1 8",
+      "description": "Side B runout stamped variant 7"
+    }
+  ],
+  "companies": [
+    {
+      "name": "GEM (6)",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Mainman Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chrysalis Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Bowie",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Rondor Music (London) Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "RCA Corporation",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "RCA Limited",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "RCA Limited",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Trident Studios",
+      "entity_type_name": "Produced At"
+    },
+    {
+      "name": "Robert Stace",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Manufactured By"
+    }
+  ]
+}

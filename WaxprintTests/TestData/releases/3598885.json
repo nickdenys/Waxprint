@@ -1,0 +1,56 @@
+{
+  "id": 3598885,
+  "title": "Tapestry",
+  "country": "Germany",
+  "year": 1974,
+  "labels": [
+    {
+      "name": "A&M Records",
+      "catno": "85 337 XOT"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "GEMA"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "C 85337 A-1 Made in Germany"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "C 85337 B-1 Made in Germany"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Ode Records (2)",
+      "entity_type_name": "Licensed From"
+    },
+    {
+      "name": "Ariola Eurodisc GmbH",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Ariola Eurodisc GmbH",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Mohndruck Reinhard Mohn OHG",
+      "entity_type_name": "Printed By"
+    }
+  ]
+}

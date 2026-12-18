@@ -1,0 +1,89 @@
+{
+  "id": 15068323,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ],
+      "text": "Terre Haute Press"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9363",
+      "description": "A Side Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9364",
+      "description": "B Side Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T 2 XZAL-9363-2-1",
+      "description": "A side, etched (the 2 after the T is turned 180°)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T 1 XZAL-9363-2-2",
+      "description": "B side, etched (the second -2 is separated from the main part)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T2 XZAL-9363-2 -1",
+      "description": "A side, etched (the 2 after the T is turned 180°)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "ZAL-9364-1--A  / T C 5",
+      "description": "B side, stamped, except / T & 5 etched"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Sterling Sound",
+      "entity_type_name": "Mastered At"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Terre Haute",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Nanker Phelge Music Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "London Records, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Gideon Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Noma Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Nice Songs",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

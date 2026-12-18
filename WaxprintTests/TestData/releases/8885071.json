@@ -1,0 +1,67 @@
+{
+  "id": 8885071,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Repress",
+        "Stereo"
+      ],
+      "text": "Terre Haute Press"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "P XT CP-A4-SRM-1-1079 JAMF",
+      "description": "Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-CT8 1T C MASTERDISK G.K.",
+      "description": "Runout B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "PolyGram Distribution, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "J.A.M.F.",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Pitman",
+      "entity_type_name": "Mastered At"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Terre Haute",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

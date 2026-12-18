@@ -1,0 +1,126 @@
+{
+  "id": 19297240,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Winchester Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "ASCAP",
+      "description": "Side A"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI",
+      "description": "Side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Label side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-P1 —◁",
+      "description": "Runout side A, variant 1, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-P1 —◁",
+      "description": "Runout side B, variant 1, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-P1#2 —◁",
+      "description": "Runout side A, variant 2, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-P1#2 —◁",
+      "description": "Runout side B, variant 2, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-P1''#2 —◁",
+      "description": "Runout side A, variant 3, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-P1\" —◁",
+      "description": "Runout side B, variant 3, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-P1#2 —◁",
+      "description": "Runout side A, variant 4, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-P1 —◁",
+      "description": "Runout side B, variant 4, etched"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "━◁",
+      "description": "In both runouts"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Industries, Inc.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "EMI",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "NEMS Enterprises Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Winchester",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

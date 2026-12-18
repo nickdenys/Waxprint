@@ -1,0 +1,72 @@
+{
+  "id": 32741955,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "AudioMatrix"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9363",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9364",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9363-2 11-12-69 AUDIO 11-13-69 AUDIO  ̶B̶e̶s̶t̶w̶a̶y̶",
+      "description": "Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9364-2 11-11·69 11-12-69 AUDIO AudioMatrix",
+      "description": "Runout B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Nanker Phelge Music LTD.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "London Records, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Nice Songs",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Noma Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Audio Matrix, Inc.",
+      "entity_type_name": "Plated At"
+    }
+  ]
+}

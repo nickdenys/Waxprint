@@ -1,0 +1,95 @@
+{
+  "id": 14972596,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Compilation",
+        "Reissue"
+      ],
+      "text": "Electrosound MW Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Pressing Plant ID",
+      "value": "EMW",
+      "description": "Runouts"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP",
+      "description": "A1 to A6"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI",
+      "description": "B1 to B5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL 1-2835",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL 2-2835",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2835-1 G-49 J. LEMAY EMW MASTERED BY CAPITOL",
+      "description": "Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835 G53 J. LEMAY EMW MASTERED BY CAPITOL",
+      "description": "Runout B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Industries-EMI, Inc.",
+      "entity_type_name": "Corporate Owner"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Comet Music Corp.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Capitol Mastering",
+      "entity_type_name": "Mastered At"
+    },
+    {
+      "name": "Electrosound Group Midwest, Inc.",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

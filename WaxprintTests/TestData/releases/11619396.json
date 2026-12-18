@@ -1,0 +1,54 @@
+{
+  "id": 11619396,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A HW MASTERDISK",
+      "description": "Side A runout, etched excluding \"MASTERDISK\""
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B MASTERDISK",
+      "description": "Side B runout, etched excluding \"MASTERDISK\""
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "PolyGram Distribution, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

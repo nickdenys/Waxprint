@@ -1,0 +1,256 @@
+{
+  "id": 3352599,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1967,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Stereo",
+        "Album"
+      ],
+      "text": "Scranton Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "I AM [In Triangle]",
+      "description": "In runouts"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B22 I AM",
+      "description": "A side runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B24² I AM",
+      "description": "B side runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B22² I AM",
+      "description": "A side runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A21 I AM",
+      "description": "B side runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A21 IAM",
+      "description": "A side runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A23 I AM",
+      "description": "B side runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B22² I AM",
+      "description": "A side runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B22³ I AM",
+      "description": "B side runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A23 I AM",
+      "description": "A side runout, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A23 I AM",
+      "description": "B side runout, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B22² I AM",
+      "description": "A side runout, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A21² I AM",
+      "description": "B side runout, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A21 I AM",
+      "description": "A side runout, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B22³ I AM",
+      "description": "B side runout, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A21³ I AM",
+      "description": "A side runout, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B24 I AM",
+      "description": "B side runout, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A21 I AM",
+      "description": "A side runout, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A21² I AM",
+      "description": "B side runout, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B22 #3 I AM",
+      "description": "A side runout, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A21 I AM",
+      "description": "B side runout, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A21 #3 I AM",
+      "description": "A side runout, variant 11"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A21 I AM",
+      "description": "B side runout, variant 11"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B24 #3 I AM",
+      "description": "A side runout, variant 12"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A23 I AM",
+      "description": "B side runout, variant 12"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A23 I AM",
+      "description": "A side runout, variant 13"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B22 I AM",
+      "description": "B side runout, variant 13"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A23² I AM",
+      "description": "A side runout, variant 14"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B22² I AM",
+      "description": "B side runout, variant 14"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B22 #3 I AM",
+      "description": "A side runout, variant 15"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A21² I AM",
+      "description": "B side runout, variant 15"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B22 #3 I AM",
+      "description": "A side runout, variant 16"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B24 I AM",
+      "description": "B side runout, variant 16"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A21 #2 I AM",
+      "description": "A side runout, variant 17"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A23 I AM",
+      "description": "B side runout, variant 17"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B24² I AM",
+      "description": "A side runout, variant 18"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B22² I AM",
+      "description": "B side runout, variant 18"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "NEMS Enterprises Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Scranton",
+      "entity_type_name": "Pressed By"
+    }
+  ],
+  "master_id": 54463
+}

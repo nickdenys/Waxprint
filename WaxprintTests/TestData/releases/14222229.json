@@ -1,0 +1,42 @@
+{
+  "id": 14222229,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Bestway Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9363-2 11-11-69 11-12-69 Bestway",
+      "description": "Side A runout (etched, excluding \"Bestway\")"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9364-2 11-11-69 11-12-69 BESTWAY Bestway",
+      "description": "Side B runout (etched, excluding \"Bestway\")"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Bestway Products Inc.",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

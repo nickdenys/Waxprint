@@ -1,0 +1,41 @@
+{
+  "id": 5700856,
+  "title": "461 Ocean Boulevard",
+  "country": "Japan",
+  "year": 2012,
+  "labels": [
+    {
+      "name": "Universal",
+      "catno": "UIJY-75002"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "180 G"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "4988005736901"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UIJY 75002 A2  X",
+      "description": "Side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UIJY 75002 B2 X",
+      "description": "Side B runout"
+    }
+  ],
+  "companies": []
+}

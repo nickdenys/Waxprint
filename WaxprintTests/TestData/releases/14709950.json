@@ -1,0 +1,92 @@
+{
+  "id": 14709950,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Club Edition",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Gatefold, Terre Haute Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "(ASCAP)/CAPAC"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "T",
+      "description": "Etched in runouts"
+    },
+    {
+      "type": "Price Code",
+      "value": "0698",
+      "description": "Bottom of Spine"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "1T SRM-1-1079 -A-CTC-2 MASTERDISK HW C",
+      "description": "Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "TA SRM1-1079- B CT10 MASTERDISK HW A8",
+      "description": "Runout B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "PolyGram",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "PolyGram Distribution, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Terre Haute",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

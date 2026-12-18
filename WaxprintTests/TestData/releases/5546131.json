@@ -1,0 +1,84 @@
+{
+  "id": 5546131,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1968,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "MAL 2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Stereo",
+        "Album"
+      ],
+      "text": "Jacksonville Pressing, X Matrix"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "ASCAP"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B8",
+      "description": "Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A7",
+      "description": "Runout B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records Pressing Plant, Jacksonville",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Comet Music Corp.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

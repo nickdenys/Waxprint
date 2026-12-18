@@ -1,0 +1,54 @@
+{
+  "id": 25859797,
+  "title": "Revolver",
+  "country": "Netherlands",
+  "year": 1966,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 7009"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "Side 1: (stamped) XEX - 605 - 2 (hand etched) B1 "
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "Side 2: (stamped) XEX - 606 - 2 (hand etched) CVI / I / 81"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "Side 1: (stamped) XEX - 605 - 2 (hand etched) CVI / I / 21"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "Side 2: (stamped) XEX - 606 - 2 (hand etched) CVI / I / 21 "
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "Side 1: (stamped) XEX 605 - 2 (hand etched) CVI/2/ 23 /IVC"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "Side 2: (stamped) XEX 606 - 2 (hand etched) CVI /m2/ 23 /IVC "
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM"
+    }
+  ],
+  "companies": []
+}

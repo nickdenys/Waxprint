@@ -1,0 +1,54 @@
+{
+  "id": 37485354,
+  "title": "Tapestry",
+  "country": "Germany",
+  "year": 1971,
+  "labels": [
+    {
+      "name": "A&M Records",
+      "catno": "85 337 IT"
+    },
+    {
+      "name": "Ode Records (2)",
+      "catno": "85 337 IT"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "C 85_337 A-1 Made in Germany",
+      "description": "Side A runout stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "C 85337B ̶A̶-1 Made in Germany",
+      "description": "Side B stamped, 'B' etched"
+    },
+    {
+      "type": "Rights Society",
+      "value": "GEMA"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Ariola Eurodisc GmbH",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "A&M Studios",
+      "entity_type_name": "Recorded At"
+    }
+  ]
+}

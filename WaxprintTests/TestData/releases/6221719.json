@@ -1,0 +1,53 @@
+{
+  "id": 6221719,
+  "title": "Revolver",
+  "country": null,
+  "year": 2010,
+  "labels": [
+    {
+      "name": "Odeon (2)",
+      "catno": "BTL 1002"
+    },
+    {
+      "name": "Odeon (2)",
+      "catno": "BTL-1002"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Unofficial Release",
+        "Mono"
+      ],
+      "text": "Withdrawn mix"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "B-R 007 A1",
+      "description": "Runout Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "B-R 007 B1",
+      "description": "Runout Side 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 605",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 606",
+      "description": "Label B"
+    }
+  ],
+  "companies": []
+}

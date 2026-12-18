@@ -1,0 +1,104 @@
+{
+  "id": 13580485,
+  "title": "2112",
+  "country": "US",
+  "year": 1976,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Repress"
+      ],
+      "text": "Terre Haute Pressing, Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Price Code",
+      "value": "0698",
+      "description": "On spine"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT-A1-SRM-1-1079 JAMF",
+      "description": "Side A, Variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT B2-SRM-1-1079 JAMF",
+      "description": "Side B, Variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT-A2-SRM-1 -1079 H7 JAMF",
+      "description": "Side A, Variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT-B1-SRM-1-1079 JAMF A18",
+      "description": "Side B, Variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT-A2-SRM-1-1079 D JAMF",
+      "description": "Side A, Variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CTB2-SRM-1-1079 JAMF D",
+      "description": "Side B, Variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT-A1-SRM-1-1079 JAMF C",
+      "description": "Side A, Variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT-B1-SRM-1-1079 JAMF A",
+      "description": "Side B, Variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 CT-A1-SRM-1-1079 JAMF D",
+      "description": "Side A, Variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "CSB5-SMR-1-1079 JAMF 15",
+      "description": "Side B, Variant 5"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Terre Haute",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "J.A.M.F.",
+      "entity_type_name": "Mastered At"
+    }
+  ],
+  "master_id": 7315
+}

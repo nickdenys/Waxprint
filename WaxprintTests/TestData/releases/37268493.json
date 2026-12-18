@@ -1,0 +1,57 @@
+{
+  "id": 37268493,
+  "title": "Rush - 2112",
+  "country": "US",
+  "year": 1976,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "Ƨ S CS-B6-SRM-1-1079 SXT JAMF",
+      "description": "Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "P XT CP-A4-SRM-1-1079 JAMF",
+      "description": "Runout B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Recorded At"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Mixed At"
+    },
+    {
+      "name": "Core Music Publishing",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

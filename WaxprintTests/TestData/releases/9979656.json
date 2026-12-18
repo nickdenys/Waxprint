@@ -1,0 +1,174 @@
+{
+  "id": 9979656,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1968,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Jacksonville Pressing, Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "ASCAP"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1-2835-A5 #2",
+      "description": "Runout A, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1-2835-A11 #2",
+      "description": "Runout B, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1-2835-B8 2 O",
+      "description": "Runout A, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-2-2835-A11 #2 O",
+      "description": "Runout B, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1-2835-B812 #2  2  O",
+      "description": "Runout A, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-2-2835-A11 #2 O",
+      "description": "Runout B, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1-2835-B8 O",
+      "description": "Runout A, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1-2835-B6 O",
+      "description": "Runout B, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1-2835-A5 #2 O",
+      "description": "Runout A, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-2-2835-B10 #2 O",
+      "description": "Runout B, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1-3835-B8 #2 O",
+      "description": "Runout A, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-2-3835-B6 O",
+      "description": "Runout B, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1- 2835-A5 #2 2 0",
+      "description": "Runout A, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-2- 2835-B8 #2 2  O",
+      "description": "Runout B, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1-2835-A11 #2 O ",
+      "description": "Runout A, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-2-2835-A9 2 O",
+      "description": "Runout B, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1-2835-B10 2 O ",
+      "description": "Runout A, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-2-2835-A7 2 O",
+      "description": "Runout B, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-1-2835-A5 #2 O",
+      "description": "Runout A, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTL-2-2835-B6 O",
+      "description": "Runout B, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMT-IL-1-2835-B12 #2 o",
+      "description": "Runout A, variant 11"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMT-IL-i 2835-A11 #2 o",
+      "description": "Runout B, variant 11"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records Pressing Plant, Jacksonville",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Comet Music Corp.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

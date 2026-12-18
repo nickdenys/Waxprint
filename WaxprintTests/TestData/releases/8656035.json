@@ -1,0 +1,60 @@
+{
+  "id": 8656035,
+  "title": "461 Ocean Boulevard",
+  "country": "Japan",
+  "year": 1987,
+  "labels": [
+    {
+      "name": "RSO",
+      "catno": "18MW 0054"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "4 988005 0225516",
+      "description": "On OBI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "18MW - 0054A  1 1 1 + 1 1",
+      "description": "A Side stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "18MW - 0054B  1 1 1 +",
+      "description": "B Side stamped"
+    },
+    {
+      "type": "Rights Society",
+      "value": "JASRAC"
+    }
+  ],
+  "companies": [
+    {
+      "name": "POLYDOR K.K.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "POLYDOR K.K.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Criteria Recording Studios",
+      "entity_type_name": "Recorded At"
+    }
+  ]
+}

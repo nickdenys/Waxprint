@@ -1,0 +1,199 @@
+{
+  "id": 945645,
+  "title": "Making Movies",
+  "country": "Netherlands",
+  "year": 1980,
+  "labels": [
+    {
+      "name": "Vertigo",
+      "catno": "6359 034"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "STEMRA",
+      "description": "Boxed"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 1129 04",
+      "description": "Runout side A, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 4 ℗ 1980 670 1125 04",
+      "description": "Runout side B, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 1 ℗ 1980 670 03 1124",
+      "description": "Runout side A, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗ 1980 670 03 11",
+      "description": "Runout side B, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 1138 04",
+      "description": "Runout side A, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 1139 04",
+      "description": "Runout side B, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 1121 04",
+      "description": "Runout side A, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 1122 04",
+      "description": "Runout side B, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 1148 04",
+      "description": "Runout side A, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 1147 04",
+      "description": "Runout side B, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 1118 04",
+      "description": "Runout side A, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 1118 04",
+      "description": "Runout side B, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 11 1 04",
+      "description": "Runout side A, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 11 1 04",
+      "description": "Runout side B, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 11 10 04",
+      "description": "Runout side A, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 11 13 04",
+      "description": "Runout side B, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 11 23 04",
+      "description": "Runout side A, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 11 29 04",
+      "description": "Runout side B, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 Ⓟ1980 670 1134 04",
+      "description": "Runout side A, variant 11"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 Ⓟ1980 670 1135 04",
+      "description": "Runout side B, variant 11"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 1119 04",
+      "description": "Runout side A, variant 12"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 1121 04",
+      "description": "Runout side B, variant 12"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 4 ℗ 1980 670 1114 04",
+      "description": "Runout side A, variant 13"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 11 1 5 04",
+      "description": "Runout side B, variant 13"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 3 ℗ 1980 670 11 3 04",
+      "description": "Runout side A, variant 14"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 3 ℗ 1980 670 11 1 04",
+      "description": "Runout side B, variant 14"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Straitjacket Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Rondor Music (London) Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chappell Music Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Copyright Control",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Phonogram Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Phonogram Ltd.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "PRS Baarn",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "PRS Baarn",
+      "entity_type_name": "Pressed By"
+    }
+  ],
+  "master_id": 23815
+}

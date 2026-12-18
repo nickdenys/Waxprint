@@ -1,0 +1,108 @@
+{
+  "id": 4669473,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1966,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "Hybrid 1st/2nd press"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.549",
+      "description": "Label, Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.550",
+      "description": "Label, Side 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2  ",
+      "description": "Runout Side 1, Stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2  ",
+      "description": "Runout Side 2, Stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AON",
+      "description": "Stamper - 3 o'clock, Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AOA",
+      "description": "Stamper - 3 o'clock, Side 2"
+    },
+    {
+      "type": "Other",
+      "value": "6509",
+      "description": "Printer/Date code, rear sleeve"
+    },
+    {
+      "type": "Rights Society",
+      "value": "NCB"
+    },
+    {
+      "type": "Rights Society",
+      "value": "Mecolico"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM"
+    },
+    {
+      "type": "Other",
+      "value": "K T",
+      "description": "Embossed tax code label side A"
+    }
+  ],
+  "companies": [
+    {
+      "name": "E.M.I. Records",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Garrod & Lofthouse",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Garrod & Lofthouse",
+      "entity_type_name": "Made By"
+    },
+    {
+      "name": "Northern Songs",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Lark Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Essex Music",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

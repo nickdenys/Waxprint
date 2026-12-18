@@ -1,0 +1,74 @@
+{
+  "id": 3912120,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1968,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo",
+        "Reissue"
+      ],
+      "text": "Scranton Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "ASCAP"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Side 1 Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Side 2 Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A21 =2 △",
+      "description": "Side 1 Runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A21 △",
+      "description": "Side 2 Runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "IAM in Triangle",
+      "description": "Stamped in runout"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records Pressing Plant, Scranton",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 9911332,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "T XZAL-9363-2-1",
+      "description": "Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T XZAL-9364-2-2",
+      "description": "Runout B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9363",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9364",
+      "description": "Label B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Nanker Phelge Music Ltd.",
+      "entity_type_name": "Manufactured By"
+    }
+  ]
+}

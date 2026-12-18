@@ -1,0 +1,36 @@
+{
+  "id": 7642479,
+  "title": "Revolver",
+  "country": null,
+  "year": 2012,
+  "labels": [
+    {
+      "name": "Odeon (2)",
+      "catno": "BTL 1002"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Unofficial Release",
+        "Mono"
+      ],
+      "text": "Green"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 605"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 606"
+    }
+  ],
+  "companies": []
+}

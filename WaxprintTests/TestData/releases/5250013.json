@@ -1,0 +1,244 @@
+{
+  "id": 5250013,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1967,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Jacksonville, Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Pressing Plant ID",
+      "value": "O"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Label side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-1-2835-A9 #2 2 O",
+      "description": "Runout side A, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-2-2835-B4 #2 O",
+      "description": "Runout side B, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-1-2835-B6 O",
+      "description": "Runout side A, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-2-2835-A5 O",
+      "description": "Runout side B, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-1-2835-B6 #2 O",
+      "description": "Runout side A, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-2-2835-B10 #2 O",
+      "description": "Runout side B, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-2835-A7 #2 O",
+      "description": "Runout side A, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM)(T)AL-2-2835-A5 O",
+      "description": "Runout side B, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-1-2835-A9 2 O",
+      "description": "Runout side A, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL2-2835-B8 #2 O",
+      "description": "Runout side B, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTAL1-2835-B12 O",
+      "description": "Runout side A, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTAL2-2835-B6 O",
+      "description": "Runout side B, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTAL-1-2835-B12#2 2 O",
+      "description": "Runout side A, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SmTAL-2-2835-A5 2 O",
+      "description": "Runout side B, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTAL-1-2835-B12#2 2 O",
+      "description": "Runout side A, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMATL2-2835-A7 O",
+      "description": "Runout side B, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-1-2835-B10 #2 O",
+      "description": "Runout side A, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-2-2835-A11 2 O",
+      "description": "Runout side B, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-1-2835-B6 O",
+      "description": "Runout side A, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SmTAL-2-2835-A5 2 O",
+      "description": "Runout side B, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTAL-1-2835-B10 #2 O",
+      "description": "Runout side A, variant 11"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTAL-2-2835-A5 #2 O",
+      "description": "Runout side B, variant 11"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-1-2835-A9 O",
+      "description": "Runout side A, variant 12"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-2-2835-A9 2 O",
+      "description": "Runout side B, variant 12"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-2835-A11 #2 2 O",
+      "description": "Runout side A, variant 13"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-2835-A7 2 O",
+      "description": "Runout side B, variant 13"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-1-2835-A11 2 O",
+      "description": "Runout side A, variant 14"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL 2-2835-A7 2 O",
+      "description": "Runout side B, variant 14"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-1-2835-A9 #2 O",
+      "description": "Runout side A, variant 15"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-2-2835-A5 O",
+      "description": "Runout side B, variant 15"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-1-2835-B6 O",
+      "description": "Runout side A, variant 16"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SM(T)AL-2-2835-B10 #2 O",
+      "description": "Runout side B, variant 16"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTAL-1-2835-B12#2 2 O",
+      "description": "Runout side A, variant 17"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMTAL-2-2835-B8 #2 O",
+      "description": "Runout side A, variant 17"
+    }
+  ],
+  "companies": [
+    {
+      "name": "NEMS Enterprises Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Jacksonville",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

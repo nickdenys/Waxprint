@@ -1,0 +1,118 @@
+{
+  "id": 14636638,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 1964,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "Garrod & Lofthouse Sleeve"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.481",
+      "description": "A-side label, in brackets"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.482",
+      "description": "B-side label, in brackets"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N",
+      "description": "A-side runout, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N",
+      "description": "B-side runout, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N R DG",
+      "description": "A-side runout, stamped, version 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482-3N G OH",
+      "description": "B-side runout, stamped, version 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N R RT",
+      "description": "A-side runout, stamped, version 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482-3N R AL",
+      "description": "B-side runout, stamped, version 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N R RA",
+      "description": "A-side runout, stamped, version 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482-3N R DR",
+      "description": "B-side runout, stamped, version 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N G OM",
+      "description": "A-side runout, stamped, version 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482-3N R RO 3",
+      "description": "B-side runout, stamped, version 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N R LM",
+      "description": "A-side runout, stamped, version 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482-3N R OO 5",
+      "description": "B-side runout, stamped, version 6"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Parlophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "E.M.I. Records Limited",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Made By"
+    }
+  ]
+}

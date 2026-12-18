@@ -1,0 +1,56 @@
+{
+  "id": 13343536,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "0 422-822545-1 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "B~ SRM-1-1079-AS M MASTERDISK"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "B~ SRM-1-1079-BS M MASTERDISK"
+    }
+  ],
+  "companies": [
+    {
+      "name": "PolyGram Records, Inc.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Core Music Publishing",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

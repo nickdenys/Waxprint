@@ -1,0 +1,157 @@
+{
+  "id": 15755919,
+  "title": "The Rise And Fall Of Ziggy Stardust And The Spiders From Mars",
+  "country": "UK",
+  "year": 1980,
+  "labels": [
+    {
+      "name": "RCA International",
+      "catno": "INTS 5063"
+    },
+    {
+      "name": "RCA International",
+      "catno": "NL 13843"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "EMI Records Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Price Code",
+      "value": "YY"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A (NL 13843 A)",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B (NL 13843 B)",
+      "description": "Side B label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063  A - 2U 33 POUNDA TA1PE",
+      "description": "Side A runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063  B - 1 44",
+      "description": "Side B runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A-2U 33 C POUNDA TA1PE",
+      "description": "Side A runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B-1 C 12",
+      "description": "Side B runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A-2U 6 C POUNDA TA1PE",
+      "description": "Side A runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B-1 5 3",
+      "description": "Side B runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A - 2U C1 POUNDA TA1PE 4",
+      "description": "Side A runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B-1 C C1",
+      "description": "Side B runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 A - 2U 5 POUNDA TA1PE",
+      "description": "Side A runout, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "INTS 5063 B - 1 4",
+      "description": "Side B runout, variant 5"
+    }
+  ],
+  "companies": [
+    {
+      "name": "GEM (6)",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "RCA Corporation",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "RCA Records",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "RCA Corporation",
+      "entity_type_name": "Trademark Owner"
+    },
+    {
+      "name": "Mainman Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chrysalis Music Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Bowie",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Rondor Music (London) Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Trident Studios",
+      "entity_type_name": "Produced At"
+    },
+    {
+      "name": "Tape One",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "EMI Records",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Robert Stace",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Main Artery Studio",
+      "entity_type_name": "Designed At"
+    }
+  ]
+}

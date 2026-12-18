@@ -1,0 +1,64 @@
+{
+  "id": 16062221,
+  "title": "Revolver",
+  "country": "Netherlands",
+  "year": 1966,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 7009"
+    },
+    {
+      "name": "Parlophone",
+      "catno": "PCS 7009"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BIEM"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 605",
+      "description": "Side 1 Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 606",
+      "description": "Side 2 Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 605 - 2",
+      "description": "Runout Side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 606 - 2",
+      "description": "Runout Side B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Habo",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Habo",
+      "entity_type_name": "Made By"
+    }
+  ],
+  "master_id": 45284
+}

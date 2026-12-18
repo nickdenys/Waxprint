@@ -1,0 +1,55 @@
+{
+  "id": 8402052,
+  "title": "2112",
+  "country": "US",
+  "year": 1976,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Promo"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "TI CT-A2-SRM-1-1079",
+      "description": "Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "TI CT-B2-SRM-1-1079",
+      "description": "Side 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "JAMF",
+      "description": "Stamped"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    }
+  ]
+}

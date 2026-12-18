@@ -1,0 +1,48 @@
+{
+  "id": 15694170,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1968,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Mono"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "PMC 1255 XEX549-2 4MDM"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "PMC 1255 XEX550-2 4AHL"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM/NCM/Mecolico"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    }
+  ]
+}

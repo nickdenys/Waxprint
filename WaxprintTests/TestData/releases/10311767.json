@@ -1,0 +1,75 @@
+{
+  "id": 10311767,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Green Label, Winchester Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Label Side 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-P1 #2 —◁ S. VONK",
+      "description": "Side 1 Runout Etching"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-P1 #2 —◁",
+      "description": "Side 2 Runout Etching"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP",
+      "description": "Side 1 tracks"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI",
+      "description": "Side 2 tracks"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Winchester",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

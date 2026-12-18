@@ -1,0 +1,84 @@
+{
+  "id": 13216949,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1967,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "MAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Los Angeles Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Side B label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A-1• 2 ✲",
+      "description": "Runout side A, etched AL etched over ST; (sideways 2,✼ are stamped)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A-28• 1 ✲",
+      "description": "Runout side B, etched 1, ✲ stamped)"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "NEMS Enterprises Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Los Angeles",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Comet Music Corp.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": 20739673,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1965,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "No Tax Codes"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.549",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.550",
+      "description": "Label side B"
+    },
+    {
+      "type": "Other",
+      "value": "6509",
+      "description": "Printer code "
+    },
+    {
+      "type": "Rights Society",
+      "value": "NCB"
+    },
+    {
+      "type": "Rights Society",
+      "value": "Mecolico"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550 – 2 AA H",
+      "description": "Side B, stamped (AA H Horizontal)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549 - 2 A RT",
+      "description": "Side A, stamped (A RT Horizontal)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 RGH 7 10",
+      "description": "Side A (Var. 2)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 RGL 5",
+      "description": "Side B (Var. 2)"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "E.M.I. Records",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Northern Songs",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Lark Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Essex Music",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

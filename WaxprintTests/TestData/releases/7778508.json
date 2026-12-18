@@ -1,0 +1,50 @@
+{
+  "id": 7778508,
+  "title": "461 Ocean Boulevard",
+  "country": "Japan",
+  "year": 1981,
+  "labels": [
+    {
+      "name": "RSO",
+      "catno": "23MW0009"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "MW-2098A",
+      "description": "A Side"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MW-2098B",
+      "description": "B Side"
+    }
+  ],
+  "companies": [
+    {
+      "name": "POLYDOR K.K.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "POLYDOR K.K.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Criteria Recording Studios",
+      "entity_type_name": "Recorded At"
+    }
+  ]
+}

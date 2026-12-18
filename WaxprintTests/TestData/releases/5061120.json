@@ -1,0 +1,38 @@
+{
+  "id": 5061120,
+  "title": "The Magical Mystery Tour",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Apple Records (3)",
+      "catno": "SMAL-2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Compilation",
+        "Reissue",
+        "Unofficial Release"
+      ],
+      "text": "Yellow"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "MAGIC - A₁",
+      "description": "Side A run out"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MAGIC - B₁",
+      "description": "Side B run out"
+    }
+  ],
+  "companies": []
+}

@@ -1,0 +1,70 @@
+{
+  "id": 9616887,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Repress",
+        "Stereo"
+      ],
+      "text": "Purple label, Jacksonville Pressing, Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "ASCAP"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL 1-2835",
+      "description": "Label Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL 2-2835",
+      "description": "Label Side 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835 - G48 #2 ! gene MASTERED BY CAPITOL 0[=crosshaired zero]",
+      "description": "Side 1 run-out, etched & stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835 - J52 0[=crosshaired zero] #2ML ! MASTERED BY CAPITOL",
+      "description": "Side 2 run-out, etched & stamped"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Jacksonville",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

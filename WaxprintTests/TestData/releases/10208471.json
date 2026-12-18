@@ -1,0 +1,63 @@
+{
+  "id": 10208471,
+  "title": "2112",
+  "country": "US",
+  "year": 1976,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Repress"
+      ],
+      "text": "Santa Maria, Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "OA6-SRM-1-1079 A10 1S JAMF",
+      "description": "Runout Side A Etched / Stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "CS-B6-SRM-1-1079 B4 2 S JAMF",
+      "description": "Runout Side B Etched / Stamped"
+    },
+    {
+      "type": "Price Code",
+      "value": "698",
+      "description": "Spine"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Santa Maria",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "J.A.M.F.",
+      "entity_type_name": "Mastered At"
+    }
+  ]
+}

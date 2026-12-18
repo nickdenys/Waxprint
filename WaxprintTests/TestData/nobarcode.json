@@ -1,0 +1,62 @@
+[
+  {
+    "release": 649306,
+    "master": 24003,
+    "catno": "PMC 1230",
+    "catnoFile": "catno-PMC_1230"
+  },
+  {
+    "release": 16062221,
+    "master": 45284,
+    "catno": "PMC 7009",
+    "catnoFile": "catno-PMC_7009"
+  },
+  {
+    "release": 9131502,
+    "master": 45895,
+    "catno": "PMC 1255",
+    "catnoFile": "catno-PMC_1255"
+  },
+  {
+    "release": 3352599,
+    "master": 54463,
+    "catno": "SMAL 2835",
+    "catnoFile": "catno-SMAL_2835"
+  },
+  {
+    "release": 4730551,
+    "master": 52967,
+    "catno": "NPS-4",
+    "catnoFile": "catno-NPS_4"
+  },
+  {
+    "release": 387851,
+    "master": 104166,
+    "catno": "85 337 IT",
+    "catnoFile": "catno-85_337_IT"
+  },
+  {
+    "release": 5377358,
+    "master": 1561,
+    "catno": "INTS 5063",
+    "catnoFile": "catno-INTS_5063"
+  },
+  {
+    "release": 945645,
+    "master": 23815,
+    "catno": "6359 034",
+    "catnoFile": "catno-6359_034"
+  },
+  {
+    "release": 5749729,
+    "master": 69859,
+    "catno": "MWX 4033",
+    "catnoFile": "catno-MWX_4033"
+  },
+  {
+    "release": 13580485,
+    "master": 7315,
+    "catno": "SRM-1-1079",
+    "catnoFile": "catno-SRM_1_1079"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "id": 30971263,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 1964,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.481",
+      "description": "Side 1 label (in brackets)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.482",
+      "description": "Side 2 label (in brackets)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N",
+      "description": "Side 1 runout, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482-3N",
+      "description": "Side 2 runout, stamped"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    }
+  ]
+}

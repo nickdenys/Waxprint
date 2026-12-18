@@ -1,0 +1,31 @@
+{
+  "id": 23598416,
+  "title": "Magical Mystery Tour",
+  "country": null,
+  "year": 0,
+  "labels": [
+    {
+      "name": "Apple Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Apple Records",
+      "catno": "MMT-1"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "White Vinyl"
+    }
+  ],
+  "identifiers": [],
+  "companies": []
+}

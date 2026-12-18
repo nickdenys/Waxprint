@@ -1,0 +1,72 @@
+{
+  "id": 22764629,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Repress"
+      ],
+      "text": "Pitman Pressing, Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A X MASTERDISK HW A3 P",
+      "description": "Side A Runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B X B3 P",
+      "description": "Side B Runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A",
+      "description": "Side A Label under Stereo"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B",
+      "description": "Side B Label under Stereo"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "PolyGram Distribution, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Pitman",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 5657211,
+  "title": "The Rise And Fall Of Ziggy Stardust And The Spiders From Mars",
+  "country": null,
+  "year": 0,
+  "labels": [
+    {
+      "name": "RCA Victor (2)",
+      "catno": "LSP 4702"
+    },
+    {
+      "name": "RCA Victor (2)",
+      "catno": "26.21089"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Unofficial Release"
+      ],
+      "text": "Pink"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Other",
+      "value": "SF 8287 (LSP 4702)",
+      "description": "Front sleeve, top right. Back of sleeve, bottom right. Disc labels."
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS 0864",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS 0865",
+      "description": "Side B label"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Robert Stace",
+      "entity_type_name": "Printed By"
+    }
+  ]
+}

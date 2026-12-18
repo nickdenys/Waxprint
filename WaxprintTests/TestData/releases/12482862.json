@@ -1,0 +1,102 @@
+{
+  "id": 12482862,
+  "title": "2112",
+  "country": "US",
+  "year": 1979,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "Terre Haute Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A",
+      "description": "SIde A Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B",
+      "description": "SIde B Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "CP-A4-SRM-1-1079 I I Y JAMF C PXT",
+      "description": "Side A, runout, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-CT8 IT G.K MASTERDISK. C4",
+      "description": "Side B, runout, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "JAMF",
+      "description": "Side A, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MASTERDISK",
+      "description": "Side B, stamped"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP"
+    },
+    {
+      "type": "Rights Society",
+      "value": "CAPAC"
+    },
+    {
+      "type": "Price Code",
+      "value": "0698"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Terre Haute",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "J.A.M.F.",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

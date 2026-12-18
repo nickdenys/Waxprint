@@ -1,0 +1,92 @@
+{
+  "id": 12068095,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1968,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Los Angeles Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Side B label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A-1 ✼",
+      "description": "Side A runout, etched excluding \"✼\", Variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B-2 ✼",
+      "description": "Side B runout, etched excluding \"✼\", Variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A-3 ✼",
+      "description": "Side A runout, etched excluding \"✼\", Variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A-1 ✼",
+      "description": "Side B runout, etched excluding \"✼\", Variant 2"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP",
+      "description": "Side A label"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI",
+      "description": "Side B label"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Los Angeles",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

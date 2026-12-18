@@ -1,0 +1,48 @@
+{
+  "id": 34111474,
+  "title": "461 Ocean Boulevard",
+  "country": "Japan",
+  "year": 2025,
+  "labels": [
+    {
+      "name": "Polydor",
+      "catno": "UIJY-75294"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "UIJY-75294 A",
+      "description": "Side A etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UIJY-75294",
+      "description": "Side B etched"
+    },
+    {
+      "type": "Barcode",
+      "value": "4988031753064"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Universal Music",
+      "entity_type_name": "Distributed By"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": 5241953,
+  "title": "2112",
+  "country": "US",
+  "year": 1979,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Club Edition",
+        "Reissue"
+      ],
+      "text": "Terre Haute Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Other",
+      "value": "CRC",
+      "description": "Sticker"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A HW B7 J 2XT Masterdisk",
+      "description": "Runout Side A, Variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B CT 10 HW A TI Masterdisk",
+      "description": "Runout Side B, Variant 1"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Columbia Record Club",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Recorded At"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Mixed At"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Terre Haute",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Copyright (c)"
+    }
+  ]
+}

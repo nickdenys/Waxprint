@@ -1,0 +1,81 @@
+{
+  "id": 33664080,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 1964,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "Garrod & Lofthouse Sleeve"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Other",
+      "value": "KT",
+      "description": "Tax code"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.481",
+      "description": "A side label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.482",
+      "description": "B side label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N LL  3",
+      "description": "A side runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N PM 3",
+      "description": "B side runout"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Parlophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "E.M.I. Records Limited",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Electric & Musical Industries Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Northern Songs Music Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Made By"
+    },
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

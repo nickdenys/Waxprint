@@ -1,0 +1,137 @@
+{
+  "id": 6148276,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1968,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Scranton Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "ASCAP / BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "IAM (in triangle)",
+      "description": "Stamped in runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A23³",
+      "description": "Variant 1:  Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A23",
+      "description": "Variant 1:  Runout B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A21 #2",
+      "description": "Variant 2:  Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B24",
+      "description": "Variant 2:  Runout B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B22² [IAM in ∆]",
+      "description": "Variant 3: Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A21² [IAM in ∆]",
+      "description": "Variant 3: Runout B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A21 [IAM in ∆]",
+      "description": "Variant 4: Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A23 #4 [IAM in ∆]",
+      "description": "Variant 4: Runout B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-B22#3",
+      "description": "Variant 5: Runout A [3 stamped in runout]"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A23#4",
+      "description": "Variant 5: Runout B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A23³ [IAM in ∆]",
+      "description": "Variant 6: Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-B22 [IAM in ∆]",
+      "description": "Variant 6: Runout B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A21 #3 [IAM in ∆]",
+      "description": "Variant 7: Runout A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A21² [IAM in ∆]",
+      "description": "Variant 7: Runout B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records Pressing Plant, Scranton",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

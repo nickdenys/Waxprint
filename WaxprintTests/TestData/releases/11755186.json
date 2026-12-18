@@ -1,0 +1,125 @@
+{
+  "id": 11755186,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1965,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "KT Tax Code Side 2, Serif Labels"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Other",
+      "value": "KT ",
+      "description": "Tax Code, Embossed Side 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 ",
+      "description": "Stamped, Side A Runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2",
+      "description": "Stamped, Side B Runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 7 10 GR 1",
+      "description": "Stamped, Side A Runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 5 GG 0",
+      "description": "Stamped, Side B Runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 A M 4",
+      "description": "Stamped, Side A Runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 OR 2",
+      "description": "Stamped, Side B Runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 OA",
+      "description": "Stamped, Side A Runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 WL 1",
+      "description": "Stamped, Side B Runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 7 10 GDR",
+      "description": "Side A Runout, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 1 8 GRP",
+      "description": "Side B Runout, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.549",
+      "description": "Label Side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.550",
+      "description": "Label Side B"
+    },
+    {
+      "type": "Rights Society",
+      "value": "NCB"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM"
+    },
+    {
+      "type": "Rights Society",
+      "value": "Mecolico"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Garrod & Lofthouse",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Northern Songs",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Lark Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Essex Music",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

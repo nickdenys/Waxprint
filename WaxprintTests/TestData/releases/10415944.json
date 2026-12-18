@@ -1,0 +1,69 @@
+{
+  "id": 10415944,
+  "title": "2112",
+  "country": "US",
+  "year": 1979,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Pressing Plant ID",
+      "value": "PRC",
+      "description": "Etched in runouts"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 A-PRC-1-1-111 MASTERDISK G.K. PRC",
+      "description": "A Side runout, var. 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-PRC-1-1-111 MASTERDISK G.K. PRC",
+      "description": "B Side runout, var. 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 A-PRC-1-1-1 MASTERDISK G.K. PRC",
+      "description": "A Side runout, var. 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-PRC-1-1-1 MASTERDISK G.K. PRC",
+      "description": "B Side runout, var. 2"
+    }
+  ],
+  "companies": [
+    {
+      "name": "PolyGram",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

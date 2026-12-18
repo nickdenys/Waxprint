@@ -1,0 +1,74 @@
+{
+  "id": 16116713,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1965,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "MT"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2   A0A  G",
+      "description": "Side 1 stamped, A0A and G tilted at 15.00 and 21.00 approx."
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2   AG0 4",
+      "description": "Side 2 stamped, AG0 and 4 tilted at 15.00 and 21.00 approx."
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.549",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.550",
+      "description": "Label side A"
+    },
+    {
+      "type": "Other",
+      "value": "Tax Code: MT Side 2"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM/NCB/Mecolico"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 GDR 10",
+      "description": "Side A stamped variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 TG 4",
+      "description": "Side B stamped variant 1"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    }
+  ]
+}

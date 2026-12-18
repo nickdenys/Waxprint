@@ -1,0 +1,164 @@
+{
+  "id": 5679685,
+  "title": "Making Movies",
+  "country": "Netherlands",
+  "year": 1980,
+  "labels": [
+    {
+      "name": "Vertigo",
+      "catno": "6359 034"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "STEMRA",
+      "description": "Boxed"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034.1",
+      "description": "A-Side Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034.2",
+      "description": "B-Side Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 1 ℗ 1980 670 03 1126",
+      "description": "A-Side Runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗ 1980 670 03 1114",
+      "description": "B-Side Runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 1 ℗ 1980 670 03 1114",
+      "description": "A-Side Runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗ 1980 670 03 1112",
+      "description": "B-Side Runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 1 ℗ 1980 670 03 1116",
+      "description": "A-Side Runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗ 1980 670 03 119",
+      "description": "B-Side Runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 1 ℗ 1980 670 03 1127",
+      "description": "A-Side Runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗ 1980 670 03 11",
+      "description": "B-Side Runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 1 ℗ 1980 670 03 1110",
+      "description": "A-Side Runout, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗ 1980 670 03 117",
+      "description": "B-Side Runout, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 1 ℗ 1980 670 03 1115",
+      "description": "A-Side Runout, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗ 1980 670 03 1110",
+      "description": "B-Side Runout, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 1 ℗ 1980 670 03 1111",
+      "description": "A-Side Runout, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗ 1980 670 03 111",
+      "description": "B-Side Runout, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 1 ℗ 1980 670 03 1113",
+      "description": "A-Side Runout, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗ 1980 670 03 1112",
+      "description": "B-Side Runout, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 3 ℗ 1980 670 121 06",
+      "description": "A-Side Runout, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗ 1980 670 03 1123",
+      "description": "B-Side Runout, variant 9"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Straitjacket Songs Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Rondor Music (London) Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chappell Music Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Phonogram",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonogram Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Phonogram Ltd.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "PRS Baarn",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "PRS Baarn",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

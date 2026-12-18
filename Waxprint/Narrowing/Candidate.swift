@@ -8,8 +8,10 @@ nonisolated struct Candidate: Identifiable, Hashable, Sendable {
 
     var id: Int { summary.id }
 
+    /// Label names as printed: Discogs' "Ode Records (2)" becomes "Ode Records".
     var labels: [String] {
-        release.map { ($0.labels ?? []).map(\.name) } ?? (summary.label ?? [])
+        let names = release.map { ($0.labels ?? []).map(\.name) } ?? (summary.label ?? [])
+        return names.map { $0.replacing(#/\s\(\d+\)$/#, with: "") }
     }
 
     var catalogNumbers: [String] {

@@ -5,8 +5,8 @@ import Foundation
 nonisolated struct Detail: Hashable, Sendable {
     enum Kind: Int, Comparable, Sendable {
         // Listed in the order the engine prefers when two questions split equally well.
-        case country, catalogNumber, label, feature, runout, pressingPlant
-        /// Nick read a whole runout; never asked by the table.
+        case country, catalogNumber, label, feature, decade, runout, pressingPlant, sleevePrinter
+        /// Nick reads a whole runout, asked for or offered in reply to a runout question.
         case runoutReading
 
         static func < (a: Kind, b: Kind) -> Bool { a.rawValue < b.rawValue }
@@ -30,9 +30,14 @@ nonisolated struct Detail: Hashable, Sendable {
         switch kind {
         case .country: return "Where was this pressing made? Look for \u{201C}Made in…\u{201D} on the sleeve or label."
         case .pressingPlant: return "Who pressed it? Look for the pressing plant on the sleeve or label."
+        case .sleevePrinter: return "Who printed the sleeve? It\u{2019}s usually in small print on the back or the spine."
         case .catalogNumber: return "Is the catalog number \u{201C}\(v)\u{201D} on the spine, sleeve, or label?"
         case .label: return "Is \u{201C}\(v)\u{201D} printed on the label or sleeve?"
         case .feature: return "Does the sleeve or record show \u{201C}\(v)\u{201D}?"
+        // A decade, not a year. Represses often print only the album's original
+        // ℗ year, and a wrong decade removes Nick's release, so the question
+        // warns against it.
+        case .decade: return "Which decade was this copy pressed in? Not the \u{2117} year on the sleeve: skip if you\u{2019}re not sure."
         case .runout:
             if let side { return "Does the side \(side) runout include \u{201C}\(v)\u{201D}?" }
             return "Does either runout include \u{201C}\(v)\u{201D}?"
@@ -46,9 +51,11 @@ nonisolated struct Detail: Hashable, Sendable {
         switch kind {
         case .country: return "Country"
         case .pressingPlant: return "Pressed by"
+        case .sleevePrinter: return "Sleeve printed by"
         case .catalogNumber: return "Catalog number \u{201C}\(v)\u{201D}"
         case .label: return "Label \u{201C}\(v)\u{201D}"
         case .feature: return "Shows \u{201C}\(v)\u{201D}"
+        case .decade: return "Pressed in"
         case .runout: return "\(side.map { "Side \($0) runout" } ?? "Runout") includes \u{201C}\(v)\u{201D}"
         case .runoutReading: return side.map { "Side \($0) runout" } ?? "Runout"
         }
@@ -70,8 +77,10 @@ nonisolated enum DetailTable {
         // Choice details: each candidate lists the values it could have.
         for c in candidates {
             add(Detail(kind: .country), c.id, countries(c.release?.country ?? c.summary.country))
-            let plants = Set((c.release?.companies ?? []).filter { $0.role == "Pressed By" }.compactMap { clean($0.name) })
-            add(Detail(kind: .pressingPlant), c.id, plants)
+            add(Detail(kind: .pressingPlant), c.id, companies(c, role: "Pressed By"))
+            add(Detail(kind: .sleevePrinter), c.id, companies(c, role: "Printed By"))
+            let year = c.release?.year ?? c.summary.year.flatMap { Int($0) }
+            if let year, year > 0 { add(Detail(kind: .decade), c.id, ["\(year / 10 * 10)s"]) }
         }
 
         // Yes/no details: a candidate answers yes when it lists the value and no
@@ -172,6 +181,11 @@ nonisolated enum DetailTable {
         return Set(value.components(separatedBy: "&").compactMap { part in
             clean(part).map { $0 == "USA" ? "US" : $0 }
         })
+    }
+
+    /// Company names with this role, without Discogs' "(2)" suffixes.
+    private static func companies(_ candidate: Candidate, role: String) -> Set<String> {
+        Set((candidate.release?.companies ?? []).filter { $0.role == role }.compactMap { clean($0.name.replacing(#/\s\(\d+\)$/#, with: "")) })
     }
 
     private static func clean(_ value: String?) -> String? {

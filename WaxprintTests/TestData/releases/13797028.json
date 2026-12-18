@@ -1,0 +1,39 @@
+{
+  "id": 13797028,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "(Etched A Side) SRM-1-1079 A-1E"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "(Etched B Side) SRM1-SMR-1-1079B G1A  GA Anna"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Columbia Records Pressing Plant, Carrollton, GA",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

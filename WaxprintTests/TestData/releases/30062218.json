@@ -1,0 +1,92 @@
+{
+  "id": 30062218,
+  "title": "2112",
+  "country": "US",
+  "year": 1976,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Club Edition"
+      ],
+      "text": "RCA Music Service, Indianapolis Pressing, Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Price Code",
+      "value": "0698",
+      "description": "On bottom spine"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "I",
+      "description": "Stamped in runouts"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "R 133716-A",
+      "description": "Side A label, under Mercury logo"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "R 133716-B",
+      "description": "Side B label, under Mercury logo"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A",
+      "description": "Side A label, between parentheses"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B",
+      "description": "Side B label, between parentheses"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "A2 B R133716A 2 I",
+      "description": "Side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "A2 J R133716B 2 I",
+      "description": "Side B runout"
+    }
+  ],
+  "companies": [
+    {
+      "name": "RCA Music Service",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "RCA Music Service",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "RCA Music Service",
+      "entity_type_name": "Licensed To"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Licensed From"
+    },
+    {
+      "name": "RCA Records Pressing Plant, Indianapolis",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

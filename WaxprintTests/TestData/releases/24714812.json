@@ -1,0 +1,92 @@
+{
+  "id": 24714812,
+  "title": "2112",
+  "country": "US",
+  "year": 1976,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Club Edition",
+        "Stereo"
+      ],
+      "text": "Gatefold, CRC"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "(ASCAP)/CAPAC"
+    },
+    {
+      "type": "Price Code",
+      "value": "0698",
+      "description": "Bottom of Spine"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "COLUMBIA NY",
+      "description": "Runout A stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 -A-1D",
+      "description": "Runout A etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MASTERDISK",
+      "description": "Runout B stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079- B-12 XG HW",
+      "description": "Runout B etched"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "PolyGram Distribution, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Columbia Mastering",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    }
+  ]
+}

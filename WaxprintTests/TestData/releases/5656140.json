@@ -1,0 +1,179 @@
+{
+  "id": 5656140,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1968,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "ASCAP"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Label side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-1-2835-B8 #2",
+      "description": "Side A runout etched, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-2-2835-A11",
+      "description": "Side B runout etched, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-1-2835-B8 #2",
+      "description": "Side A runout etched, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-2-2835-B12#2 2",
+      "description": "Side B runout etched, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-1-2835-B12#2 2",
+      "description": "Side A runout etched, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-2-2835-A9 2",
+      "description": "Side B runout etched, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-1-2835-B8",
+      "description": "Side A runout etched, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-2-2835-A9 2",
+      "description": "Side B runout etched, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-1-2835-B12#2",
+      "description": "Side A runout etched, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL2-2835-A7 2",
+      "description": "Side B runout etched, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-1-2835-A9 #2",
+      "description": "Side A runout etched, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-2-2835-A7 2",
+      "description": "Side B runout etched, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-1-2835-B8 2",
+      "description": "Side A runout etched, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-2-2835-B8 #2",
+      "description": "Side B runout etched, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-1-2835-A9",
+      "description": "Side A runout etched, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-2-2835-B8 #2 2",
+      "description": "Side B runout etched, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-2835-B10",
+      "description": "Side A runout etched, variant 11"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-2-2835-A7",
+      "description": "Side B runout etched, variant 11"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-1-2835 B16",
+      "description": "Side A runout etched, variant 12"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-2-2835 B16",
+      "description": "Side B runout etched, variant 12"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-1-2835 B10 2",
+      "description": "Side A runout etched, variant 13"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "O SMAL-2-2835 B10 #2 2",
+      "description": "Side B runout etched, variant 13"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records Pressing Plant, Jacksonville",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "NEMS Enterprises Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Maclen Music, Inc.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

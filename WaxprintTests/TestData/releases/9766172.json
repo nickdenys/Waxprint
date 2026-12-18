@@ -1,0 +1,56 @@
+{
+  "id": 9766172,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Shelley Products Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "stamped S in a circle, AUDIO MFG ZAL-9363√√ Bell Sound 12-11-69",
+      "description": "Side A runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "stamped S in a circle, AUDIO Bell Sound XZAL 9364-2 11-11-69",
+      "description": "Side B runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9363-2 AUDIO 11-12-69 Bell Sound S ",
+      "description": "Side A runout, variant 2, etched; S (backward in circle), and Bell Sound, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9364-2 11-11-69 S 11-12-69 AUDIO Bell Sound",
+      "description": "Side B runout, variant 2, etched; S (backward in circle), and Bell Sound, stamped"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Bell Sound Studios",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Shelley Products",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 1115186,
+  "title": "The Rise And Fall Of Ziggy Stardust And The Spiders From Mars",
+  "country": "UK",
+  "year": 1984,
+  "labels": [
+    {
+      "name": "RCA",
+      "catno": "BOPIC 3"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Limited Edition",
+        "Numbered",
+        "Picture Disc"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "BOPIC-3-A CPS-SRT",
+      "description": "Runout side A, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BOPIC-3-B CPS-SRT",
+      "description": "Runout side B, etched"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Mainman Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chrysalis Music Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "EMI Music Publishing Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Rondor Music Ltd.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

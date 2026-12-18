@@ -1,0 +1,49 @@
+{
+  "id": 11510872,
+  "title": "461 Ocean Boulevard",
+  "country": null,
+  "year": 1974,
+  "labels": [
+    {
+      "name": "RSO",
+      "catno": "2394 138"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ],
+      "text": " Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "2394 138 S1 P 1974 320 46",
+      "description": "Stamped In Runout Side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "2394 138 S2 P 1974 320 46",
+      "description": "Stamped In Runout Side B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "RSO Records",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Criteria Recording Studios",
+      "entity_type_name": "Recorded At"
+    }
+  ]
+}

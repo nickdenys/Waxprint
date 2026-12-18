@@ -1,0 +1,123 @@
+{
+  "id": 4518750,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Terre Haute Press"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "T",
+      "description": "Runouts"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9363",
+      "description": "A-side label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9364",
+      "description": "B-side label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 ZAL 9363 - 4 STERLING A 8",
+      "description": "Var. 1, side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "ZAL-9364--1A 1 T E 7 STERLING",
+      "description": "Var. 1, side B runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 ZAL 9363 - 4 STERLING C 0",
+      "description": "Var. 2, side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 ZAL 7̶9364-3 A1 STERLING o",
+      "description": "Var. 2, side B runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 ZAL 9363 - 4 STERLING A",
+      "description": "Var. 3, side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "ZAL-9364--1A 1T C3",
+      "description": "Var. 3, side B runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 ZAL 9363 - 4 STERLING C 1 0",
+      "description": "Var. 4, side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "T1 ZAL  9[scratched out] 9364-3 A 8 STERLING o",
+      "description": "Var. 4, side B runout"
+    }
+  ],
+  "companies": [
+    {
+      "name": "London Records, Inc.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "ABKCO Record Company",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Sterling Sound",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Terre Haute",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Nanker Phelge Music Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "London Records, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Gideon Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Noma Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Nice Songs",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": 22448557,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 1964,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "Ernest J. Day sleeve, 'K' Tax Code"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N",
+      "description": "A-side runout stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N",
+      "description": "B-side runout stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.481",
+      "description": "A-side label, in brackets"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.482",
+      "description": "B-side label, in brackets"
+    },
+    {
+      "type": "Other",
+      "value": "K (Tax code)",
+      "description": "Embossed on label"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Parlophone Co. Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Ernest J. Day & Co. Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Ernest J. Day & Co. Ltd.",
+      "entity_type_name": "Made By"
+    }
+  ]
+}

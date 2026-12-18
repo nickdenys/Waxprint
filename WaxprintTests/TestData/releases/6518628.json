@@ -1,0 +1,81 @@
+{
+  "id": 6518628,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1965,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "MT Tax Code"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2",
+      "description": "Stamped, Side 1 Runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2",
+      "description": "Stamped, Side 2 Runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 0G 7",
+      "description": "Stamped, Side 1 Runout (variant 1)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 0W 2",
+      "description": "Stamped, Side 2 Runout (variant 1)"
+    },
+    {
+      "type": "Other",
+      "value": "MT",
+      "description": "Tax Code, Embossed Side 1"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM/NCB/Mecolico"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Made By"
+    },
+    {
+      "name": "Northern Songs",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Lark Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Essex Music",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

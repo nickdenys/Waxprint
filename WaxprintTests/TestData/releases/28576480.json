@@ -1,0 +1,53 @@
+{
+  "id": 28576480,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Mono",
+        "Album",
+        "Remastered",
+        "Reissue"
+      ],
+      "text": "DMM"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "0077774643719",
+      "description": "Scanned"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "YEX 126-3-1-1-",
+      "description": "Runout side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "HTM etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 127-4 ...",
+      "description": "Runout side B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Northern Songs Music Ltd.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": 15472328,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 1964,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N",
+      "description": "Side 1 Var. 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N",
+      "description": "Side 2 Var. 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N A O R 7",
+      "description": "Side 1 Var. 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N A A R 2",
+      "description": "Side 2 Var. 2"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "E.M.I. Records Limited",
+      "entity_type_name": "Record Company"
+    }
+  ]
+}

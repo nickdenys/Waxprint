@@ -1,0 +1,50 @@
+{
+  "id": 13235152,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 1964,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N  ALP  3",
+      "description": "Side 1 runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482-3N  AOG  4",
+      "description": "Side 2 runout"
+    },
+    {
+      "type": "Other",
+      "value": "KT tax code on Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "481 3N 1.1 AXA",
+      "description": "Side 1 runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "482 3N AGG",
+      "description": "Side 2 runout"
+    }
+  ],
+  "companies": []
+}

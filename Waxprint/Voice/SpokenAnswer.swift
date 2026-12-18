@@ -79,6 +79,17 @@ nonisolated enum SpokenAnswer: Equatable {
         return names
     }
 
+    /// A catalog number read out loud, such as "P M C one two three oh" →
+    /// "PMC 1230", with a space wherever letters meet digits.
+    static func catalogNumber(_ transcript: String) -> String {
+        var out = ""
+        for character in RunoutMatcher.normalize(transcript) {
+            if let last = out.last, last.isLetter != character.isLetter { out.append(" ") }
+            out.append(character)
+        }
+        return out
+    }
+
     private static func words(_ text: String) -> [String] {
         text.lowercased().replacingOccurrences(of: "’", with: "'")
             .split { !$0.isLetter && !$0.isNumber && $0 != "'" }
@@ -91,7 +102,18 @@ nonisolated enum SpokenAnswer: Equatable {
         switch option {
         case "US": "|usa|united states|america|the states"
         case "UK": "|united kingdom|england|britain|great britain"
-        default: ""
+        default: decadeAliases(option)
         }
+    }
+
+    /// "1970s" → "70s", "seventies", "nineteen seventies".
+    private static func decadeAliases(_ option: String) -> String {
+        guard let match = option.wholeMatch(of: #/(19|20)(\d)0s/#), let tens = Int(match.2) else { return "" }
+        let names = ["", "tens", "twenties", "thirties", "forties", "fifties", "sixties", "seventies", "eighties", "nineties"]
+        if match.1 == "20" {
+            return tens == 0 ? "|two thousands|noughties" : "|\(tens)0s|'\(tens)0s|twenty \(names[tens])"
+        }
+        // Dictation writes "the ’70s" or "1970's" as often as "seventies".
+        return "|\(tens)0s|'\(tens)0s|\(tens)0's|19\(tens)0's|\(names[tens])|nineteen \(names[tens])"
     }
 }

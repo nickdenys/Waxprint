@@ -1,0 +1,82 @@
+{
+  "id": 29250514,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "No W - Waddell Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "W",
+      "description": "Circled in runouts"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9363 ",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9364 ",
+      "description": "Side B label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9363-2 Ⓦ",
+      "description": "Side A runout, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9364-2 Ⓦ",
+      "description": "Side B runout, etched"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Nanker Phelge Music Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "H.V. Waddell Co.",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Gideon Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Nice Songs",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Noma Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "ABKCO Record Company",
+      "entity_type_name": "Record Company"
+    }
+  ]
+}

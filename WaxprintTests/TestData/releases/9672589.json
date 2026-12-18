@@ -1,0 +1,65 @@
+{
+  "id": 9672589,
+  "title": "2112",
+  "country": "US",
+  "year": 1979,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "26 PRC Compton Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Pressing Plant ID",
+      "value": "26",
+      "description": "Labels"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "PRC",
+      "description": "Runouts"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A PRC 3-1 1 Masterdisk",
+      "description": "Etched, Runout Side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B PRC C 1-1 1 Masterdisk",
+      "description": "Etched, Runout Side B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Recorded At"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Mixed At"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "PRC Recording Company, Compton, CA",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

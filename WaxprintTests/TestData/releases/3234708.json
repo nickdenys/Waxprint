@@ -1,0 +1,101 @@
+{
+  "id": 3234708,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Waddell Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9363",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9364",
+      "description": "Side B label"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "Ⓦ",
+      "description": "Runout sides A & B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9363-2 Ⓦ",
+      "description": "A runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9364-2 Ⓦ",
+      "description": "B runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9363 2 Ⓦ",
+      "description": "A runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9364 2 Ⓦ",
+      "description": "B runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9363-2 Ⓦ",
+      "description": "A runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9364-2 Ⓦ",
+      "description": "B runout, variant 3"
+    }
+  ],
+  "companies": [
+    {
+      "name": "London Records, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Nanker Phelge Music Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "H.V. Waddell Co.",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Gideon Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Noma Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Nice Songs",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

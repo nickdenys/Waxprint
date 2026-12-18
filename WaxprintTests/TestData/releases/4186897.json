@@ -1,0 +1,97 @@
+{
+  "id": 4186897,
+  "title": "2112",
+  "country": "US",
+  "year": 1976,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Repress"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "CPA4 SRM-1-1079 (Stamped JAMF)",
+      "description": "Side A Runout Variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-CP7 G.K. (Stamped MASTERDISK)",
+      "description": "Side B Runout Variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "CP-A4 SRM-1-1079 (Stamped JAMF)",
+      "description": "Side A Runout Variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-CP9 G.K. (Stamped MASTERDISK)",
+      "description": "Side B Runout Variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "CP-A4 SRM-1-1079 (Stamped JAMF)",
+      "description": "Side A Runout Variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-CP7 G.K. (Stamped MASTERDISK)",
+      "description": "Side B Runout Variant 3"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Core Music Publishing",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Recorded At"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Mixed At"
+    },
+    {
+      "name": "J.A.M.F.",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

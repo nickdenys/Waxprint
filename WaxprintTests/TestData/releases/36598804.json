@@ -1,0 +1,89 @@
+{
+  "id": 36598804,
+  "title": "The Rise And Fall Of Ziggy Stardust And The Spiders From Mars",
+  "country": "UK",
+  "year": 0,
+  "labels": [
+    {
+      "name": "RCA Victor",
+      "catno": "SF 8287"
+    },
+    {
+      "name": "RCA Victor",
+      "catno": "LSP 4702"
+    },
+    {
+      "name": "RCA Victor",
+      "catno": "LSP-4702"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "A3 AL BGBS - 0864 - 6E",
+      "description": "Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS 0865 -4E  A2AAB",
+      "description": "Side 2"
+    }
+  ],
+  "companies": [
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "GEM (6)",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "RCA Records",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Mainman",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chrysalis Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Rondor Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Titanic Music Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Chrysalis Music Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Robert Stace",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Manufactured By"
+    }
+  ]
+}

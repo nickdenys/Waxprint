@@ -1,0 +1,80 @@
+{
+  "id": 23389880,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Winchester pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "ASCAP",
+      "description": "Side 1"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI",
+      "description": "Side 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "On Label Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "On Label Side 2"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "━◁",
+      "description": "Etched in runouts"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-P1\"    —◁",
+      "description": "Runout Side 1 (etched)"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-P1    —◁",
+      "description": "Runout Side 2 (etched)"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records Pressing Plant, Winchester",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    }
+  ]
+}

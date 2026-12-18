@@ -1,0 +1,75 @@
+{
+  "id": 14094854,
+  "title": "Tapestry",
+  "country": null,
+  "year": 1971,
+  "labels": [
+    {
+      "name": "A&M Records",
+      "catno": "ODE SP 77009"
+    },
+    {
+      "name": "Ode Records (2)",
+      "catno": "ODE SP 77009"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SP-77009 A",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SP-77009 B",
+      "description": "Side B label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SP77009A",
+      "description": "Side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SP77009B",
+      "description": "Side B runou"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Ode Records Inc.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Ode Records (2)",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "A&M (2)",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "A&M Records",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "A&M Studios",
+      "entity_type_name": "Recorded At"
+    },
+    {
+      "name": "Screen Gems-Columbia Music, Inc.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

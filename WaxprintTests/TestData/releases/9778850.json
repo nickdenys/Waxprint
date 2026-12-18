@@ -1,0 +1,75 @@
+{
+  "id": 9778850,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL 2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Jacksonville Press, Green Labels"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-1-2835",
+      "description": "Label Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-X-2-2835",
+      "description": "Label Side 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL 1-2835 B14 O",
+      "description": "Side 1 runout Etching"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMATL-2835-A11 #2 O",
+      "description": "Side 2 runout Etching"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP",
+      "description": "Side 1 tracks"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI",
+      "description": "Side 2 tracks"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Capitol Records Pressing Plant, Jacksonville",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

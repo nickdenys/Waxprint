@@ -1,0 +1,67 @@
+{
+  "id": 11421386,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "T SRM-1-1079-A-CTC-2 HW",
+      "description": "Side A, runout, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-CT8X T G.K.",
+      "description": "Side B, runout, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MASTERDISK",
+      "description": "Side A, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MASTERDISK",
+      "description": "Side B, stamped"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Pitman",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

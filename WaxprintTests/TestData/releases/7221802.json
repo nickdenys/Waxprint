@@ -1,0 +1,94 @@
+{
+  "id": 7221802,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A-PRC-R-3-1-1-72",
+      "description": "Runout, side A, etched. The 7 and 2 at the end are mirror-imaged"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B-PRC-R-3-1-1-2",
+      "description": "Runout, side B, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MASTERDISK BK",
+      "description": "Runout, both sides. \"BK\" is etched."
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP"
+    },
+    {
+      "type": "Rights Society",
+      "value": "CAPAC"
+    }
+  ],
+  "companies": [
+    {
+      "name": "PolyGram Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "PolyGram Records, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Core Music Publishing",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Core Music Publishing",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Recorded At"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Mixed At"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "PRC Recording Company, Richmond, IN",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

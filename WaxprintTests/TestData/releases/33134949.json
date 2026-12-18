@@ -1,0 +1,59 @@
+{
+  "id": 33134949,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1965,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.549",
+      "description": "Label, Side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.550",
+      "description": "Label, Side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 (vertical) AM T (horizontal)",
+      "description": "Side A, Variant 1, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 (vertical) AM L (horizontal)",
+      "description": "Side B, Variant 1, stamped"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM/NCB/Mecolico"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    }
+  ]
+}

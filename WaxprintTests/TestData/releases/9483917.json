@@ -1,0 +1,64 @@
+{
+  "id": 9483917,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "ABKCO",
+      "catno": "NPS-4"
+    },
+    {
+      "name": "ABKCO",
+      "catno": "80041"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "0 18771 80041",
+      "description": "Printed"
+    },
+    {
+      "type": "Barcode",
+      "value": "018771800415",
+      "description": "Scanned"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "8004-1 A 36207..._ F/W MJS",
+      "description": "Runout side One"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "8004-1 B MJS F/W 36193 [36208 strikethrough]",
+      "description": "Runout side Two "
+    }
+  ],
+  "companies": [
+    {
+      "name": "ABKCO Records",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "ABKCO Music And Records, Inc.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Frankford/Wayne Mastering Labs",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

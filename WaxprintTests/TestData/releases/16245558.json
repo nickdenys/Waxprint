@@ -1,0 +1,38 @@
+{
+  "id": 16245558,
+  "title": "Revolver",
+  "country": null,
+  "year": 0,
+  "labels": [
+    {
+      "name": "Odeon (2)",
+      "catno": "BTL-1002"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Unofficial Release",
+        "Mono"
+      ],
+      "text": "Grey Splatter"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "YEX - 605 U 1S 2 0",
+      "description": "Side A, machine stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BTL - 1002 - 2",
+      "description": "Side B, etched"
+    }
+  ],
+  "companies": []
+}

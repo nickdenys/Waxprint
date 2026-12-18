@@ -1,0 +1,85 @@
+{
+  "id": 19654810,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Mono"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 ",
+      "description": "Side A, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 ",
+      "description": "Side B, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.549",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.550",
+      "description": "Label side A"
+    },
+    {
+      "type": "Other",
+      "value": "6509",
+      "description": "Printer code "
+    },
+    {
+      "type": "Rights Society",
+      "value": "NCB"
+    },
+    {
+      "type": "Rights Society",
+      "value": "Mecolico"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "E.M.I. Records",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Northern Songs",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Lark Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Essex Music",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

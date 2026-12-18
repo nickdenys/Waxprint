@@ -45,6 +45,62 @@ actor DiscogsClient {
         return page.results
     }
 
+    /// Vinyl releases with this catalog number, as on the spine or label.
+    /// Discogs also returns near matches ("PMC 1230" finds "PCS 1230"); those
+    /// are dropped when any release has exactly this number.
+    func releases(catalogNumber: String) async throws -> [SearchResult] {
+        var results: [SearchResult] = []
+        var page = 1
+        while true {
+            let response: SearchPage = try await get("database/search", query: [
+                URLQueryItem(name: "catno", value: catalogNumber),
+                URLQueryItem(name: "type", value: "release"),
+                URLQueryItem(name: "format", value: "Vinyl"),
+                URLQueryItem(name: "per_page", value: "100"),
+                URLQueryItem(name: "page", value: String(page)),
+            ])
+            results += response.results
+            guard page < response.pagination?.pages ?? 1, page < 5 else { break }
+            page += 1
+        }
+        return Self.exactCatalogNumber(catalogNumber, in: results)
+    }
+
+    static func exactCatalogNumber(_ catalogNumber: String, in results: [SearchResult]) -> [SearchResult] {
+        let key = DetailTable.normalize(catalogNumber)
+        let exact = results.filter { DetailTable.normalize($0.catno ?? "") == key }
+        return exact.isEmpty ? results : exact
+    }
+
+    /// Albums (Discogs masters) matching an artist and title.
+    func masters(artist: String, title: String) async throws -> [MasterResult] {
+        let page: MasterSearchPage = try await get("database/search", query: [
+            URLQueryItem(name: "type", value: "master"),
+            URLQueryItem(name: "artist", value: artist),
+            URLQueryItem(name: "release_title", value: title),
+            URLQueryItem(name: "format", value: "Vinyl"),
+            URLQueryItem(name: "per_page", value: "20"),
+        ])
+        return page.results
+    }
+
+    /// Every vinyl version of a master, 100 per request (ADR 4: a few requests
+    /// even for the biggest albums, with no details loaded yet).
+    func vinylVersions(masterID: Int) async throws -> [SearchResult] {
+        var versions: [SearchResult] = []
+        var page = 1
+        while true {
+            let response: VersionsPage = try await get("masters/\(masterID)/versions", query: [
+                URLQueryItem(name: "format", value: "Vinyl"),
+                URLQueryItem(name: "per_page", value: "100"),
+                URLQueryItem(name: "page", value: String(page)),
+            ])
+            versions += response.versions.map(\.searchResult)
+            guard page < response.pagination.pages, page < 20 else { return versions }
+            page += 1
+        }
+    }
+
     /// Full release details (runouts, companies, formats), cached on disk so a
     /// release is never loaded twice (ADR 4).
     func release(id: Int) async throws -> Release {

@@ -54,9 +54,9 @@ Settings (default folder, Discogs username) live in `UserDefaults`. The Discogs 
 2. **Catalog number:** `GET /database/search?catno=…&type=release&format=Vinyl`.
 3. **Artist and title:** search for the master, then `GET /masters/{id}/versions?format=Vinyl&per_page=100`.
 
-Search results and version lists already show country, label, catalog number, and year. The engine asks about those first. It loads full details (`GET /releases/{id}`, which has the runouts, companies, and color) only when at most 30 candidates are left. A local throttle keeps the app under 50 requests per rolling minute, using the `X-Discogs-Ratelimit-Remaining` header. Release details are cached on disk, so a release is never loaded twice.
+Search results and version lists already show country, label, catalog number, and year. The engine asks about those first. It loads full details (`GET /releases/{id}`, which has the runouts, companies, and color) only when at most 30 candidates are left, or when at most 50 are left and the search data has nothing left to ask. First pressings often leave 33 to 50 releases that look the same in search data, and only their runouts and credits tell them apart. A local throttle keeps the app under 50 requests per rolling minute, using the `X-Discogs-Ratelimit-Remaining` header. Release details are cached on disk, so a release is never loaded twice.
 
-**Budget.** A record with a barcode needs about 15 requests in total, including adding it to the collection. A record without one needs about 40 in the worst case, which still fits in one minute. Folders and custom fields load once per launch.
+**Budget.** A record with a barcode needs about 15 requests in total, including adding it to the collection. A record without one needs up to about 71: one album search, up to 20 pages of versions, then details for at most 50 releases. That takes a little over a minute the first time, and details come from the cache after that. Folders and custom fields load once per launch.
 
 **Rejected.** Loading details for every version of a master up front: popular albums have hundreds, which would take minutes at 60 a minute.
 

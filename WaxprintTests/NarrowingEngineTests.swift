@@ -1,4 +1,5 @@
 import Foundation
+import Synchronization
 import Testing
 @testable import Waxprint
 
@@ -30,27 +31,109 @@ struct NarrowingEngineTests {
         return answers.first
     }
 
-    struct Outcome { let correct: Bool; let wrongSingle: Bool; let questions: Int; let left: Int }
+    struct Outcome {
+        let correct: Bool
+        let wrongSingle: Bool
+        /// Nick's release is still among those left.
+        let kept: Bool
+        let questions: Int
+        let left: Int
+    }
 
     static func run(_ record: Record) throws -> Outcome {
-        let candidates = try candidates(for: record.barcode)
-        let truth = try #require(candidates.first { $0.id == record.release })
-        var engine = NarrowingEngine(candidates: candidates)
+        narrow(try candidates(for: record.barcode), truth: record.release)
+    }
+
+    /// Release IDs the saved data lacks details for; add them to
+    /// TestData/details-needed.txt and rerun scripts/fetch-testdata.sh.
+    static let missingDetails = Mutex<Set<Int>>([])
+
+    /// Saved full details, or nil when they haven't been downloaded.
+    static func details(_ id: Int) -> Release? {
+        guard let release: Release = try? load("releases/\(id).json") else {
+            missingDetails.withLock { _ = $0.insert(id) }
+            return nil
+        }
+        return release
+    }
+
+    /// Asks and answers as Nick's copy would, loading full details once few
+    /// enough are left, as the app does.
+    static func narrow(_ start: [Candidate], truth: Int) -> Outcome {
+        var engine = NarrowingEngine(candidates: start)
         var asked = 0
-        while let question = engine.nextQuestion(), asked < 20 {
+        while asked < 20 {
+            if engine.needsDetails {
+                engine.attach(engine.candidates.filter { $0.release == nil }.compactMap { details($0.id) })
+            }
+            guard let question = engine.nextQuestion() else { break }
             asked += 1
-            if let answer = answer(question, truth: truth, in: engine) {
+            let current = engine.candidates.first { $0.id == truth }
+            if question.detail.kind == .runoutReading {
+                // Nick reads his side's runout, with a few characters misheard.
+                let reading = current?.release.flatMap { runout(of: $0, side: question.detail.side) }
+                if let reading, engine.read(RunoutMatcherTests.garbled(RunoutMatcherTests.spoken(reading)), side: question.detail.side, answering: question) { continue }
+                engine.skip(question)
+            } else if let current, let answer = answer(question, truth: current, in: engine) {
                 engine.answer(question, with: answer)
             } else {
                 engine.skip(question)
             }
         }
-        let questions = asked
+        let kept = engine.candidates.contains { $0.id == truth }
         if let match = engine.match {
-            return Outcome(correct: match.id == record.release, wrongSingle: match.id != record.release, questions: questions, left: 1)
+            return Outcome(correct: kept, wrongSingle: !kept, kept: kept, questions: asked, left: 1)
         }
-        // Several left: never wrong, but only correct if Nick's release is still there.
-        return Outcome(correct: false, wrongSingle: false, questions: questions, left: engine.candidates.count)
+        // Several left: never wrong, but not a match either.
+        return Outcome(correct: false, wrongSingle: false, kept: kept, questions: asked, left: engine.candidates.count)
+    }
+
+    /// The first runout Discogs lists for `side` on this release, as written.
+    static func runout(of release: Release, side: String?) -> String? {
+        release.identifiers?.first { id in
+            let description = (id.description ?? "").lowercased()
+            return id.type == "Matrix / Runout" && !description.contains("label") && DetailTable.side(in: description) == side
+        }?.value
+    }
+
+    struct NoBarcodeRecord: Decodable { let release: Int; let master: Int; let catno: String; let catnoFile: String }
+
+    /// Artist and title lead to the master's vinyl versions.
+    static func versions(_ record: NoBarcodeRecord) throws -> [Candidate] {
+        struct Saved: Decodable { let versions: [MasterVersion] }
+        let page: Saved = try load("versions/\(record.master).json")
+        return page.versions.map { Candidate(summary: $0.searchResult) }
+    }
+
+    /// The catalog number leads to the releases that have exactly it.
+    static func catalogNumberResults(_ record: NoBarcodeRecord) throws -> [Candidate] {
+        let page: SearchPage = try load("search/\(record.catnoFile).json")
+        return DiscogsClient.exactCatalogNumber(record.catno, in: page.results).map { Candidate(summary: $0) }
+    }
+
+    @Test(arguments: ["artist and title", "catalog number"])
+    func recordsWithoutBarcodeNeverEndOnAWrongRelease(start: String) throws {
+        let records: [NoBarcodeRecord] = try Self.load("nobarcode.json")
+        #expect(records.count == 10)
+        var correct = 0, asked = 0
+        for record in records {
+            let start = start == "catalog number" ? try Self.catalogNumberResults(record) : try Self.versions(record)
+            #expect(start.contains { $0.id == record.release }, "release \(record.release) isn't among the starting candidates")
+            let outcome = Self.narrow(start, truth: record.release)
+            #expect(!outcome.wrongSingle, "release \(record.release) ended on the wrong release")
+            #expect(outcome.kept, "release \(record.release) was removed")
+            if outcome.correct { correct += 1 }
+            asked += outcome.questions
+        }
+        let missing = Self.missingDetails.withLock { $0 }
+        #expect(missing.isEmpty, "add to TestData/details-needed.txt and rerun scripts/fetch-testdata.sh: \(missing.sorted())")
+        // The other six end side by side with Discogs entries that list a
+        // subset of the same runouts, or that differ only in notes (docs/backlog.md).
+        #expect(correct >= 4)
+        withKnownIssue("Slice 5's target: 9 of 10 right in 5 questions or fewer on average") {
+            #expect(correct >= 9)
+            #expect(Double(asked) / 10 <= 5)
+        }
     }
 
     @Test func barcodedRecordsNarrowToTheRightRelease() throws {

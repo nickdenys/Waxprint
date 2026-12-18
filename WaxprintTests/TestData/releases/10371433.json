@@ -1,0 +1,54 @@
+{
+  "id": 10371433,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Club Edition"
+      ],
+      "text": "RCA Music Service"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "R133716-A",
+      "description": "Label Side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "R133716-B",
+      "description": "Label Side B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "RCA Music Service",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Licensed From"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "RCA Music Service",
+      "entity_type_name": "Manufactured By"
+    }
+  ]
+}

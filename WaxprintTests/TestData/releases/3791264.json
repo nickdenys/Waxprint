@@ -1,0 +1,95 @@
+{
+  "id": 3791264,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1966,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "2nd Press"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "NCB"
+    },
+    {
+      "type": "Other",
+      "value": "K T",
+      "description": "Tax code, embossed on label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 HA 4S",
+      "description": "Runout side A, stamped, Variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2  LG  18",
+      "description": "Runout side B, stamped, Variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2  (vertcal text \"PR\" & \"4C\")",
+      "description": "Runout side A, stamped, Variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 (vertcal text \"TR\" & \"1\")",
+      "description": "Runout side B, stamped, Variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2  [Vertcal text \"HT\" & \"4\"]",
+      "description": "Runout side A, stamped, Variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2 [Vertcal text \"GRR\" & \"1 6\"]",
+      "description": "Runout side B, stamped, Variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 AL 4",
+      "description": "Runout side A, stamped, Variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2  OG  3",
+      "description": "Runout side B, stamped, Variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 AHH 4",
+      "description": "Runout side A, stamped, Variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2  APG  3",
+      "description": "Runout side B, stamped, Variant 5"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    }
+  ]
+}

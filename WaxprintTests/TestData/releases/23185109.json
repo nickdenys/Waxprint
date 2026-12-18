@@ -1,0 +1,37 @@
+{
+  "id": 23185109,
+  "title": "Tapestry",
+  "country": null,
+  "year": 0,
+  "labels": [
+    {
+      "name": "Ode Records (2)",
+      "catno": "ODE SP 77009"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "45 RPM",
+        "Album",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "ODE 77017-M5",
+      "description": "Side 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "ODE 77018-M5",
+      "description": "Side 2"
+    }
+  ],
+  "companies": []
+}

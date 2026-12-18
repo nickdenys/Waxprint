@@ -1,0 +1,123 @@
+{
+  "id": 7999199,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 1964,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "MT Tax Code"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.481",
+      "description": "A-side label, in brackets"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.482",
+      "description": "B-side label, in brackets"
+    },
+    {
+      "type": "Other",
+      "value": "MT",
+      "description": "Tax code Embossed on label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N",
+      "description": "A-side runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N",
+      "description": "B-side runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N TT 3",
+      "description": "A-side runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N TH 3",
+      "description": "B-side runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N GA 1",
+      "description": "A-side runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N RT 3",
+      "description": "B-side runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N RAT 7",
+      "description": "A-side runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N PAD 5",
+      "description": "B-side runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N LO 5",
+      "description": "A-side runout, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N TL 7",
+      "description": "B-side runout, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N R PR 7",
+      "description": "A-side runout, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482-3N R RG 7",
+      "description": "B-side runout, variant 6"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Parlophone Co. Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "E.M.I. Records Limited",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Northern Songs Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Made By"
+    }
+  ]
+}

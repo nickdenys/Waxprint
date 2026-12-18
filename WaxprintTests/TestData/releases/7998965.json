@@ -1,0 +1,137 @@
+{
+  "id": 7998965,
+  "title": "The Rise And Fall Of Ziggy Stardust And The Spiders From Mars",
+  "country": "UK",
+  "year": 0,
+  "labels": [
+    {
+      "name": "RCA International",
+      "catno": "INTS 5063"
+    },
+    {
+      "name": "RCA International",
+      "catno": "NL 13843"
+    },
+    {
+      "name": "RCA Victor",
+      "catno": "SF 8287"
+    },
+    {
+      "name": "RCA Victor",
+      "catno": "LSP 4702"
+    },
+    {
+      "name": "RCA",
+      "catno": "SF 8287"
+    },
+    {
+      "name": "RCA",
+      "catno": "LSP 4702"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "Black Labels"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Price Code",
+      "value": "YY",
+      "description": "Folded tab"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS 0864",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS 0865",
+      "description": "Label side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS 0864-A-98 (SF8287) W A5F",
+      "description": "Runout side A, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS-0865-515 W (SF-8287) A2AH",
+      "description": "Runout side B, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS 0864 - A 9S (SF8287) A5H",
+      "description": "Runout side A, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS 0865 - 5E (SF8287) A2AP",
+      "description": "Runout side B, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS - 0864 - 9S (SF8287) A5H",
+      "description": "Runout side A, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS - 0865 - 5E 'W' (SF8287) A2A",
+      "description": "Runout side B, variant 3"
+    }
+  ],
+  "companies": [
+    {
+      "name": "GEM (6)",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Mainman",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "RCA Corporation",
+      "entity_type_name": "Trademark Owner"
+    },
+    {
+      "name": "RCA Records",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Robert Stace",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Mainman",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chrysalis",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Rondor Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Trident Studios",
+      "entity_type_name": "Produced At"
+    },
+    {
+      "name": "RCA Records Pressing Plant, Washington, UK",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

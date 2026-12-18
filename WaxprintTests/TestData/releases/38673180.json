@@ -1,0 +1,104 @@
+{
+  "id": 38673180,
+  "title": "The Rise And Fall Of Ziggy Stardust And The Spiders From Mars",
+  "country": "UK",
+  "year": 0,
+  "labels": [
+    {
+      "name": "RCA International",
+      "catno": "INTS 5063"
+    },
+    {
+      "name": "RCA International",
+      "catno": "NL 13843"
+    },
+    {
+      "name": "RCA",
+      "catno": "SF 8287"
+    },
+    {
+      "name": "RCA",
+      "catno": "LSP 4702"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "Black Labels"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Price Code",
+      "value": "YY"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS 0864",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS 0865",
+      "description": "Label side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS 0864 - A - 9S (SF8287) A5B",
+      "description": "Runout side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BGBS-0865 - 5E W (SF-8287)  A2AR",
+      "description": "Runout side B"
+    }
+  ],
+  "companies": [
+    {
+      "name": "GEM (6)",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Mainman",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "RCA Corporation",
+      "entity_type_name": "Trademark Owner"
+    },
+    {
+      "name": "RCA Records",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "RCA Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Mainman",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chrysalis",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Rondor Music",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Trident Studios",
+      "entity_type_name": "Produced At"
+    }
+  ]
+}

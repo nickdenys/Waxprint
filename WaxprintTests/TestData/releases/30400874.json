@@ -1,0 +1,95 @@
+{
+  "id": 30400874,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Club Edition",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Carrollton CRC Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "ASCAP/CAPAC"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A",
+      "description": "A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-B",
+      "description": "B label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079-A-1E G1",
+      "description": "A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B G1A Anna A4 G1",
+      "description": "B runout"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "G1"
+    },
+    {
+      "type": "Price Code",
+      "value": "0698",
+      "description": "Spine"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Columbia House",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "PolyGram Records, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "PolyGram Records, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Core Music Publishing",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Carrollton, GA",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

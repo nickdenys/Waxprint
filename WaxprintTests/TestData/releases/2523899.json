@@ -1,0 +1,52 @@
+{
+  "id": 2523899,
+  "title": "461 Ocean Boulevard",
+  "country": "Japan",
+  "year": 2007,
+  "labels": [
+    {
+      "name": "Polydor",
+      "catno": "UIJY-9003"
+    },
+    {
+      "name": "Universal Music",
+      "catno": "UIJY-9003"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue"
+      ],
+      "text": "200 Gram"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "4 988005 472304"
+    }
+  ],
+  "companies": [
+    {
+      "name": "USM Japan",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Universal Music K.K.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Universal Music K.K.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Criteria Recording Studios",
+      "entity_type_name": "Recorded At"
+    }
+  ]
+}

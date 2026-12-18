@@ -1,0 +1,118 @@
+{
+  "id": 4404117,
+  "title": "Making Movies",
+  "country": "Netherlands",
+  "year": 1980,
+  "labels": [
+    {
+      "name": "Vertigo",
+      "catno": "6359 034"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "STEMRA",
+      "description": "Boxed"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034.1",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034.2",
+      "description": "Label side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 1 ℗1980 670 03 1 4 3 0",
+      "description": "Side A runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 ℗1980 670 1 1 7 06",
+      "description": "Side B runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 3 Ⓟ 1980 670 1 2 1 06",
+      "description": "Side A runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 Ⓟ 1980 670 1 1 4 06",
+      "description": "Side B runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 3 Ⓟ 1980 670 1 2 4 06 ",
+      "description": "Side A runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 Ⓟ 1980 670 1 1 5 06 ",
+      "description": "Side B runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 1Y 3 Ⓟ 1980 670 1 2 1 06",
+      "description": "Side A runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "6359 034 2Y 1 Ⓟ 1980 670 1 1 1 2 06 ",
+      "description": "Side B runout, variant 4"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram Ltd.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    },
+    {
+      "name": "Phonogram Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Straitjacket Songs Ltd.",
+      "entity_type_name": "Copyright (c)"
+    },
+    {
+      "name": "Rondor Music (London) Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chappell Music Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Chappell & Co. Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Copyright Control",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Phonogram",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "PRS Baarn",
+      "entity_type_name": "Lacquer Cut At"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": 27717315,
+  "title": "Let It Bleed",
+  "country": "US",
+  "year": 1969,
+  "labels": [
+    {
+      "name": "London Records",
+      "catno": "NPS-4"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ],
+      "text": "Terre Haute Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9363",
+      "description": "A-side label, in parentheses"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL 9364",
+      "description": "B-side label, in parentheses"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XZAL-9363-1B 2T",
+      "description": "A-side runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "ZAL 9364-3 [scratched out character] A7 STERLING T1",
+      "description": "B-side runout"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Nanker Phelge Music Ltd.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "London Records, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Gideon Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Noma Music, Inc.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Nice Songs",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "ABKCO Records",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Sterling Sound",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Terre Haute",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

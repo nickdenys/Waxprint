@@ -1,0 +1,54 @@
+{
+  "id": 11588102,
+  "title": "Help!",
+  "country": "UK",
+  "year": 1966,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1255"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "2nd Press"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 549-2 ATH",
+      "description": "Run-out side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 550-2  AHO",
+      "description": "Run-out side B"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM"
+    },
+    {
+      "type": "Rights Society",
+      "value": "NCB"
+    },
+    {
+      "type": "Rights Society",
+      "value": "Mecolico"
+    },
+    {
+      "type": "Other",
+      "value": "K T",
+      "description": "Embossed tax code label side A"
+    }
+  ],
+  "companies": []
+}

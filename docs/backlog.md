@@ -104,11 +104,20 @@ Status: Doing. Everything is built. Folders, fields, and the duplicate warning w
 
 ## Slice 5: Start without a barcode
 
-Status: Todo
+Status: Doing. Everything is built and works against live Discogs data in the simulator, but the done test isn't met. On the saved data, 4 of the 10 records without a barcode end on the right release, from either starting point, after about 8 questions on average. None ends on a wrong release, and Nick's release is never removed. The other six end side by side with 2 to 63 releases that Discogs' data can't tell apart:
 
-- [ ] Start from a catalog number, spoken or typed
-- [ ] Start from artist and title: find the master and list its vinyl versions
-- [ ] Ask about country, label, catalog number, and year before loading any full details
-- [ ] Engine tests on the 10 no-barcode test records
+- Duplicate entries for one pressing, where one lists a subset of the other's runouts: A Hard Day's Night (649306, 3 left), Let It Bleed (4730551, 2 left), and 2112 (13580485, 3 left once details load).
+- Pressings that differ only in notes and free-text format details, such as tax codes on the sleeve: Help! (9131502, 33 left), Tapestry (387851, 4 left), and Making Movies (945645, 5 left).
+
+Claude reading the notes, as for Wish You Were Here in slice 2, is the planned fix for the second kind. Saying the catalog number is untested on a device.
+
+The decade question is the main splitter in search data, but it's also the riskiest. A repress often prints only the album's original ℗ year, and a wrong decade removes Nick's release. The question tells him not to go by the ℗ year and to skip when unsure. The tests always answer with the release's Discogs year, so they can't catch this mistake.
+
+Details load once 30 or fewer releases are left, and also for up to 50 when search data has nothing left to ask (ADR 4, updated with Nick's OK). Without that, 6 of the 10 stall at 33 to 63 near-identical first pressings. 2112 stays at 63, above that limit. The worst case is about 71 requests, a little over a minute the first time. The engine now also asks "Read me the side A runout" when that splits the releases better than any yes/no question, and asks who printed the sleeve.
+
+- [x] Start from a catalog number, spoken or typed (keeps only exact catalog number matches when there are any; spoken untested on a device)
+- [x] Start from artist and title: find the master and list its vinyl versions (LP masters listed first, since singles and EPs share the name)
+- [x] Ask about country, label, catalog number, and year before loading any full details (year is asked as a decade)
+- [x] Engine tests on the 10 no-barcode test records, from both starting points
 
 **Done when** the full 20-record test passes: at least 19 correct, no wrong single match, 5 questions or fewer on average, and under 1 minute on average.

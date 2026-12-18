@@ -66,6 +66,11 @@ nonisolated struct Release: Decodable, Identifiable, Hashable, Sendable {
 
 nonisolated struct SearchPage: Decodable, Sendable {
     let results: [SearchResult]
+    let pagination: Pagination?
+}
+
+nonisolated struct Pagination: Decodable, Sendable {
+    let pages: Int
 }
 
 nonisolated struct CollectionFolder: Decodable, Identifiable, Hashable, Sendable {
@@ -115,4 +120,53 @@ nonisolated struct AddedInstance: Decodable, Sendable {
     enum CodingKeys: String, CodingKey {
         case instanceID = "instance_id"
     }
+}
+
+/// One album from `GET /database/search?type=master`.
+nonisolated struct MasterResult: Decodable, Identifiable, Hashable, Sendable {
+    let id: Int
+    /// "Artist - Title".
+    let title: String
+    let year: String?
+    /// The main release's format, such as ["Vinyl", "LP", "Album", "Mono"];
+    /// tells the album from singles and EPs of the same name.
+    let format: [String]?
+    let country: String?
+    let thumb: String?
+
+    var thumbURL: URL? { thumb.flatMap { URL(string: $0) } }
+    var isLP: Bool { format?.contains("LP") ?? false }
+}
+
+nonisolated struct MasterSearchPage: Decodable, Sendable {
+    let results: [MasterResult]
+}
+
+/// One version from `GET /masters/{id}/versions`.
+nonisolated struct MasterVersion: Decodable, Sendable {
+    let id: Int
+    let title: String
+    let label: String?
+    let country: String?
+    /// Such as "LP, Album, Mono".
+    let format: String?
+    let catno: String?
+    /// "1964" or "1964-07-10".
+    let released: String?
+    let thumb: String?
+
+    /// The same shape as a search result, so the engine treats both alike.
+    var searchResult: SearchResult {
+        SearchResult(
+            id: id, title: title, country: country,
+            year: released.map { String($0.prefix(4)) }.flatMap { $0 == "0" || $0.isEmpty ? nil : $0 },
+            label: label.map { [$0] }, catno: catno,
+            format: format.map { $0.components(separatedBy: ", ") }, thumb: thumb
+        )
+    }
+}
+
+nonisolated struct VersionsPage: Decodable, Sendable {
+    let pagination: Pagination
+    let versions: [MasterVersion]
 }

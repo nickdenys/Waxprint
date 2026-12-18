@@ -1,0 +1,75 @@
+{
+  "id": 36697189,
+  "title": "2112",
+  "country": "US",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "CS A5-SRM-1-1079-5 D SXT 1 5",
+      "description": "Side A, runout, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-CT8x T G.K.",
+      "description": "Side B, runout, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "JAMF",
+      "description": "Side A, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MASTERDISK",
+      "description": "Side B, stamped"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "PolyGram Distribution, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "J.A.M.F.",
+      "entity_type_name": "Mastered At"
+    },
+    {
+      "name": "Masterdisk",
+      "entity_type_name": "Lacquer Cut At"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Santa Maria",
+      "entity_type_name": "Plated At"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Terre Haute",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

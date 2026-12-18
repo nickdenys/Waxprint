@@ -1,0 +1,63 @@
+{
+  "id": 15495578,
+  "title": "2112",
+  "country": "US",
+  "year": 1976,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Repress"
+      ],
+      "text": "Santa Maria Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "JAMF",
+      "description": "Both sides, stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "1 S CS AS-SRM-1-1079 A2",
+      "description": "Side A, runout, etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "2 S CS BS-SRM-1-1079 B1",
+      "description": "Side B, runout, etched"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Santa Maria",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "J.A.M.F.",
+      "entity_type_name": "Mastered At"
+    }
+  ]
+}

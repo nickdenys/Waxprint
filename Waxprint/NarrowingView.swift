@@ -8,14 +8,16 @@ struct NarrowingView: View {
 
     @Environment(AppModel.self) private var model
     @State private var engine: NarrowingEngine
-    @State private var loading = true
+    /// Releases whose details were requested, loaded or not; never retried.
+    @State private var tried: Set<Int> = []
+    @State private var progress: (done: Int, total: Int)?
     @State private var error: String?
     @State private var voice = Voice()
     @State private var heard: String?
+    /// A runout reading that matched nothing gets one more listen, without
+    /// speaking the question again.
+    @State private var listenAgain: Turn?
     @AppStorage("voiceAnswers") private var voiceOn = true
-
-    /// Full details (runouts, plants, colors) load only for this many or fewer (ADR 4).
-    static let detailLimit = 30
 
     init(results: [SearchResult]) {
         self.results = results
@@ -24,8 +26,16 @@ struct NarrowingView: View {
 
     var body: some View {
         Group {
-            if loading {
-                ProgressView("Loading \(results.count) releases…")
+            if let progress {
+                ProgressView(value: Double(progress.done), total: Double(progress.total)) {
+                    Text("Loading details for \(progress.total) releases\u{2026}")
+                } currentValueLabel: {
+                    // About 50 a minute (ADR 4).
+                    Text(progress.total > 40 ? "\(progress.done) of \(progress.total). This can take a minute." : "\(progress.done) of \(progress.total)")
+                }
+                .padding()
+            } else if !pendingDetails.isEmpty {
+                ProgressView()
             } else if let match = engine.match {
                 ResultView(candidate: match, steps: engine.steps)
             } else if let question = engine.nextQuestion() {
@@ -38,14 +48,14 @@ struct NarrowingView: View {
                 }
                 .id(question)
                 // One turn per step, so a repeated question is spoken again.
-                .task(id: voiceOn ? Turn(question: question, step: engine.steps.count) : nil) {
-                    await converse(voiceOn ? question : nil)
+                .task(id: voiceOn ? turn(question) : nil) {
+                    await converse(voiceOn ? question : nil, again: listenAgain == turn(question, again: false))
                 }
             } else {
                 ComparisonView(engine: engine)
             }
         }
-        .navigationTitle(loading || engine.match != nil ? "" : "\(engine.candidates.count) left")
+        .navigationTitle(progress != nil || engine.match != nil ? "" : "\(engine.candidates.count) left")
         .navigationBarTitleDisplayMode(.inline)
         .safeAreaInset(edge: .bottom) {
             if let error { Text(error).font(.footnote).foregroundStyle(.red).padding() }
@@ -56,26 +66,37 @@ struct NarrowingView: View {
                 if !voiceOn { voice.finish() }
             }
         }
-        .task { await loadDetails() }
+        .task(id: pendingDetails) { await loadDetails(pendingDetails) }
         .onDisappear { voice.finish() }
     }
 
     private struct Turn: Hashable {
         let question: NarrowingEngine.Question
         let step: Int
+        var again = false
+    }
+
+    private func turn(_ question: NarrowingEngine.Question) -> Turn {
+        turn(question, again: listenAgain == turn(question, again: false))
+    }
+
+    private func turn(_ question: NarrowingEngine.Question, again: Bool) -> Turn {
+        Turn(question: question, step: engine.steps.count, again: again)
     }
 
     /// Speaks the question, then listens and answers it from what Nick says.
-    /// The buttons keep working throughout; a tap cancels this turn.
-    private func converse(_ question: NarrowingEngine.Question?) async {
-        heard = nil
+    /// The buttons keep working throughout; a tap cancels this turn. `again`
+    /// listens once more without speaking, keeping what was heard on screen.
+    private func converse(_ question: NarrowingEngine.Question?, again: Bool = false) async {
+        if !again { heard = nil }
         guard let question else { return }
-        await voice.speak(question.detail.prompt)
+        if !again { await voice.speak(question.detail.prompt) }
         guard !Task.isCancelled else { return }
         let side = question.detail.side
         let vocabulary = RunoutMatcher.vocabulary(side: side, candidates: engine.candidates)
         // Reading a runout takes longer, with pauses while tilting the record.
-        let pause: Duration = question.detail.kind == .runout ? .seconds(3) : .seconds(1.5)
+        let reading = question.detail.kind == .runout || question.detail.kind == .runoutReading
+        let pause: Duration = reading ? .seconds(3) : .seconds(1.5)
         let said: String
         do {
             said = try await voice.listen(vocabulary: vocabulary, pause: pause)
@@ -92,26 +113,46 @@ struct NarrowingView: View {
             case .cantTell: engine.skip(question)
             case nil:
                 // A whole runout read out loud answers a runout question too.
-                if question.detail.kind == .runout, engine.read(said, side: side, answering: question) { return }
-                heard = "Didn\u{2019}t catch an answer in \u{201C}\(said)\u{201D}. Tap one instead."
+                if reading, engine.read(said, side: side, answering: question) { return }
+                guard reading else {
+                    heard = "Didn\u{2019}t catch an answer in \u{201C}\(said)\u{201D}. Tap one instead."
+                    return
+                }
+                heard = "\u{201C}\(said)\u{201D} doesn\u{2019}t match any runout closely. Read it again, or type it."
+                if !again { listenAgain = turn(question, again: false) }
             }
         }
     }
 
-    private func loadDetails() async {
-        guard loading else { return }
-        defer { loading = false }
-        guard let discogs = model.discogs, results.count <= Self.detailLimit else { return }
+    /// Releases to load details for now: the engine wants them (few enough
+    /// left, or nothing left to ask from search data) and they weren't tried.
+    private var pendingDetails: [Int] {
+        guard engine.needsDetails else { return [] }
+        return engine.candidates.filter { $0.release == nil && !tried.contains($0.id) }.map(\.id)
+    }
+
+    private func loadDetails(_ ids: [Int]) async {
+        guard !ids.isEmpty else { return }
+        guard let discogs = model.discogs else { tried.formUnion(ids); return }
+        error = nil
+        progress = (0, ids.count)
+        defer { progress = nil }
         var releases: [Release] = []
         await withTaskGroup(of: Release?.self) { group in
-            for result in results {
-                group.addTask { try? await discogs.release(id: result.id) }
+            for id in ids {
+                group.addTask { try? await discogs.release(id: id) }
             }
-            for await release in group { if let release { releases.append(release) } }
+            for await release in group {
+                if let release { releases.append(release) }
+                progress?.done += 1
+            }
         }
-        if releases.count < results.count {
-            error = "Couldn't load \(results.count - releases.count) of the releases. Their questions use search data only."
+        guard !Task.isCancelled else { return }
+        if releases.count < ids.count {
+            error = "Couldn't load \(ids.count - releases.count) of the releases. Their questions use search data only."
         }
+        // Marked only now: changing pendingDetails earlier would cancel this load.
+        tried.formUnion(ids)
         engine.attach(releases)
     }
 }
@@ -138,9 +179,10 @@ private struct QuestionView: View {
                 Text(heard).font(.callout).foregroundStyle(.secondary).multilineTextAlignment(.center)
             }
             Spacer()
-            if question.detail.kind == .runout {
+            if question.detail.kind == .runout || question.detail.kind == .runoutReading {
+                let or = question.options.isEmpty ? "Type" : "Or type"
                 VStack(alignment: .leading, spacing: 4) {
-                    TextField(question.detail.side.map { "Or type the side \($0) runout" } ?? "Or type the runout", text: $typed)
+                    TextField(question.detail.side.map { "\(or) the side \($0) runout" } ?? "\(or) the runout", text: $typed)
                         .textFieldStyle(.roundedBorder)
                         .textInputAutocapitalization(.characters)
                         .autocorrectionDisabled()
@@ -152,20 +194,28 @@ private struct QuestionView: View {
                     }
                 }
             }
-            VStack(spacing: 12) {
-                ForEach(question.options, id: \.self) { option in
-                    Button { onAnswer(option) } label: {
-                        Text(option).font(.title3.weight(.medium)).frame(maxWidth: .infinity, minHeight: 44)
-                    }
-                    .buttonStyle(.borderedProminent)
-                }
-                Button { onAnswer(nil) } label: {
-                    Text("I can't tell").font(.title3).frame(maxWidth: .infinity, minHeight: 44)
-                }
-                .buttonStyle(.bordered)
+            // Countries can be 50 options; those scroll.
+            ViewThatFits(in: .vertical) {
+                answers
+                ScrollView { answers }.scrollBounceBehavior(.basedOnSize)
             }
         }
         .padding()
+    }
+
+    private var answers: some View {
+        VStack(spacing: 12) {
+            ForEach(question.options, id: \.self) { option in
+                Button { onAnswer(option) } label: {
+                    Text(option).font(.title3.weight(.medium)).frame(maxWidth: .infinity, minHeight: 44)
+                }
+                .buttonStyle(.borderedProminent)
+            }
+            Button { onAnswer(nil) } label: {
+                Text("I can't tell").font(.title3).frame(maxWidth: .infinity, minHeight: 44)
+            }
+            .buttonStyle(.bordered)
+        }
     }
 }
 

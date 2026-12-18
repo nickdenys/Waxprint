@@ -1,0 +1,37 @@
+{
+  "id": 20991838,
+  "title": "Revolver",
+  "country": "Brazil",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Odeon (Brasilian company)",
+      "catno": "BTL 1002"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Unofficial Release",
+        "Mono"
+      ],
+      "text": "Orange/Brown disc"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Label Code",
+      "value": "X 605"
+    },
+    {
+      "type": "Label Code",
+      "value": "X 606"
+    }
+  ],
+  "companies": []
+}

@@ -1,0 +1,57 @@
+{
+  "id": 16960140,
+  "title": "Magical Mystery Tour",
+  "country": "US",
+  "year": 1967,
+  "labels": [
+    {
+      "name": "Capitol Records",
+      "catno": "SMAL-2835"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "text": "Jacksonville Pressing"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A11 #2  2 0",
+      "description": "Runout A, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A5. 2 0",
+      "description": "Runout B, variant 1"
+    },
+    {
+      "type": "Pressing Plant ID",
+      "value": "0",
+      "description": "Etched in runouts"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-1-2835-A11 0",
+      "description": "Runout A, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SMAL-2-2835-A7 0",
+      "description": "Runout B, variant 2"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Capitol Records Pressing Plant, Jacksonville",
+      "entity_type_name": "Pressed By"
+    }
+  ]
+}

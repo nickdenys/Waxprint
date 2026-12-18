@@ -1,0 +1,66 @@
+{
+  "id": 16696740,
+  "title": "2112",
+  "country": null,
+  "year": 1976,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Label Code",
+      "value": "SRM-1-1079 A",
+      "description": "Side A"
+    },
+    {
+      "type": "Label Code",
+      "value": "SRM-1-1079 B",
+      "description": "Side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "CP-A*3-SRM-1-1079 y C JAMF",
+      "description": "Side A / etched [except JAMF, C / stamped], *NOTE: between the \"A\" and \"3\" is a character that has been scratched out in the deadwax"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B-CP MASTERDISK G.K.",
+      "description": "Side B / etched [except MASTERDISK / stamped]"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Toronto Sound Studios",
+      "entity_type_name": "Recorded At"
+    },
+    {
+      "name": "Core Music Publishing",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Copyright (c)"
+    }
+  ]
+}

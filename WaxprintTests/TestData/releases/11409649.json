@@ -1,0 +1,71 @@
+{
+  "id": 11409649,
+  "title": "Tapestry",
+  "country": "Netherlands",
+  "year": 0,
+  "labels": [
+    {
+      "name": "Ode Records (2)",
+      "catno": "85337 IT"
+    },
+    {
+      "name": "A&M Records",
+      "catno": "85337 IT"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album"
+      ],
+      "text": "Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Rights Society",
+      "value": "STEMRA"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "85337-A",
+      "description": "Side 1 Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "85337-B",
+      "description": "Side 2 Label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "C 85337 A-1",
+      "description": "Side 1 Runout (stamped"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "C 85337 B-1",
+      "description": "Side 2 Runout (stamped"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Ariola Eurodisc GmbH",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Ariola Eurodisc GmbH",
+      "entity_type_name": "Made By"
+    },
+    {
+      "name": "Mohndruck Reinhard Mohn OHG",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Screen Gems-Columbia Music, Inc.",
+      "entity_type_name": "Published By"
+    }
+  ]
+}

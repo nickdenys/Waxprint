@@ -1,0 +1,84 @@
+{
+  "id": 13018901,
+  "title": "2112",
+  "country": "US",
+  "year": 1976,
+  "labels": [
+    {
+      "name": "Mercury",
+      "catno": "SRM-1-1079"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Repress",
+        "Stereo"
+      ],
+      "text": "Pitman Pressing, Gatefold"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Pressing Plant ID",
+      "value": "P",
+      "description": "Small “ᴘ” stamped in runouts"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 A",
+      "description": "Side A label matrix"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "SRM-1-1079 B",
+      "description": "Side B label matrix"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "CP-A4-SRM-1-1079  JAMF C P",
+      "description": "Side A runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "CPB3-SRM-1-1079  JAMF A P",
+      "description": "Side B runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "CP-A4-SRM-1-1079 JAMF P",
+      "description": "Side A runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "CPB3-SRM-1-1079   JAMF  P",
+      "description": "Side B runout, variant 2"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Manufactured By"
+    },
+    {
+      "name": "Phonogram, Inc.",
+      "entity_type_name": "Marketed By"
+    },
+    {
+      "name": "Phonodisc, Inc.",
+      "entity_type_name": "Distributed By"
+    },
+    {
+      "name": "Columbia Records Pressing Plant, Pitman",
+      "entity_type_name": "Pressed By"
+    },
+    {
+      "name": "J.A.M.F.",
+      "entity_type_name": "Mastered At"
+    }
+  ]
+}

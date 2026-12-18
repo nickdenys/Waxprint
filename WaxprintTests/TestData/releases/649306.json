@@ -1,0 +1,232 @@
+{
+  "id": 649306,
+  "title": "A Hard Day's Night",
+  "country": "UK",
+  "year": 1964,
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PMC 1230"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Mono"
+      ],
+      "text": "Garrod & Lofthouse Sleeve"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Other",
+      "value": "KT",
+      "description": "Tax code"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.481",
+      "description": "A side label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX.482",
+      "description": "B side label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N",
+      "description": "A side runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N",
+      "description": "B side runout, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N MH 1",
+      "description": "A side runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N PR 1",
+      "description": "B side runout, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N OA  2",
+      "description": "A side runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N OM  5",
+      "description": "B side runout, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N G AM",
+      "description": "A side runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N G TO 7",
+      "description": "B side runout, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N G RH 1",
+      "description": "A side runout, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N G AH 6",
+      "description": "B side runout, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N R GA",
+      "description": "A side runout, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N G HD",
+      "description": "B side runout, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N G RG 3",
+      "description": "A side runout, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N G GM",
+      "description": "B side runout, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N R TL 3",
+      "description": "A side runout, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX482 - 3N R LA 4",
+      "description": "B side runout, variant 8"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N AAD 3",
+      "description": "A side runout, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N RTA 4",
+      "description": "B side runout, variant 9"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N R HG",
+      "description": "A side runout, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N R OH",
+      "description": "B side runout, variant 10"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N TO 5",
+      "description": "A side runout, variant 11"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N G GP 5",
+      "description": "B side runout, variant 11"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N R D D 4",
+      "description": "A side runout, variant 12"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 -3N GLM 13",
+      "description": "B side runout, variant 12"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481 - 3N R RT",
+      "description": "A side runout, variant 13"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482 - 3N R GH",
+      "description": "B side runout, variant 13"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N H 2",
+      "description": "A side runout, variant 14"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 482-3N G",
+      "description": "B side runout, variant 14"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N G MR 5",
+      "description": "A side runout, variant 15"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N G MR 5",
+      "description": "B side runout, variant 15"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N R GT 2",
+      "description": "A side runout , variant 16"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "XEX 481-3N G HP 3",
+      "description": "B side runout, variant 16"
+    }
+  ],
+  "companies": [
+    {
+      "name": "The Parlophone Co. Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "E.M.I. Records Limited",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Electric & Musical Industries Ltd.",
+      "entity_type_name": "Record Company"
+    },
+    {
+      "name": "Northern Songs Music Ltd.",
+      "entity_type_name": "Published By"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Printed By"
+    },
+    {
+      "name": "Garrod & Lofthouse Ltd.",
+      "entity_type_name": "Made By"
+    },
+    {
+      "name": "The Gramophone Co. Ltd.",
+      "entity_type_name": "Pressed By"
+    }
+  ],
+  "master_id": 24003
+}
