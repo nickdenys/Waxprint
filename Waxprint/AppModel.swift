@@ -19,4 +19,12 @@ final class AppModel {
         #endif
         discogs = token.map { DiscogsClient(token: $0) }
     }
+
+    /// Looks up the Discogs username on launch when it isn't saved yet (ADR 2).
+    /// Settings shows it through `@AppStorage("discogsUsername")`.
+    func loadUsernameIfNeeded() async {
+        guard let discogs, (UserDefaults.standard.string(forKey: "discogsUsername") ?? "").isEmpty,
+              let identity = try? await discogs.identity() else { return }
+        UserDefaults.standard.set(identity.username, forKey: "discogsUsername")
+    }
 }

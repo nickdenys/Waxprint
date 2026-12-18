@@ -1,6 +1,51 @@
 import Foundation
+import Synchronization
 import Testing
 @testable import Waxprint
+
+struct DiscogsClientTests {
+    @Test func overlappingRequestsStayWithinTheLimit() async throws {
+        let config = URLSessionConfiguration.ephemeral
+        config.protocolClasses = [StubDiscogs.self]
+        var limiter = RateLimiter()
+        limiter.limit = 2
+        limiter.window = 1
+        let client = DiscogsClient(token: "test", session: URLSession(configuration: config), limiter: limiter)
+
+        try await withThrowingTaskGroup(of: Void.self) { group in
+            for _ in 0..<5 {
+                group.addTask { _ = try await client.releases(barcode: "0602567098348") }
+            }
+            try await group.waitForAll()
+        }
+
+        let times = StubDiscogs.requestTimes.withLock { $0 }.sorted()
+        #expect(times.count == 5)
+        // At most 2 requests in any 1-second window: each request is at least
+        // a window after the one two before it.
+        for i in 2..<times.count {
+            #expect(times[i].timeIntervalSince(times[i - 2]) >= 0.95)
+        }
+    }
+}
+
+/// Answers every request with an empty search page and records when it arrived.
+nonisolated final class StubDiscogs: URLProtocol {
+    static let requestTimes = Mutex<[Date]>([])
+
+    override class func canInit(with request: URLRequest) -> Bool { true }
+    override class func canonicalRequest(for request: URLRequest) -> URLRequest { request }
+
+    override func startLoading() {
+        Self.requestTimes.withLock { $0.append(.now) }
+        let response = HTTPURLResponse(url: request.url!, statusCode: 200, httpVersion: nil, headerFields: nil)!
+        client?.urlProtocol(self, didReceive: response, cacheStoragePolicy: .notAllowed)
+        client?.urlProtocol(self, didLoad: Data(#"{"results":[]}"#.utf8))
+        client?.urlProtocolDidFinishLoading(self)
+    }
+
+    override func stopLoading() {}
+}
 
 struct RateLimiterTests {
     let start = Date(timeIntervalSinceReferenceDate: 0)
@@ -31,5 +76,13 @@ struct RateLimiterTests {
         #expect(limiter.delay(at: start + 1) == 6)
         // The next attempt goes out and gets a fresh count.
         #expect(limiter.delay(at: start + 7) == 0)
+    }
+
+    @Test func pausesAWholeWindowAfterA429() {
+        var limiter = RateLimiter()
+        limiter.recordRequest(at: start)
+        limiter.recordRateLimited(at: start + 1)
+        #expect(limiter.delay(at: start + 31) == 30)
+        #expect(limiter.delay(at: start + 61) == 0)
     }
 }

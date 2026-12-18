@@ -22,11 +22,12 @@ actor DiscogsClient {
 
     private let token: String
     private let session: URLSession
-    private var limiter = RateLimiter()
+    private var limiter: RateLimiter
 
-    init(token: String, session: URLSession = .shared) {
+    init(token: String, session: URLSession = .shared, limiter: RateLimiter = RateLimiter()) {
         self.token = token
         self.session = session
+        self.limiter = limiter
     }
 
     func identity() async throws -> DiscogsIdentity {
@@ -51,9 +52,12 @@ actor DiscogsClient {
         request.setValue("Discogs token=\(token)", forHTTPHeaderField: "Authorization")
         request.setValue(Self.userAgent, forHTTPHeaderField: "User-Agent")
 
-        for _ in 0..<5 {
-            let wait = limiter.delay(at: .now)
-            if wait > 0 { try await Task.sleep(for: .seconds(wait)) }
+        for _ in 0..<3 {
+            // Other requests run while this one sleeps, so check again after every
+            // wait, and record the request before the next suspension point.
+            while case let wait = limiter.delay(at: .now), wait > 0 {
+                try await Task.sleep(for: .seconds(wait))
+            }
             limiter.recordRequest(at: .now)
 
             let (data, response) = try await session.data(for: request)
@@ -64,7 +68,7 @@ actor DiscogsClient {
                 limiter.recordResponse(remaining: remaining)
                 return try JSONDecoder().decode(T.self, from: data)
             case 429:
-                limiter.recordResponse(remaining: 0)
+                limiter.recordRateLimited(at: .now)
             case 401, 403:
                 throw DiscogsError.unauthorized
             default:

@@ -20,7 +20,7 @@ Run the tests with:
 xcodebuild test -project Waxprint.xcodeproj -scheme Waxprint -destination 'platform=iOS Simulator,name=iPhone 17' CODE_SIGNING_ALLOWED=NO
 ```
 
-Debug builds fall back to a `DISCOGS_TOKEN` environment variable when the Keychain has no token, so a simulator run can use the Amp secret: `SIMCTL_CHILD_DISCOGS_TOKEN=… xcrun simctl launch …`, or `TEST_RUNNER_DISCOGS_TOKEN=…` for `xcodebuild test`. The Mac mirror doesn't copy the secret; forward a port with `mac_sidecar` to pass it across.
+Debug builds fall back to a `DISCOGS_TOKEN` environment variable when the Keychain has no token, so a simulator run can use the Amp secret: `SIMCTL_CHILD_DISCOGS_TOKEN=… xcrun simctl launch …`, or `TEST_RUNNER_DISCOGS_TOKEN=…` for `xcodebuild test`. The Mac mirror only copies tracked files, so the secret doesn't reach the Mac on its own. To pass it across, serve it once from the orb on a local port, forward that port with `mac_sidecar` (`forward_ports`), fetch it into `/tmp` on the Mac with `curl`, then stop the server.
 
 The project uses folder-synced groups, so new files in `Waxprint/` and `WaxprintTests/` join their target without editing `project.pbxproj`.
 

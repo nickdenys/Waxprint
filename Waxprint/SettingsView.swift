@@ -50,8 +50,12 @@ struct SettingsView: View {
 
     private func save() async {
         let token = discogsToken.trimmingCharacters(in: .whitespacesAndNewlines)
-        Keychain.set(token, for: Keychain.discogsToken)
-        Keychain.set(anthropicKey.trimmingCharacters(in: .whitespacesAndNewlines), for: Keychain.anthropicAPIKey)
+        let savedToken = Keychain.set(token, for: Keychain.discogsToken)
+        let savedKey = Keychain.set(anthropicKey.trimmingCharacters(in: .whitespacesAndNewlines), for: Keychain.anthropicAPIKey)
+        guard savedToken && savedKey else {
+            error = "Couldn't save to the Keychain. Try again."
+            return
+        }
         model.reloadKeys()
         username = ""
         error = nil

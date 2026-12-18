@@ -15,14 +15,22 @@ enum Keychain {
         return String(data: data, encoding: .utf8)
     }
 
-    /// Stores `value`, or deletes the item when `value` is empty.
-    static func set(_ value: String, for account: String) {
-        SecItemDelete(baseQuery(account) as CFDictionary)
-        guard !value.isEmpty else { return }
-        var item = baseQuery(account)
-        item[kSecValueData as String] = Data(value.utf8)
+    /// Stores `value`, or deletes the item when `value` is empty. Returns false
+    /// when the Keychain refused; an existing value is then left as it was.
+    static func set(_ value: String, for account: String) -> Bool {
+        let query = baseQuery(account)
+        if value.isEmpty {
+            let status = SecItemDelete(query as CFDictionary)
+            return status == errSecSuccess || status == errSecItemNotFound
+        }
+        let data = Data(value.utf8)
+        let status = SecItemUpdate(query as CFDictionary, [kSecValueData as String: data] as CFDictionary)
+        guard status == errSecItemNotFound else { return status == errSecSuccess }
+
+        var item = query
+        item[kSecValueData as String] = data
         item[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
-        SecItemAdd(item as CFDictionary, nil)
+        return SecItemAdd(item as CFDictionary, nil) == errSecSuccess
     }
 
     private static func baseQuery(_ account: String) -> [String: Any] {
