@@ -18,7 +18,7 @@ Nick's part:
 
 Build side:
 
-- [ ] Create the Xcode project `Waxprint` (SwiftUI, iOS 27, no third-party packages) and register the bundle ID
+- [x] Create the Xcode project `Waxprint` (SwiftUI, iOS 27, no third-party packages) and register the bundle ID (`com.nickdenys.waxprint`, team 92899GKCYJ)
 - [ ] Upload a first empty build to TestFlight and install it on Nick's iPhone
 - [ ] Write a script that downloads the 20 test releases (and their masters' version lists) from Discogs into the repo, for the tests
 
