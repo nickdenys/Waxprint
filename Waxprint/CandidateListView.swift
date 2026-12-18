@@ -17,6 +17,14 @@ struct CandidateListView: View {
                 ContentUnavailableView("No vinyl releases", systemImage: "record.circle", description: Text("Discogs has no vinyl release with barcode \(barcode)."))
             } else if let results {
                 List {
+                    if results.count > 1 {
+                        Section {
+                            NavigationLink { NarrowingView(results: results) } label: {
+                                Label("Narrow down", systemImage: "line.3.horizontal.decrease.circle")
+                                    .font(.headline)
+                            }
+                        }
+                    }
                     Section {
                         ForEach(results) { result in
                             Button { openURL(result.discogsURL) } label: { CandidateRow(result: result) }

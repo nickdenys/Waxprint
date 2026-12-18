@@ -65,14 +65,15 @@ Status: Doing. Everything is built. Searching the live API with the app's client
 
 ## Slice 2: Narrow down to one release with taps
 
-Status: Todo
+Status: Doing. The engine and screens work without Claude, using questions the app words itself. On the saved data, 9 of the 10 barcoded records end on the right release, with 1.7 questions on average and never a wrong single match. Wish You Were Here (25885156) ends beside 9180570: the two differ only in Discogs' notes (the catalog number printed on the inner sleeve), which the engine can't read. Claude reading the notes is the planned fix. The Claude client waits for the Anthropic API key.
 
-- [ ] Narrowing engine: the candidate list, how each detail splits it, and the record of which answers kept each release
-- [ ] Load full release details once 30 or fewer candidates are left, cached on disk
+- [x] Narrowing engine: the candidate list, how each detail splits it, and the record of which answers kept each release
+- [x] Load full release details once 30 or fewer candidates are left, cached on disk
+- [x] Script that saves the barcode searches and release details for the 10 barcoded test records (`scripts/fetch-testdata.sh`)
 - [ ] Claude client using structured outputs: next question, and which candidates an answer fits
-- [ ] Question screen: big answer buttons, a text field, and "I can't tell" / "skip"
-- [ ] Result screen with the evidence, plus the side-by-side comparison when the list stops shrinking
-- [ ] Unit tests for the engine on the saved test data, with recorded Claude replies
+- [ ] Question screen: big answer buttons, a text field, and "I can't tell" / "skip" (buttons and "I can't tell" are done; the text field needs Claude)
+- [x] Result screen with the evidence, plus the side-by-side comparison when the list stops shrinking
+- [ ] Unit tests for the engine on the saved test data, with recorded Claude replies (engine tests are done; recorded Claude replies come with the client)
 
 **Done when** all 10 barcoded test records end on the correct release, none ends on a wrong single release, and the app needs 5 questions or fewer on average.
 
