@@ -1,0 +1,800 @@
+{
+  "id": 37196508,
+  "status": "Accepted",
+  "year": 2026,
+  "resource_url": "https://api.discogs.com/releases/37196508",
+  "uri": "https://www.discogs.com/release/37196508-John-Williams-4-Star-Wars-スターウォーズ-",
+  "artists": [
+    {
+      "name": "John Williams (4)",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 273394,
+      "resource_url": "https://api.discogs.com/artists/273394",
+      "thumbnail_url": "https://i.discogs.com/UWlO46mR5sOZ8V35t2qNS_BxvgSUReMuOHcgmHg0S-g/rs:fit/g:sm/q:90/h:466/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI3MzM5/NC0xNDA1NzgyODQy/LTUxNTguanBlZw.jpeg"
+    }
+  ],
+  "artists_sort": "John Williams (4)",
+  "labels": [
+    {
+      "name": "Walt Disney Records",
+      "catno": "UWJD-9047/51",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 30630,
+      "resource_url": "https://api.discogs.com/labels/30630",
+      "thumbnail_url": "https://i.discogs.com/d7-0C0zcoaallEBV4K5zyWDzAp6m-fOMTgjKZE1yQEs/rs:fit/g:sm/q:90/h:202/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNjMw/LTE0OTYxNzAwODIt/NTI1MC5wbmc.jpeg"
+    },
+    {
+      "name": "Lucasfilm Ltd.",
+      "catno": "UWJD-9047/51",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 267882,
+      "resource_url": "https://api.discogs.com/labels/267882",
+      "thumbnail_url": "https://i.discogs.com/8_ItqJsGd06bVcTRIOA-IMEwG0dOCBNJgZnJBoB_2fg/rs:fit/g:sm/q:90/h:240/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2Nzg4/Mi0xMzM5MTk1MjAy/LTU0ODguanBlZw.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "2",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "text": "Blue [Translucent]"
+    },
+    {
+      "name": "Vinyl",
+      "qty": "2",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "text": "Red [Translucent]"
+    },
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "text": "Green [Translucent]"
+    },
+    {
+      "name": "Box Set",
+      "qty": "1",
+      "descriptions": [
+        "Limited Edition"
+      ]
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 11,
+    "want": 46,
+    "rating": {
+      "count": 2,
+      "average": 5.0
+    },
+    "submitter": {
+      "username": "Movies_Music_Japan",
+      "resource_url": "https://api.discogs.com/users/Movies_Music_Japan"
+    },
+    "contributors": [
+      {
+        "username": "Movies_Music_Japan",
+        "resource_url": "https://api.discogs.com/users/Movies_Music_Japan"
+      },
+      {
+        "username": "Agathusia",
+        "resource_url": "https://api.discogs.com/users/Agathusia"
+      },
+      {
+        "username": "hausofluke",
+        "resource_url": "https://api.discogs.com/users/hausofluke"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 6,
+  "date_added": "2026-04-28T04:13:57-07:00",
+  "date_changed": "2026-06-24T19:52:40-07:00",
+  "num_for_sale": 0,
+  "lowest_price": null,
+  "title": "Star Wars = スター・ウォーズ ",
+  "country": "Japan",
+  "released": "2026-04-24",
+  "notes": "Limited edition bundles including [r=35764129], [r=35764138] and [r=35764165] purchased through Disney Music Emporium Japan came with a bonus case which houses all three albums, a slip mat featuring an image of the Death Star II, a Star Wars tote bag and pins featuring the album covers.\n\n℗ 2018 © 2026 & TM Lucasfilm Ltd.\nMade in Japan.",
+  "released_formatted": "24 Apr 2026",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "4988031841983",
+      "description": "A New Hope"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9024 A",
+      "description": "Side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9024 B 3",
+      "description": "Side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9025 A2 5",
+      "description": "Side C"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9025 B3 4",
+      "description": "Side D"
+    },
+    {
+      "type": "Barcode",
+      "value": "4988031841990",
+      "description": "The Empire Strikes Back"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9026 A2 3",
+      "description": "Side E"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9026 B 3",
+      "description": "Side F"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9027 A 3",
+      "description": "Side G"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9027 B 4",
+      "description": "Side H"
+    },
+    {
+      "type": "Barcode",
+      "value": "4988031842003",
+      "description": "Return Of The Jedi"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9051 #1 A1 (12) ✧✧"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9051 #1 B1 (15) ✧✧"
+    }
+  ],
+  "videos": [],
+  "genres": [
+    "Stage & Screen"
+  ],
+  "styles": [
+    "Score"
+  ],
+  "tracklist": [
+    {
+      "position": "",
+      "type_": "heading",
+      "title": "Star Wars: A New Hope = スター・ウォーズ / 新たなる希望",
+      "duration": ""
+    },
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Main Title",
+      "duration": ""
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Imperial Attack",
+      "duration": ""
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Princess Leia's Theme",
+      "duration": ""
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "The Desert And The Robot Auction",
+      "duration": ""
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Ben's Death And TIE Fighter Attack",
+      "duration": ""
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "The Little People Work",
+      "duration": ""
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Rescue Of The Princess",
+      "duration": ""
+    },
+    {
+      "position": "B4",
+      "type_": "track",
+      "title": "Inner City",
+      "duration": ""
+    },
+    {
+      "position": "B5",
+      "type_": "track",
+      "title": "Cantina Band",
+      "duration": ""
+    },
+    {
+      "position": "C1",
+      "type_": "track",
+      "title": "The Land Of The Sand People",
+      "duration": ""
+    },
+    {
+      "position": "C2",
+      "type_": "track",
+      "title": "Mouse Robot And Blasting Off",
+      "duration": ""
+    },
+    {
+      "position": "C3",
+      "type_": "track",
+      "title": "The Return Home",
+      "duration": ""
+    },
+    {
+      "position": "C4",
+      "type_": "track",
+      "title": "The Walls Converge",
+      "duration": ""
+    },
+    {
+      "position": "C5",
+      "type_": "track",
+      "title": "The Princess Appears",
+      "duration": ""
+    },
+    {
+      "position": "D1",
+      "type_": "track",
+      "title": "The Last Battle",
+      "duration": ""
+    },
+    {
+      "position": "D2",
+      "type_": "track",
+      "title": "The Throne Room And End Title",
+      "duration": ""
+    },
+    {
+      "position": "",
+      "type_": "heading",
+      "title": "Star Wars: The Empire Strikes Back = スター・ウォーズ / 帝国の逆襲",
+      "duration": ""
+    },
+    {
+      "position": "E1",
+      "type_": "track",
+      "title": "Star Wars (Main Theme)",
+      "duration": ""
+    },
+    {
+      "position": "E2",
+      "type_": "track",
+      "title": "Yoda's Theme",
+      "duration": ""
+    },
+    {
+      "position": "E3",
+      "type_": "track",
+      "title": "The Training of a Jedi Knight",
+      "duration": ""
+    },
+    {
+      "position": "E4",
+      "type_": "track",
+      "title": "The Heroics of Luke and Han",
+      "duration": ""
+    },
+    {
+      "position": "F1",
+      "type_": "track",
+      "title": "The Imperial March (Darth Vader's Theme)",
+      "duration": ""
+    },
+    {
+      "position": "F2",
+      "type_": "track",
+      "title": "Departure of Boba Fett",
+      "duration": ""
+    },
+    {
+      "position": "F3",
+      "type_": "track",
+      "title": "Han Solo and the Princess",
+      "duration": ""
+    },
+    {
+      "position": "F4",
+      "type_": "track",
+      "title": "Hyperspace",
+      "duration": ""
+    },
+    {
+      "position": "F5",
+      "type_": "track",
+      "title": "The Battle in the Snow",
+      "duration": ""
+    },
+    {
+      "position": "G1",
+      "type_": "track",
+      "title": "The Asteroid Field",
+      "duration": ""
+    },
+    {
+      "position": "G2",
+      "type_": "track",
+      "title": "The City in the Clouds",
+      "duration": ""
+    },
+    {
+      "position": "G3",
+      "type_": "track",
+      "title": "Rebels at Bay",
+      "duration": ""
+    },
+    {
+      "position": "G4",
+      "type_": "track",
+      "title": "Yoda and the Force",
+      "duration": ""
+    },
+    {
+      "position": "H1",
+      "type_": "track",
+      "title": "The Duel",
+      "duration": ""
+    },
+    {
+      "position": "H2",
+      "type_": "track",
+      "title": "The Magic Tree",
+      "duration": ""
+    },
+    {
+      "position": "H3",
+      "type_": "track",
+      "title": "Lando's Palace",
+      "duration": ""
+    },
+    {
+      "position": "H4",
+      "type_": "track",
+      "title": "Finale",
+      "duration": ""
+    },
+    {
+      "position": "",
+      "type_": "heading",
+      "title": "Star Wars: Return Of The Jedi = スター・ウォーズ / ジェダイの帰還",
+      "duration": ""
+    },
+    {
+      "position": "I1",
+      "type_": "track",
+      "title": "Main Title (The Story Continues)",
+      "duration": ""
+    },
+    {
+      "position": "I2",
+      "type_": "track",
+      "title": "Into The Trap",
+      "duration": ""
+    },
+    {
+      "position": "I3",
+      "type_": "track",
+      "title": "Luke And Leia",
+      "duration": ""
+    },
+    {
+      "position": "I4",
+      "type_": "track",
+      "title": "Parade Of The Ewoks",
+      "duration": ""
+    },
+    {
+      "position": "I5",
+      "type_": "track",
+      "title": "Han Solo Returns (At The Court Of Jabba The Hutt)",
+      "duration": ""
+    },
+    {
+      "position": "I6",
+      "type_": "track",
+      "title": "Lapti Nek (Jabba's Palace Band)",
+      "duration": ""
+    },
+    {
+      "position": "J1",
+      "type_": "track",
+      "title": "The Forest Battle",
+      "duration": ""
+    },
+    {
+      "position": "J2",
+      "type_": "track",
+      "title": "Rebel Briefing",
+      "duration": ""
+    },
+    {
+      "position": "J3",
+      "type_": "track",
+      "title": "The Emperor",
+      "duration": ""
+    },
+    {
+      "position": "J4",
+      "type_": "track",
+      "title": "The Return Of The Jedi",
+      "duration": ""
+    },
+    {
+      "position": "J5",
+      "type_": "track",
+      "title": "Ewok Celebration And Finale",
+      "duration": ""
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/WhYfMT9U7qb4qOvvtXXhNzSn7cZ7lTPiIRGxkT9ludw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTMtNTc1MS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/WhYfMT9U7qb4qOvvtXXhNzSn7cZ7lTPiIRGxkT9ludw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTMtNTc1MS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/iXgFkgCmWqDP7nxjWhyJ60i2WsuE0Leg3_NF6EX8M-E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTMtNTc1MS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/SUTUAhcvoiAQnTUJdcUCmVVfOclz-ln6CxzPJXj076c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktMTUzNi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/SUTUAhcvoiAQnTUJdcUCmVVfOclz-ln6CxzPJXj076c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktMTUzNi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/G4vruH-Ie3j1Zlw1ulNOaRkwOXDfpfb1kvI1_p68A38/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktMTUzNi5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/Du7LetpE2lUCCO0tngQV7mLsinWQSAbXrzzSDsFGLrg/rs:fit/g:sm/q:90/h:600/w:67/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/ODYtMjgyNi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/Du7LetpE2lUCCO0tngQV7mLsinWQSAbXrzzSDsFGLrg/rs:fit/g:sm/q:90/h:600/w:67/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/ODYtMjgyNi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/DYsUL3NoMUyNNrzs7Bk9wnMQDSO3k4ykg6RWqy7v-d8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/ODYtMjgyNi5qcGVn.jpeg",
+      "width": 67,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/6gYlesyLN-nWdZ2ewt-Xso_6DPJHwLBLVyVHcWosQcE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtMTY4MS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/6gYlesyLN-nWdZ2ewt-Xso_6DPJHwLBLVyVHcWosQcE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtMTY4MS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/xJhmVtVhL68YzRI_x5yPfBPUrXZ7I5RyjoXMTAl4vQo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtMTY4MS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/5HGmpSMcKg05aJhiWLarvu8WsrhVZFo1cmwkcHu7Vzk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtMTY4NS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/5HGmpSMcKg05aJhiWLarvu8WsrhVZFo1cmwkcHu7Vzk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtMTY4NS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/DrqwhMZKEs-71hGLzKDLIpeIP55E_iHDPlFcugex6D0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtMTY4NS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/UjsbIUh4KCjBt1Lq_mz7UGYDELwh1zBJx71Fb1oBcOo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtMjg4Ni5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/UjsbIUh4KCjBt1Lq_mz7UGYDELwh1zBJx71Fb1oBcOo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtMjg4Ni5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/i_29TAJdwgS7NQGmRqVRnD4IfubMJtHK9otaW3kvYBk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtMjg4Ni5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/MeH1c7qG2L5lSiFjT0BGynkCL-Bp2cRBS9KPFfyBQ_U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtOTY2MS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/MeH1c7qG2L5lSiFjT0BGynkCL-Bp2cRBS9KPFfyBQ_U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtOTY2MS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/5DXFS5dixdt9JkQ9KwQ_3PZucBQeARTmmc1R0Kvyk3k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtOTY2MS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/ZSHtBeJcjsnfjg2hg8KUPnuohmt6uLGMUqi54VdzUPc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtNDU0Mi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/ZSHtBeJcjsnfjg2hg8KUPnuohmt6uLGMUqi54VdzUPc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtNDU0Mi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/MHeET-cj_h54fL5FL6tGXEyQYOCqYacZFtCypiGlBWc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtNDU0Mi5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/pRHI43Xkzu8qhiiMnrPOrqQUq9LAR0g-fclLZdLgm6I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtMzA4Ni5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/pRHI43Xkzu8qhiiMnrPOrqQUq9LAR0g-fclLZdLgm6I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtMzA4Ni5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/Iq_xLV_g5eZ1cGLT9HTl8qcMZaKt3YMvnvxXLCJG1vg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtMzA4Ni5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/PWAi5VDdKkyl1fFvvNah4IM9wF72qzC1tKPO-C5MwOw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTctOTc5My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/PWAi5VDdKkyl1fFvvNah4IM9wF72qzC1tKPO-C5MwOw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTctOTc5My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/oXip1Z5_dMgeppT2vdqNzua92ILRF_shCToAVPIZ2oE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTctOTc5My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/GaDDHIRs27SA1pq7TW99_CRRpRgNQnyZjhdx-vJnZcI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDItNjI2MS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/GaDDHIRs27SA1pq7TW99_CRRpRgNQnyZjhdx-vJnZcI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDItNjI2MS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/qL6k_BAJEfxkTqdGav6IDjzJ7DlShhREp091g_YLPMc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDItNjI2MS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/Q90ptjfuQ7v3A7vD7H3b4CR3-WqfvGuFIOpVv7ghlQI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTctMjgwMy5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/Q90ptjfuQ7v3A7vD7H3b4CR3-WqfvGuFIOpVv7ghlQI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTctMjgwMy5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/uzAfckJiTbKNEmXS11D529wr8YTSJ2Y0rOjVkQiDUEo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTctMjgwMy5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/50xnxL5ig3H4ImQln54DePEwWdnZ6lSWZX2swt7nXqo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDEtOTc1My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/50xnxL5ig3H4ImQln54DePEwWdnZ6lSWZX2swt7nXqo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDEtOTc1My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/RRrmUaZxPegyyLWWAl0SPM0KT_W4L7gys0LaW_NcCoI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDEtOTc1My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/esjMVlZaPGnNRXtJhYbWcTIx8CjWqbQMzwzuu1doPgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktODQ3OS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/esjMVlZaPGnNRXtJhYbWcTIx8CjWqbQMzwzuu1doPgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktODQ3OS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/-hvMNPnARsT-zWYbsbaTS_Gy3d4F24kFeN2aGrLUunQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktODQ3OS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/syAiDIifKkqG3rttnnmDH6FtnyaK3by9la1O1CjfUYI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktNzY0Ny5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/syAiDIifKkqG3rttnnmDH6FtnyaK3by9la1O1CjfUYI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktNzY0Ny5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/_Gfw97vLgFKsrCT07JJXirddFPepNU6yheSrBAk_ICE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktNzY0Ny5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/rabK-sXaVTdu7erYx9Sy6nhr2XVtVe7ipiyUXGDQdjw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtNTk0NS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/rabK-sXaVTdu7erYx9Sy6nhr2XVtVe7ipiyUXGDQdjw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtNTk0NS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/LwiiSExYGheoC-vfUg-8ci71xQaMIGWHRuj6HKQhZQQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtNTk0NS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/KEqUvdrYuHWMXnFzLQZbbFn2eY1S1qexsKm1THrjNds/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDgtMzc3My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/KEqUvdrYuHWMXnFzLQZbbFn2eY1S1qexsKm1THrjNds/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDgtMzc3My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/YjRHfizdTnHPGU_uyDEj0PHP_yZpGSrBCPiMjzE0xjc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDgtMzc3My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/HblBXuGeyL5xxanutakn7-0ihsHQ56cb0XFjuyOlUfo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtMTEzMC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/HblBXuGeyL5xxanutakn7-0ihsHQ56cb0XFjuyOlUfo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtMTEzMC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/JDC5V2XlwFyY6DpAPzY6f5gF9TOiHJ4vgZ0Dgn1F4ak/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtMTEzMC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/W7DZuvoi1DAZWHqxJ3yt193emSznREZW-Vi9aYbu6d4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTktNzIyNy5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/W7DZuvoi1DAZWHqxJ3yt193emSznREZW-Vi9aYbu6d4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTktNzIyNy5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/yIF5vD3UtTaZZfOqAVNbumYAIX2KnEDZs1i3rMguPyQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTktNzIyNy5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/BRtjo6554JudJ5C4PHE3roYdYeLv7NXItZhXAzrSKfg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDEtOTM0NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/BRtjo6554JudJ5C4PHE3roYdYeLv7NXItZhXAzrSKfg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDEtOTM0NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/wiXVypTFFqFDZDMtrXPg4vfCuvy9IEr1sDftWfcO4Jk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDEtOTM0NC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/D5wxcSBdLA1tCWBJ5G5yDOpjZV_R1TcI1pbgCnz5DLU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtOTI3NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/D5wxcSBdLA1tCWBJ5G5yDOpjZV_R1TcI1pbgCnz5DLU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtOTI3NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/SLyqyim5Hrmi4LZd9BHzxGmxf9nzvuTc8J1tCwe2BnE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDAtOTI3NC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/Ff4NpZk9hroVRi2F8OBBIGw93xMDj4O_oLTRkdJHDjw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTktODU0My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/Ff4NpZk9hroVRi2F8OBBIGw93xMDj4O_oLTRkdJHDjw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTktODU0My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/NG-qI7bfch7kUiiZhCnF0Wu5e04SkIrjt4JSFKAUF1k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTktODU0My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/0rcjixi9w9JwGlOuIkXllfJKKrw7yj1uC1Izbz6yg8U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDItNjAyMS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/0rcjixi9w9JwGlOuIkXllfJKKrw7yj1uC1Izbz6yg8U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDItNjAyMS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/cRIOYQFHBHJ5LWCF2hatzO5yo6MeqlXLotTTdmTb0R8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDItNjAyMS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/vd6eHyiLzuPwl1yIBEdRK29X12aK0V_KKzX4Ucs20JQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDctMjEyMC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/vd6eHyiLzuPwl1yIBEdRK29X12aK0V_KKzX4Ucs20JQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDctMjEyMC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/T8_5HGtcTZD9zdze0i9BQrf-ux_2_mpS8VumWW7dJ6w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDctMjEyMC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/4Jh1Cbq9tswOZG0RbR-cSrdDROve0_zAiZIrqeULK-c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDctMzM5OS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/4Jh1Cbq9tswOZG0RbR-cSrdDROve0_zAiZIrqeULK-c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDctMzM5OS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/ok0M5T4jJSPrr0zgtJ76VxFSIfZZ03i9oMCc-6Cs8yc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDctMzM5OS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/V-Z273_DXDDlsB8xDIxlK-w6LpLotuL09M3RE5vx3pk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktODk2OC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/V-Z273_DXDDlsB8xDIxlK-w6LpLotuL09M3RE5vx3pk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktODk2OC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/hGtbmhnxXpnLmTvJgWnzZSwFw9tCfD_KA7xpnLxl848/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktODk2OC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/FImbvV80bbPEFPyepqSi7CEbzTraHq6B_Crr-BVSpMc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktMjU5MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/FImbvV80bbPEFPyepqSi7CEbzTraHq6B_Crr-BVSpMc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktMjU5MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/aHSG3ZJkyiCbxcEDbX5OqBzfyUtoAamaj3sxPW3jgmc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDktMjU5MC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/2ynigc_RYIX7gGZSm09L0o8HM5wqKCr6OKnTPr9oDJk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDQtNzU1Ni5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/2ynigc_RYIX7gGZSm09L0o8HM5wqKCr6OKnTPr9oDJk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDQtNzU1Ni5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/-Obhz72-HI9PmXX-ja2vcd1iTzRWo6e9hpVc82MePj0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDQtNzU1Ni5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/2uHttQCkFI1p3N1ekxjp8H38I9XJOCPC9uoQVfKZ-yo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDEtODg4NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/2uHttQCkFI1p3N1ekxjp8H38I9XJOCPC9uoQVfKZ-yo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDEtODg4NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/9t-Yo6bq6OdGEIIVclvWCEdmAr-BnkKSbhMHvC2kO-o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MDEtODg4NC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/gqRLwQ7GQsJ1Bl4ujGcLR_dRg-qzezbgdceUi9ERJqA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTgtOTkzMi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/gqRLwQ7GQsJ1Bl4ujGcLR_dRg-qzezbgdceUi9ERJqA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTgtOTkzMi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/GdjTwBEsD9tH_u9-gpgIGPeqmKGU0CQ6gZxZoe9P6go/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTgtOTkzMi5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/nKe1xDsNIwswPZbQRVoj-5AMlvHqwzIw-q69w_aRJEA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTUtOTI0NS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/nKe1xDsNIwswPZbQRVoj-5AMlvHqwzIw-q69w_aRJEA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTUtOTI0NS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/BLUuM7b3JYNkRhMcKx_d5A53y2ttAwBF6i30cw3rCnU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTUtOTI0NS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/GmKB2CMqRZukkXgCiJsGps7QtaqV-cyuE0GHSAk_hpw/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtODk5NS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/GmKB2CMqRZukkXgCiJsGps7QtaqV-cyuE0GHSAk_hpw/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtODk5NS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/GjYsRIQaPNireAhiEdTZQeCLMLFZhNQAHuJeATxv_9E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtODk5NS5qcGVn.jpeg",
+      "width": 450,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/caXk0m-Hw_p3kUfJh1Yu_bJiKKFCOPVOZ087Azt1Lwo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtNDc1MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/caXk0m-Hw_p3kUfJh1Yu_bJiKKFCOPVOZ087Azt1Lwo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtNDc1MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/ZL6_pPDhuYmXulGx9zTuxOsn4FBNTRm40SsWHbSubQU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTAtNDc1MC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/KC7DFR29OPfgXuq8JvzfUpSjbMyBlSbd04Bf2QtYvlU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTQtMTI4MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/KC7DFR29OPfgXuq8JvzfUpSjbMyBlSbd04Bf2QtYvlU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTQtMTI4MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/YshvKddNPGeRggGw9-mfXVYxVkEa3LT_LSj8DuPzCWc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTQtMTI4MC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/AT87_mc9jFOtwrqlPq7-z2oIoYzfVStBa-BveC89FgY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtMjUzNC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/AT87_mc9jFOtwrqlPq7-z2oIoYzfVStBa-BveC89FgY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtMjUzNC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/qfjX3JJr8jwfQuDRMYHodE4tkrENkcb4ainS5Lao8SI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ4/MTEtMjUzNC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/v79vk88UjflSVbMYzIkSbMdbhv5ZdgiuG6b2VPXvAVY/rs:fit/g:sm/q:90/h:184/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzUx/MTEtNzAwNy5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/v79vk88UjflSVbMYzIkSbMdbhv5ZdgiuG6b2VPXvAVY/rs:fit/g:sm/q:90/h:184/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzUx/MTEtNzAwNy5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/Nt1Cy6F2Q_NN8PuC_CC-NSZ5z1yomTMZeDU12gKhII0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzUx/MTEtNzAwNy5qcGVn.jpeg",
+      "width": 600,
+      "height": 184
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/o0b9aMSYWYOyFlJEoCz2WzuWbVQdd1zhwnsJbpMizdw/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzQ5/MzQtOTMyMi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/o0b9aMSYWYOyFlJEoCz2WzuWbVQdd1zhwnsJbpMizdw/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzQ5/MzQtOTMyMi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/SJhWqn-oO3BPqi4NO0iEsav39j3qOMnlMUw7tV6Gc6k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzQ5/MzQtOTMyMi5qcGVn.jpeg",
+      "width": 450,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/JearrXfUJrFIvZJhN3o5sNG5uAZL7IbnklMCPYqkKrw/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzQ5/MzQtNzYxOC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/JearrXfUJrFIvZJhN3o5sNG5uAZL7IbnklMCPYqkKrw/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzQ5/MzQtNzYxOC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/uWLXr_Xh_SfPk6kF5irEbqeJqdSCWZEvjcFC13lor1Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzQ5/MzQtNzYxOC5qcGVn.jpeg",
+      "width": 450,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/Gbyj0GAljo6CppPJNJHboQreYH-kr6gQb6xjYpqlZ5U/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzQ5/MzQtOTA0My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/Gbyj0GAljo6CppPJNJHboQreYH-kr6gQb6xjYpqlZ5U/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzQ5/MzQtOTA0My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/cM_wh8pdvoElL8C82CqZlbZ3VIQWQfgMXivciSi27Bw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3NzczNzQ5/MzQtOTA0My5qcGVn.jpeg",
+      "width": 450,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/iXgFkgCmWqDP7nxjWhyJ60i2WsuE0Leg3_NF6EX8M-E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTMtNTc1MS5qcGVn.jpeg",
+  "estimated_weight": 920,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

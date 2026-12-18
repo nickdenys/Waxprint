@@ -1,0 +1,764 @@
+{
+  "id": 14186441,
+  "status": "Accepted",
+  "year": 2019,
+  "resource_url": "https://api.discogs.com/releases/14186441",
+  "uri": "https://www.discogs.com/release/14186441-The-Beatles-Abbey-Road",
+  "artists": [
+    {
+      "name": "The Beatles",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 82730,
+      "resource_url": "https://api.discogs.com/artists/82730",
+      "thumbnail_url": "https://i.discogs.com/txwfZBYDvdK2_f0o4rsQXNbsGS4IQS9U0LmGybWMLh8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgyNzMw/LTE0MTk3MTQ5ODgt/OTY3NS5qcGVn.jpeg"
+    }
+  ],
+  "artists_sort": "Beatles, The",
+  "labels": [
+    {
+      "name": "Apple Records",
+      "catno": "0602577915123",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 25693,
+      "resource_url": "https://api.discogs.com/labels/25693",
+      "thumbnail_url": "https://i.discogs.com/-8y5EP9e3iReEkjpgSA5UbWbIMWobsFcRpc_yX6Lczs/rs:fit/g:sm/q:90/h:253/w:245/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1Njkz/LTExMzgwMjc3MjUu/anBlZw.jpeg"
+    },
+    {
+      "name": "Universal Music Group International",
+      "catno": "0602577915123",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 138199,
+      "resource_url": "https://api.discogs.com/labels/138199",
+      "thumbnail_url": "https://i.discogs.com/lSH1OPzDIQXxluBPhUbFGdZ2INrs_fcTUpVb_4787n0/rs:fit/g:sm/q:90/h:99/w:190/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzODE5/OS0xMjk5NzUzNzc4/LmpwZWc.jpeg"
+    },
+    {
+      "name": "Apple Records",
+      "catno": "7791512",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 25693,
+      "resource_url": "https://api.discogs.com/labels/25693",
+      "thumbnail_url": "https://i.discogs.com/-8y5EP9e3iReEkjpgSA5UbWbIMWobsFcRpc_yX6Lczs/rs:fit/g:sm/q:90/h:253/w:245/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1Njkz/LTExMzgwMjc3MjUu/anBlZw.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Optimal Media GmbH",
+      "catno": "BJ75098",
+      "entity_type": "17",
+      "entity_type_name": "Pressed By",
+      "id": 313190,
+      "resource_url": "https://api.discogs.com/labels/313190",
+      "thumbnail_url": "https://i.discogs.com/VHruzHmKvGgDvoWX6iI_4n5eC7mKyVei1mNz573rJtk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMzE5/MC0xNTE2MzgxNjk2/LTIzMTgucG5n.jpeg"
+    },
+    {
+      "name": "Optimal Media GmbH",
+      "catno": "BJ76777",
+      "entity_type": "17",
+      "entity_type_name": "Pressed By",
+      "id": 313190,
+      "resource_url": "https://api.discogs.com/labels/313190",
+      "thumbnail_url": "https://i.discogs.com/VHruzHmKvGgDvoWX6iI_4n5eC7mKyVei1mNz573rJtk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMzE5/MC0xNTE2MzgxNjk2/LTIzMTgucG5n.jpeg"
+    },
+    {
+      "name": "Abbey Road Studios",
+      "catno": "",
+      "entity_type": "35",
+      "entity_type_name": "Remastered At",
+      "id": 217694,
+      "resource_url": "https://api.discogs.com/labels/217694",
+      "thumbnail_url": "https://i.discogs.com/XDYTZcjSSoTI3eUuMARX4Yjr7f6Ajl1tGgCYQr24Qms/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxNzY5/NC0xNTI0Njg3MDc3/LTM2NzEucG5n.jpeg"
+    },
+    {
+      "name": "Abbey Road Studios",
+      "catno": "",
+      "entity_type": "30",
+      "entity_type_name": "Lacquer Cut At",
+      "id": 217694,
+      "resource_url": "https://api.discogs.com/labels/217694",
+      "thumbnail_url": "https://i.discogs.com/XDYTZcjSSoTI3eUuMARX4Yjr7f6Ajl1tGgCYQr24Qms/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxNzY5/NC0xNTI0Njg3MDc3/LTM2NzEucG5n.jpeg"
+    },
+    {
+      "name": "Calderstone Productions Limited",
+      "catno": "",
+      "entity_type": "13",
+      "entity_type_name": "Phonographic Copyright (p)",
+      "id": 601924,
+      "resource_url": "https://api.discogs.com/labels/601924"
+    },
+    {
+      "name": "Apple Corps Ltd.",
+      "catno": "",
+      "entity_type": "13",
+      "entity_type_name": "Phonographic Copyright (p)",
+      "id": 264315,
+      "resource_url": "https://api.discogs.com/labels/264315",
+      "thumbnail_url": "https://i.discogs.com/HK4dbVMbNQ7jZ1l_MWDqMGGw7YNo1cXcu9Qj0yxw7Xk/rs:fit/g:sm/q:90/h:600/w:395/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NDMx/NS0xNTQyODc0NzA1/LTg5NTQucG5n.jpeg"
+    },
+    {
+      "name": "Calderstone Productions Limited",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 601924,
+      "resource_url": "https://api.discogs.com/labels/601924"
+    },
+    {
+      "name": "Apple Corps Ltd.",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 264315,
+      "resource_url": "https://api.discogs.com/labels/264315",
+      "thumbnail_url": "https://i.discogs.com/HK4dbVMbNQ7jZ1l_MWDqMGGw7YNo1cXcu9Qj0yxw7Xk/rs:fit/g:sm/q:90/h:600/w:395/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NDMx/NS0xNTQyODc0NzA1/LTg5NTQucG5n.jpeg"
+    },
+    {
+      "name": "Harrisongs Ltd.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 279286,
+      "resource_url": "https://api.discogs.com/labels/279286",
+      "thumbnail_url": "https://i.discogs.com/sYaPlSXLnWc1-ExLuh1CK6A61rPJaTVaWBOXK-wtrgs/rs:fit/g:sm/q:90/h:96/w:373/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3OTI4/Ni0xNDA4NTAwOTQ4/LTgxMzguanBlZw.jpeg"
+    },
+    {
+      "name": "Sony/ATV Music Publishing LLC",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 425811,
+      "resource_url": "https://api.discogs.com/labels/425811",
+      "thumbnail_url": "https://i.discogs.com/JRjbNp2i1ioqzXWYo84jObERDRVLg9DYWCm3KiVRSS4/rs:fit/g:sm/q:90/h:168/w:408/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQyNTgx/MS0xNjM5MDk2Nzg5/LTQ3MjkuanBlZw.jpeg"
+    },
+    {
+      "name": "Startling Music",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 278023,
+      "resource_url": "https://api.discogs.com/labels/278023"
+    },
+    {
+      "name": "BMG Platinum",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 1311381,
+      "resource_url": "https://api.discogs.com/labels/1311381"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "text": "Remix, 50th Anniversary Edition, Optimal Media Pressing, 180g"
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 40569,
+    "want": 3959,
+    "rating": {
+      "count": 4241,
+      "average": 4.74
+    },
+    "submitter": {
+      "username": "limerob",
+      "resource_url": "https://api.discogs.com/users/limerob"
+    },
+    "contributors": [
+      {
+        "username": "limerob",
+        "resource_url": "https://api.discogs.com/users/limerob"
+      },
+      {
+        "username": "EntePips",
+        "resource_url": "https://api.discogs.com/users/EntePips"
+      },
+      {
+        "username": "TapDatApp",
+        "resource_url": "https://api.discogs.com/users/TapDatApp"
+      },
+      {
+        "username": "victorrz",
+        "resource_url": "https://api.discogs.com/users/victorrz"
+      },
+      {
+        "username": "Opdiner",
+        "resource_url": "https://api.discogs.com/users/Opdiner"
+      },
+      {
+        "username": "TanguyFabre",
+        "resource_url": "https://api.discogs.com/users/TanguyFabre"
+      },
+      {
+        "username": "separationend",
+        "resource_url": "https://api.discogs.com/users/separationend"
+      },
+      {
+        "username": "loiclgfr",
+        "resource_url": "https://api.discogs.com/users/loiclgfr"
+      },
+      {
+        "username": "EvanC015",
+        "resource_url": "https://api.discogs.com/users/EvanC015"
+      },
+      {
+        "username": "vrp_pdx",
+        "resource_url": "https://api.discogs.com/users/vrp_pdx"
+      },
+      {
+        "username": "Viril666",
+        "resource_url": "https://api.discogs.com/users/Viril666"
+      },
+      {
+        "username": "thomas.barten64",
+        "resource_url": "https://api.discogs.com/users/thomas.barten64"
+      },
+      {
+        "username": "andrenafulva",
+        "resource_url": "https://api.discogs.com/users/andrenafulva"
+      },
+      {
+        "username": "markus.parssinen",
+        "resource_url": "https://api.discogs.com/users/markus.parssinen"
+      },
+      {
+        "username": "dallinwill",
+        "resource_url": "https://api.discogs.com/users/dallinwill"
+      },
+      {
+        "username": "Karmageddon",
+        "resource_url": "https://api.discogs.com/users/Karmageddon"
+      },
+      {
+        "username": "Zhub44",
+        "resource_url": "https://api.discogs.com/users/Zhub44"
+      },
+      {
+        "username": "Silver-Tentacle",
+        "resource_url": "https://api.discogs.com/users/Silver-Tentacle"
+      },
+      {
+        "username": "Broed_Gunnar",
+        "resource_url": "https://api.discogs.com/users/Broed_Gunnar"
+      },
+      {
+        "username": "janikin-skywalker",
+        "resource_url": "https://api.discogs.com/users/janikin-skywalker"
+      },
+      {
+        "username": "riddimrecord",
+        "resource_url": "https://api.discogs.com/users/riddimrecord"
+      },
+      {
+        "username": "blueaegean",
+        "resource_url": "https://api.discogs.com/users/blueaegean"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2019-09-26T01:35:52-07:00",
+  "date_changed": "2026-09-08T23:30:06-07:00",
+  "num_for_sale": 205,
+  "lowest_price": 17.29,
+  "master_id": 24047,
+  "master_url": "https://api.discogs.com/masters/24047",
+  "title": "Abbey Road",
+  "country": "Worldwide",
+  "released": "2019-09-27",
+  "notes": "50th Anniversary Edition (Single LP) on 180 gram vinyl, pressed by [l=Optimal Media GmbH]. \n\nNew mix by Giles Martin and Sam Okell.\n\nAll songs published by Sony/ATV Music Publishing LLC. Except ‘Something’ & ‘Here Comes The Sun’ published by Harrisongs Ltd. ‘Octopus's Garden’ published by Startling Music / BMG Platinum.\n\nIncluding “Her Majesty” (ultimately placed 14 seconds after “The End” as an unlisted, hidden track). \n\nMade in Germany.",
+  "released_formatted": "27 Sep 2019",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "602577915123",
+      "description": "Scanned"
+    },
+    {
+      "type": "Barcode",
+      "value": "6 02577 91512 3",
+      "description": "Printed "
+    },
+    {
+      "type": "Barcode",
+      "value": "0602577915123",
+      "description": "EAN"
+    },
+    {
+      "type": "Rights Society",
+      "value": "Sdrm Biem"
+    },
+    {
+      "type": "Label Code",
+      "value": "LC01846"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBY ROAD ½ SPEED.ROOM 30 BJ75098-01 A1  7731512",
+      "description": "Side A etched, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBY ROAD ½ SPEED.ROOM 30 BJ75098-01 B1  7731512 V12",
+      "description": "Side B etched, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBEY ROAD ½ SPEED.ROOM 30. BJ76777-01 A1 7791512",
+      "description": "Side A etched, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBEY ROAD ½ SPEED.ROOM 30. BJ76777-01 B1 7791512",
+      "description": "Side B etched, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBEY ROAD ½ SPEED.ROOM 30 BJ75098-01 A1 3=1 7791512",
+      "description": "Side A etched, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBEY ROAD ½ SPEED.ROOM 30 BJ75098-01 B1  7731512 ∧Iᘔ",
+      "description": "Side B etched, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBEY ROAD ½ SPEED.ROOM 30 BJ75098-01  A1  7791512  -IƸ",
+      "description": "Side A etched, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBEY ROAD ½ SPEED.ROOM 30 BJ75098-01 B1 7731512 V/ϛ",
+      "description": "Side B etched, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBEY ROAD ½ SPEED.ROOM 30. 2 V BJ75098-01 A1 7791512",
+      "description": "Side A etched, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBEY ROAD ½ SPEED.ROOM 30. 5+1 BJ75098-01 B1 7731512",
+      "description": "Side B etched, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. PABBEY ROAD ½ SPEED.ROOM 30.  V12 BJ76777-01  A1 7791512 ",
+      "description": "Side A etched, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBEY ROAD ½ SPEED.ROOM 30.  5=1  BJ76777-01  B1 7791512",
+      "description": "Side B etched, variant 6"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBEY ROAD ½ SPEED.ROOM 30. BJ76777-01 A1 V=4 7791512",
+      "description": "Side A etched, variant 7"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "MILES. ABBEY ROAD ½ SPEED.ROOM 30. ΛΙ2 BJ76777-01 B1 7791512",
+      "description": "Side B etched, variant 7"
+    }
+  ],
+  "videos": [],
+  "genres": [
+    "Rock"
+  ],
+  "styles": [
+    "Pop Rock"
+  ],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Come Together",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Something",
+      "extraartists": [
+        {
+          "name": "George Harrison",
+          "anv": "Harrison",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 243955,
+          "resource_url": "https://api.discogs.com/artists/243955"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Maxwell's Silver Hammer",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "Oh! Darling",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A5",
+      "type_": "track",
+      "title": "Octopus's Garden",
+      "extraartists": [
+        {
+          "name": "Richard Starkey",
+          "anv": "Starkey",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 298525,
+          "resource_url": "https://api.discogs.com/artists/298525"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A6",
+      "type_": "track",
+      "title": "I Want You (She's So Heavy)",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Here Comes The Sun",
+      "extraartists": [
+        {
+          "name": "George Harrison",
+          "anv": "Harrison",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 243955,
+          "resource_url": "https://api.discogs.com/artists/243955"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Because",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "You Never Give Me Your Money",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B4",
+      "type_": "track",
+      "title": "Sun King",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B5",
+      "type_": "track",
+      "title": "Mean Mr. Mustard",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B6",
+      "type_": "track",
+      "title": "Polythene Pam",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B7",
+      "type_": "track",
+      "title": "She Came In Through The Bathroom Window",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B8",
+      "type_": "track",
+      "title": "Golden Slumbers",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B9",
+      "type_": "track",
+      "title": "Carry That Weight",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B10",
+      "type_": "track",
+      "title": "The End",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B11",
+      "type_": "track",
+      "title": "Her Majesty",
+      "extraartists": [
+        {
+          "name": "Lennon-McCartney",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 779927,
+          "resource_url": "https://api.discogs.com/artists/779927"
+        }
+      ],
+      "duration": ""
+    }
+  ],
+  "extraartists": [
+    {
+      "name": "Miles Showell",
+      "anv": "Miles",
+      "join": "",
+      "role": "Lacquer Cut By",
+      "tracks": "",
+      "id": 383408,
+      "resource_url": "https://api.discogs.com/artists/383408"
+    },
+    {
+      "name": "Giles Martin",
+      "anv": "",
+      "join": "",
+      "role": "Mixed By",
+      "tracks": "",
+      "id": 375987,
+      "resource_url": "https://api.discogs.com/artists/375987"
+    },
+    {
+      "name": "Sam OKell",
+      "anv": "",
+      "join": "",
+      "role": "Mixed By",
+      "tracks": "",
+      "id": 682308,
+      "resource_url": "https://api.discogs.com/artists/682308"
+    },
+    {
+      "name": "George Martin",
+      "anv": "",
+      "join": "",
+      "role": "Producer",
+      "tracks": "",
+      "id": 259769,
+      "resource_url": "https://api.discogs.com/artists/259769"
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/goWfjpqUBW8Y0xrqJG_GFz3fCTHPSWeKLZAX1alAAzk/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NjEtNzMxNC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/goWfjpqUBW8Y0xrqJG_GFz3fCTHPSWeKLZAX1alAAzk/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NjEtNzMxNC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/ScR7Pf_WOKOMhYFMK-0kk0H4bwaizxzvfqgln6whvxk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NjEtNzMxNC5qcGVn.jpeg",
+      "width": 592,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/BzA07Fbrnb8qqxXdJlsuFfZrwXMjvqggGTHZZPLHeGs/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NzAtNDE3MS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/BzA07Fbrnb8qqxXdJlsuFfZrwXMjvqggGTHZZPLHeGs/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NzAtNDE3MS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/hUQVeO9rsub4KZklqBxbw9-uvdRPQPEubvNLVnc8kXM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NzAtNDE3MS5qcGVn.jpeg",
+      "width": 598,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/-0xkzBHPyzmkaXjDGifub5ys65lf6LRpySuDvwtjmAE/rs:fit/g:sm/q:90/h:600/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NTUtMzA1NS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/-0xkzBHPyzmkaXjDGifub5ys65lf6LRpySuDvwtjmAE/rs:fit/g:sm/q:90/h:600/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NTUtMzA1NS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/lfRpjunjiTeRMIdTskN_wFfDxaCFR3jSyqKsikLoNy8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NTUtMzA1NS5qcGVn.jpeg",
+      "width": 567,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/IHqf8qRhTkLkjzNWZcfrcFseDCqoTwE16xhobk9u6vw/rs:fit/g:sm/q:90/h:600/w:529/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NTUtNjY4NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/IHqf8qRhTkLkjzNWZcfrcFseDCqoTwE16xhobk9u6vw/rs:fit/g:sm/q:90/h:600/w:529/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NTUtNjY4NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/tVX6l9llqItvkOxQPz0hK7w4iQuwrAC2WRo3Am0ky7Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NTUtNjY4NC5qcGVn.jpeg",
+      "width": 529,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/jg7XXYpTXAVr0rrxzLskk7M2wANi_9LlePLmaLLSmT0/rs:fit/g:sm/q:90/h:600/w:315/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1OTk4MzYw/NjgtNjg0OS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/jg7XXYpTXAVr0rrxzLskk7M2wANi_9LlePLmaLLSmT0/rs:fit/g:sm/q:90/h:600/w:315/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1OTk4MzYw/NjgtNjg0OS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/GnJXy3c2brD6YfTEBFa7BgBopSbfjH0WjG4TUQuSX94/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1OTk4MzYw/NjgtNjg0OS5qcGVn.jpeg",
+      "width": 315,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/ScR7Pf_WOKOMhYFMK-0kk0H4bwaizxzvfqgln6whvxk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/NDQxLTE1Njk0ODcx/NjEtNzMxNC5qcGVn.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

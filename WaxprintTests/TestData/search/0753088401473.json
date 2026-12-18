@@ -1,0 +1,176 @@
+{
+  "pagination": {
+    "page": 1,
+    "pages": 1,
+    "per_page": 100,
+    "items": 2,
+    "urls": {}
+  },
+  "results": [
+    {
+      "country": "US",
+      "year": "2020",
+      "format": [
+        "Vinyl",
+        "12\"",
+        "45 RPM",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Repress",
+        "Stereo"
+      ],
+      "label": [
+        "Analogue Productions",
+        "Elektra",
+        "Doors Music Company",
+        "Rhino Entertainment Company",
+        "Quality Record Pressings",
+        "Sunset Sound Recorders",
+        "The Mastering Lab",
+        "Elektra Entertainment Group",
+        "Elektra Entertainment Group",
+        "Elektra Entertainment Group",
+        "The Mastering Lab",
+        "Wixen Music Publishing"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Blues Rock",
+        "Psychedelic Rock"
+      ],
+      "id": 30313709,
+      "barcode": [
+        "7 53088 40147 3",
+        "753088401473",
+        "AAP-74014-45-A",
+        "AAP-74014-45-B",
+        "AAP-74014-45-C",
+        "AAP-74014-45-D",
+        "AAPP 74014-45 A TML-M QRP",
+        "AAPP 74014-45 B TML-M QRP",
+        "AAPP 74014-45 C TML-M QRP",
+        "AAPP 74014-45 D TML-M QRP"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 45326,
+      "master_url": "https://api.discogs.com/masters/45326",
+      "uri": "/release/30313709-The-Doors-Strange-Days",
+      "catno": "APP 74014-45",
+      "title": "The Doors - Strange Days",
+      "thumb": "https://i.discogs.com/qb7U9Rgbuj4cQTEbXmirW9rSUGDg5RR1DJGhVBTH_c4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMzEz/NzA5LTE3MTI1MjUx/ODEtODQ4My5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/w9-DmAlJDD7WWClexYxeIukuLiAOIYB1mVyfcwu0Rds/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMzEz/NzA5LTE3MTI1MjUx/ODEtODQ4My5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/30313709",
+      "community": {
+        "want": 211,
+        "have": 297
+      },
+      "format_quantity": 2,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "text": "180g, Gatefold",
+          "descriptions": [
+            "12\"",
+            "45 RPM",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Repress",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "US",
+      "year": "2012",
+      "format": [
+        "Vinyl",
+        "12\"",
+        "45 RPM",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Analogue Productions",
+        "Elektra",
+        "Doors Music Company",
+        "Rhino Entertainment Company",
+        "Quality Record Pressings",
+        "Sunset Sound Recorders",
+        "The Mastering Lab",
+        "Elektra Entertainment Group",
+        "Elektra Entertainment Group",
+        "Elektra Entertainment Group",
+        "The Mastering Lab",
+        "Wixen Music Publishing"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Blues Rock",
+        "Psychedelic Rock"
+      ],
+      "id": 3738125,
+      "barcode": [
+        "753088401473",
+        "AAP-74014-45-A",
+        "AAP-74014-45-B",
+        "AAP-74014-45-C",
+        "AAP-74014-45-D",
+        "AAP 74014-45-A  TML-M  QRP",
+        "AAP 74014-45-B  TML-M  QRP",
+        "AAP 74014-45-C  TML-M  QRP",
+        "AAP 74014-45-D  TML-M  QRP",
+        "AAPP 74014-45  A TML-M  QRP",
+        "AAPP 74014-45  B TML-M  QRP",
+        "AAPP 74014-45  C TML-M  QRP",
+        "AAPP 74014-45  D TML-M  QRP"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": true
+      },
+      "master_id": 45326,
+      "master_url": "https://api.discogs.com/masters/45326",
+      "uri": "/release/3738125-The-Doors-Strange-Days",
+      "catno": "APP 74014-45",
+      "title": "The Doors - Strange Days",
+      "thumb": "https://i.discogs.com/2qT0mB3gRIrhDPhKCI5v7F1cYR-vnApGBWSOAbHR3ZM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC0xNjg4LmpwZWc.jpeg",
+      "cover_image": "https://i.discogs.com/J6aabo5eJpIU9owBQTV6KVhwgu8k4XPs6hklU8PANAw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC0xNjg4LmpwZWc.jpeg",
+      "resource_url": "https://api.discogs.com/releases/3738125",
+      "community": {
+        "want": 1079,
+        "have": 2730
+      },
+      "format_quantity": 2,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "text": "200g, Gatefold",
+          "descriptions": [
+            "12\"",
+            "45 RPM",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    }
+  ]
+}

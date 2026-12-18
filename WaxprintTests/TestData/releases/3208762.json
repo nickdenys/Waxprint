@@ -1,0 +1,734 @@
+{
+  "id": 3208762,
+  "status": "Accepted",
+  "year": 2011,
+  "resource_url": "https://api.discogs.com/releases/3208762",
+  "uri": "https://www.discogs.com/release/3208762-Pink-Floyd-Wish-You-Were-Here",
+  "artists": [
+    {
+      "name": "Pink Floyd",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 45467,
+      "resource_url": "https://api.discogs.com/artists/45467",
+      "thumbnail_url": "https://i.discogs.com/zyUnsv1bfvK-OuPqgGHpTYazY9OB1edCnmQLhPynrwc/rs:fit/g:sm/q:90/h:600/w:482/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1NDY3/LTE1NzE0OTkzMDkt/NTY1My5qcGVn.jpeg"
+    }
+  ],
+  "artists_sort": "Pink Floyd",
+  "labels": [
+    {
+      "name": "Harvest",
+      "catno": "SHVL 814",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 2564,
+      "resource_url": "https://api.discogs.com/labels/2564",
+      "thumbnail_url": "https://i.discogs.com/V70cKw5XmG3aw3oTfxD39_6gXY0-bgZjFVyMQcy_kYE/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NjQt/MTY0MjU0NDU2MC02/MTMwLmpwZWc.jpeg"
+    },
+    {
+      "name": "Harvest",
+      "catno": "5099902988016",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 2564,
+      "resource_url": "https://api.discogs.com/labels/2564",
+      "thumbnail_url": "https://i.discogs.com/V70cKw5XmG3aw3oTfxD39_6gXY0-bgZjFVyMQcy_kYE/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NjQt/MTY0MjU0NDU2MC02/MTMwLmpwZWc.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Abbey Road Studios",
+      "catno": "",
+      "entity_type": "23",
+      "entity_type_name": "Recorded At",
+      "id": 217694,
+      "resource_url": "https://api.discogs.com/labels/217694",
+      "thumbnail_url": "https://i.discogs.com/XDYTZcjSSoTI3eUuMARX4Yjr7f6Ajl1tGgCYQr24Qms/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxNzY5/NC0xNTI0Njg3MDc3/LTM2NzEucG5n.jpeg"
+    },
+    {
+      "name": "Das Boot Recording",
+      "catno": "",
+      "entity_type": "29",
+      "entity_type_name": "Mastered At",
+      "id": 284405,
+      "resource_url": "https://api.discogs.com/labels/284405"
+    },
+    {
+      "name": "The Mastering Lab",
+      "catno": "",
+      "entity_type": "29",
+      "entity_type_name": "Mastered At",
+      "id": 186075,
+      "resource_url": "https://api.discogs.com/labels/186075",
+      "thumbnail_url": "https://i.discogs.com/30WifI0ttd4y3IdHe_PioUXwm95y-6aQ96WO4y8F200/rs:fit/g:sm/q:90/h:280/w:274/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjA3/NS0xMzk3NjgzNjI4/LTQzODkuanBlZw.jpeg"
+    },
+    {
+      "name": "The Mastering Lab",
+      "catno": "",
+      "entity_type": "30",
+      "entity_type_name": "Lacquer Cut At",
+      "id": 186075,
+      "resource_url": "https://api.discogs.com/labels/186075",
+      "thumbnail_url": "https://i.discogs.com/30WifI0ttd4y3IdHe_PioUXwm95y-6aQ96WO4y8F200/rs:fit/g:sm/q:90/h:280/w:274/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjA3/NS0xMzk3NjgzNjI4/LTQzODkuanBlZw.jpeg"
+    },
+    {
+      "name": "Record Technology Incorporated",
+      "catno": "20131",
+      "entity_type": "17",
+      "entity_type_name": "Pressed By",
+      "id": 66254,
+      "resource_url": "https://api.discogs.com/labels/66254",
+      "thumbnail_url": "https://i.discogs.com/NZIJOUdgmVHURy9AfZAXM0L0OB6S3lijFX4CZ_-nWh4/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY2MjU0/LTE1MTYyOTg3NDIt/NDQxMS5wbmc.jpeg"
+    },
+    {
+      "name": "Capitol Records, LLC",
+      "catno": "",
+      "entity_type": "10",
+      "entity_type_name": "Manufactured By",
+      "id": 376342,
+      "resource_url": "https://api.discogs.com/labels/376342"
+    },
+    {
+      "name": "EMI Records Ltd.",
+      "catno": "",
+      "entity_type": "5",
+      "entity_type_name": "Licensed To",
+      "id": 63404,
+      "resource_url": "https://api.discogs.com/labels/63404",
+      "thumbnail_url": "https://i.discogs.com/j7eyUKOPLq2XGa0eivsfFHGTqKWym8ph7yn0NR19rVA/rs:fit/g:sm/q:90/h:195/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYzNDA0/LTE2MTQ1MzQ5Mzgt/OTgyMi5qcGVn.jpeg"
+    },
+    {
+      "name": "Pink Floyd Music Ltd.",
+      "catno": "",
+      "entity_type": "13",
+      "entity_type_name": "Phonographic Copyright (p)",
+      "id": 272650,
+      "resource_url": "https://api.discogs.com/labels/272650"
+    },
+    {
+      "name": "Pink Floyd Music Ltd.",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 272650,
+      "resource_url": "https://api.discogs.com/labels/272650"
+    },
+    {
+      "name": "Pink Floyd Music Publishers Ltd.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 276178,
+      "resource_url": "https://api.discogs.com/labels/276178"
+    },
+    {
+      "name": "Roger Waters Music Overseas Ltd.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 406408,
+      "resource_url": "https://api.discogs.com/labels/406408"
+    },
+    {
+      "name": "Muziekuitgeverij Artemis B.V.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 362047,
+      "resource_url": "https://api.discogs.com/labels/362047",
+      "thumbnail_url": "https://i.discogs.com/9y_q6113mv-m32wKBMxRFSjdRKVsOmda-dfg1GQPku4/rs:fit/g:sm/q:90/h:66/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2MjA0/Ny0xNzQ4MjY0NDg1/LTQzODguanBlZw.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered"
+      ],
+      "text": "180 Gram"
+    }
+  ],
+  "data_quality": "Correct",
+  "community": {
+    "have": 7035,
+    "want": 1847,
+    "rating": {
+      "count": 859,
+      "average": 4.81
+    },
+    "submitter": {
+      "username": "ti-muh",
+      "resource_url": "https://api.discogs.com/users/ti-muh"
+    },
+    "contributors": [
+      {
+        "username": "ti-muh",
+        "resource_url": "https://api.discogs.com/users/ti-muh"
+      },
+      {
+        "username": "gubarenko",
+        "resource_url": "https://api.discogs.com/users/gubarenko"
+      },
+      {
+        "username": "ChrisCrass",
+        "resource_url": "https://api.discogs.com/users/ChrisCrass"
+      },
+      {
+        "username": "brunorepublic",
+        "resource_url": "https://api.discogs.com/users/brunorepublic"
+      },
+      {
+        "username": "Cardinals",
+        "resource_url": "https://api.discogs.com/users/Cardinals"
+      },
+      {
+        "username": "xjoxjox",
+        "resource_url": "https://api.discogs.com/users/xjoxjox"
+      },
+      {
+        "username": "Scantily",
+        "resource_url": "https://api.discogs.com/users/Scantily"
+      },
+      {
+        "username": "seppuku",
+        "resource_url": "https://api.discogs.com/users/seppuku"
+      },
+      {
+        "username": "vadthebad",
+        "resource_url": "https://api.discogs.com/users/vadthebad"
+      },
+      {
+        "username": "change_username",
+        "resource_url": "https://api.discogs.com/users/change_username"
+      },
+      {
+        "username": "jakowski",
+        "resource_url": "https://api.discogs.com/users/jakowski"
+      },
+      {
+        "username": "hedonismheffner",
+        "resource_url": "https://api.discogs.com/users/hedonismheffner"
+      },
+      {
+        "username": "osifer",
+        "resource_url": "https://api.discogs.com/users/osifer"
+      },
+      {
+        "username": "Mojoman58",
+        "resource_url": "https://api.discogs.com/users/Mojoman58"
+      },
+      {
+        "username": "chackett",
+        "resource_url": "https://api.discogs.com/users/chackett"
+      },
+      {
+        "username": "vav",
+        "resource_url": "https://api.discogs.com/users/vav"
+      },
+      {
+        "username": "topartist",
+        "resource_url": "https://api.discogs.com/users/topartist"
+      },
+      {
+        "username": "silverhorn",
+        "resource_url": "https://api.discogs.com/users/silverhorn"
+      }
+    ],
+    "data_quality": "Correct",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2011-11-06T01:59:21-08:00",
+  "date_changed": "2023-05-07T10:34:21-07:00",
+  "num_for_sale": 17,
+  "lowest_price": 32.07,
+  "master_id": 11703,
+  "master_url": "https://api.discogs.com/masters/11703",
+  "title": "Wish You Were Here",
+  "country": "USA & Canada",
+  "released": "2011-11-04",
+  "notes": "Pressed on 180g vinyl\nIssued in resealable stickered black plastic bag\nIncludes printed cardboard inner sleeve with lyrics, pictures, and credits; however the record is packaged in a separate pink translucent plastic sleeve.\nAlso includes postcard, poster, and card with download code for a 320kbps MP3 of the album.\n\nCat # on labels and inner sleeve: SHVL 814\nCat # on spine: 5099902988016\nPostcard references TOCP-65549 (cat # from Japan 2001 reissue)\n\nShine On You Crazy Diamond Parts 1 - 4, Parts 6 - 8 and Wish You Were Here published by Pink Floyd Music Publishers Limited/Roger Waters Music Overseas Limited, Artemis Muziekuitgeverj B.V. (BUM/STE), administered by Warner/Chappell Music Publishing Limited for the World excluding USA & Canada. USA & Canada: Pink Floyd Music Publishers Inc./Roger Waters Music Overseas Limited, Artemis Muziekuitgeverj B.V. (BUM/STE). All rights on behalf of Artemis Muziekuitgeverj B.V. administered by Warner-Tamerlane Publishing Corp.\n\nWelcome To The Machine, Have A Cigar, Shine On You Crazy Diamond Part 5 published by Roger Waters Music Overseas Limited, Artemis Muziekuitgeverj B.V. (BUM/STE), administered by Warner/Chappell Music Publishing Limited for the World excluding USA & Canada. USA & Canada: Roger Waters Music Overseas Limited, Artemis Muziekuitgeverj B.V. (BUM/STE). All rights on behalf of Artemis Muziekuitgeverj B.V. administered by Warner-Tamerlane Publishing Corp.\n\nShine On You Crazy Diamond Part 9 published by Pink Floyd Music Publishers Limited for the World excluding USA & Canada. USA & Canada: Pink Floyd Music Publishers Inc.\n\nOn barcode sticker:\n℗© 2011 Pink Floyd Music Ltd. under exclusive license to EMI Records Ltd. Manufactured by Capitol Records, LLC, 1750 N. Vine Street, Hollywood, CA 90028. Printed in the U.S.A. 5099902988016\n\nNo durations listed on release\n\nThe following info on the printed inner sleeve appears to be \"legacy artwork\" and not actually valid for this release:\n\nPrinted and made in Great Britain\nGarrod and Lofthouse Limited\n\nLabel shows songwriting credit for Shine On You Crazy Diamond Part 5 as Waters-Gilmour-Wright, but publishing details imply it is by Waters only.\n",
+  "released_formatted": "04 Nov 2011",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "5099902988016"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "0298801 A RE3",
+      "description": "Side A Etching"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "0298801 B RE3",
+      "description": "Side B Etching"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "20131.1(3)...",
+      "description": "Side A Pressing Plant Etching"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "20131.2(3)...",
+      "description": "Side B Pressing Plant Etching"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "TML-M",
+      "description": "Side A & B Lacquer Cutting Facility Stamp"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=fYpB74QF_BA",
+      "title": "Pink Floyd - 1st UK press - Wish You Were Here - side 1",
+      "description": "https://pinkfloyd.com/  -  #pinkfloyd - #vinylrecords - #firstpress - COPYRIGHT BELONGS TO THE LEGITIMATE OWNERS, \nif you'd like to support the channel you can buy me a coffee here \nhttps://www.buymeacoffee.com/firstpressn\n\nThere's a wonderful sense of an",
+      "duration": 0,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=RzXaG_WZlTY",
+      "title": "Pink Floyd - 1st UK press - Wish You Were Here - side 2",
+      "description": "https://pinkfloyd.com/  -  #pinkfloyd - #vinylrecords - #firstpress - COPYRIGHT BELONGS TO THE LEGITIMATE OWNERS, \nif you'd like to support the channel you can buy me a coffee here \nhttps://www.buymeacoffee.com/firstpressn\n\nThere's a wonderful sense of an",
+      "duration": 0,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Rock"
+  ],
+  "styles": [
+    "Art Rock",
+    "Prog Rock"
+  ],
+  "tracklist": [
+    {
+      "position": "",
+      "type_": "index",
+      "title": "Shine On You Crazy Diamond (1 - 5)",
+      "duration": "",
+      "sub_tracks": [
+        {
+          "position": "A1a",
+          "type_": "track",
+          "title": "Part 1",
+          "duration": ""
+        },
+        {
+          "position": "A1b",
+          "type_": "track",
+          "title": "Part 2",
+          "duration": ""
+        },
+        {
+          "position": "A1c",
+          "type_": "track",
+          "title": "Part 3",
+          "duration": ""
+        },
+        {
+          "position": "A1d",
+          "type_": "track",
+          "title": "Part 4",
+          "duration": ""
+        },
+        {
+          "position": "A1e",
+          "type_": "track",
+          "title": "Part 5",
+          "duration": ""
+        }
+      ]
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Welcome To The Machine",
+      "extraartists": [
+        {
+          "name": "Roger Waters",
+          "anv": "Waters",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 110862,
+          "resource_url": "https://api.discogs.com/artists/110862"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Have A Cigar",
+      "extraartists": [
+        {
+          "name": "Roy Harper",
+          "anv": "",
+          "join": "",
+          "role": "Vocals",
+          "tracks": "",
+          "id": 252756,
+          "resource_url": "https://api.discogs.com/artists/252756"
+        },
+        {
+          "name": "Roger Waters",
+          "anv": "Waters",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 110862,
+          "resource_url": "https://api.discogs.com/artists/110862"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Wish You Were Here",
+      "extraartists": [
+        {
+          "name": "David Gilmour",
+          "anv": "Gilmour",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 110863,
+          "resource_url": "https://api.discogs.com/artists/110863"
+        },
+        {
+          "name": "Roger Waters",
+          "anv": "Waters",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 110862,
+          "resource_url": "https://api.discogs.com/artists/110862"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "",
+      "type_": "index",
+      "title": "Shine On You Crazy Diamond (6 - 9)",
+      "duration": "",
+      "sub_tracks": [
+        {
+          "position": "B3a",
+          "type_": "track",
+          "title": "Part 6",
+          "duration": ""
+        },
+        {
+          "position": "B3b",
+          "type_": "track",
+          "title": "Part 7",
+          "duration": ""
+        },
+        {
+          "position": "B3c",
+          "type_": "track",
+          "title": "Part 8",
+          "duration": ""
+        },
+        {
+          "position": "B3d",
+          "type_": "track",
+          "title": "Part 9",
+          "duration": ""
+        }
+      ]
+    }
+  ],
+  "extraartists": [
+    {
+      "name": "Carlena Williams",
+      "anv": "",
+      "join": "",
+      "role": "Backing Vocals",
+      "tracks": "",
+      "id": 260448,
+      "resource_url": "https://api.discogs.com/artists/260448"
+    },
+    {
+      "name": "Venetta Fields",
+      "anv": "",
+      "join": "",
+      "role": "Backing Vocals",
+      "tracks": "",
+      "id": 258113,
+      "resource_url": "https://api.discogs.com/artists/258113"
+    },
+    {
+      "name": "Howard Bartrop",
+      "anv": "",
+      "join": "",
+      "role": "Design [Sleeve, Assisted By], Photography By [Assisted By]",
+      "tracks": "",
+      "id": 1832642,
+      "resource_url": "https://api.discogs.com/artists/1832642"
+    },
+    {
+      "name": "Jeff Smith (17)",
+      "anv": "",
+      "join": "",
+      "role": "Design [Sleeve, Assisted By], Photography By [Assisted By]",
+      "tracks": "",
+      "id": 1832640,
+      "resource_url": "https://api.discogs.com/artists/1832640"
+    },
+    {
+      "name": "Peter Christopherson",
+      "anv": "",
+      "join": "",
+      "role": "Design [Sleeve, Assisted By], Photography By [Assisted By]",
+      "tracks": "",
+      "id": 34069,
+      "resource_url": "https://api.discogs.com/artists/34069"
+    },
+    {
+      "name": "Richard Manning (3)",
+      "anv": "",
+      "join": "",
+      "role": "Design [Sleeve, Assisted By], Photography By [Assisted By]",
+      "tracks": "",
+      "id": 1832641,
+      "resource_url": "https://api.discogs.com/artists/1832641"
+    },
+    {
+      "name": "Hipgnosis (2)",
+      "anv": "",
+      "join": "",
+      "role": "Design [Sleeve], Photography By",
+      "tracks": "",
+      "id": 1826972,
+      "resource_url": "https://api.discogs.com/artists/1826972"
+    },
+    {
+      "name": "Brian Humphries",
+      "anv": "",
+      "join": "",
+      "role": "Engineer",
+      "tracks": "",
+      "id": 258792,
+      "resource_url": "https://api.discogs.com/artists/258792"
+    },
+    {
+      "name": "Peter James",
+      "anv": "",
+      "join": "",
+      "role": "Engineer [Assistant]",
+      "tracks": "",
+      "id": 277864,
+      "resource_url": "https://api.discogs.com/artists/277864"
+    },
+    {
+      "name": "George Hardie",
+      "anv": "",
+      "join": "",
+      "role": "Graphics",
+      "tracks": "",
+      "id": 1826981,
+      "resource_url": "https://api.discogs.com/artists/1826981"
+    },
+    {
+      "name": "Doug Sax",
+      "anv": "",
+      "join": "",
+      "role": "Lacquer Cut By [Uncredited On Release]",
+      "tracks": "",
+      "id": 365860,
+      "resource_url": "https://api.discogs.com/artists/365860"
+    },
+    {
+      "name": "Roger Waters",
+      "anv": "",
+      "join": "",
+      "role": "Lyrics By",
+      "tracks": "",
+      "id": 110862,
+      "resource_url": "https://api.discogs.com/artists/110862"
+    },
+    {
+      "name": "Doug Sax",
+      "anv": "",
+      "join": "",
+      "role": "Mastered By",
+      "tracks": "",
+      "id": 365860,
+      "resource_url": "https://api.discogs.com/artists/365860"
+    },
+    {
+      "name": "James Guthrie",
+      "anv": "",
+      "join": "",
+      "role": "Mastered By",
+      "tracks": "",
+      "id": 171450,
+      "resource_url": "https://api.discogs.com/artists/171450"
+    },
+    {
+      "name": "Joel Plante",
+      "anv": "",
+      "join": "",
+      "role": "Mastered By",
+      "tracks": "",
+      "id": 409280,
+      "resource_url": "https://api.discogs.com/artists/409280"
+    },
+    {
+      "name": "Pink Floyd",
+      "anv": "",
+      "join": "",
+      "role": "Producer",
+      "tracks": "",
+      "id": 45467,
+      "resource_url": "https://api.discogs.com/artists/45467"
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/LlD8ci6TKXCpyQ9QhAoi9AvDZBHZbKdbI21np0H0OIw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc2/Ni5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/LlD8ci6TKXCpyQ9QhAoi9AvDZBHZbKdbI21np0H0OIw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc2/Ni5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/-zV8N2qASgAKOYIYpqEhvwG5DN1eN2O06sz_uO2b-vM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc2/Ni5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/sB9cV0biuIFZ57b6IKV5coYm5aX3AeuGQcpBXzbHMIo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc0/OS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/sB9cV0biuIFZ57b6IKV5coYm5aX3AeuGQcpBXzbHMIo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc0/OS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/L-ITDFHZ_X-IoNIfZM0uHqGlufXDgjnFyZANdM4MAuc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc0/OS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/pWY3MCRKZi1PeJGLgGYea52qqzdHlFRQH3KYuQJQXzM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc3/My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/pWY3MCRKZi1PeJGLgGYea52qqzdHlFRQH3KYuQJQXzM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc3/My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/X7TViDUInKFJ1kdhrqOWxa-QvoHWU8_knX4HfmBQ5Uc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc3/My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/-WSrQh2gsZPD3Kr13Iv2mLNpeKzqlhcBlzu8ilBe2W8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg3/MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/-WSrQh2gsZPD3Kr13Iv2mLNpeKzqlhcBlzu8ilBe2W8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg3/MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/ri-z2tCbji2Xs7mx1un_H2OJMwjbjJ3_qJx-pPdnpHs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg3/MC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/ESx0Eqh2nWpWOXHiz3sOGI4TsBX4ACswr3NJsSrocLk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg1/Ny5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/ESx0Eqh2nWpWOXHiz3sOGI4TsBX4ACswr3NJsSrocLk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg1/Ny5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/-ZqOVHcb_TyVBT_xn4bBfjHoeF3gSUVqtNkLdzK6PJU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg1/Ny5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/O_46L4LWYKQST36zo6sUxx8ybIVNeOd55hAaRSTjtYI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc1/Ni5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/O_46L4LWYKQST36zo6sUxx8ybIVNeOd55hAaRSTjtYI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc1/Ni5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/tYTHo4XaEvafL6pVGdoI5gDf0tSECuiQTb_Dy-HbHOY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc1/Ni5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/35_vRZIaJsqEbIFtzGJ7lx8uGzIasmSvQcpALg3F5hw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc4/MS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/35_vRZIaJsqEbIFtzGJ7lx8uGzIasmSvQcpALg3F5hw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc4/MS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/Pf6G5dGV4hqGOGAeVp86S-1IVB4WnKzXv-Muhg7h-W8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc4/MS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/RzozLbD2Q-rpnjlarsIEvJ_c_KUK-rx__QAEAY0uzDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc4/Ny5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/RzozLbD2Q-rpnjlarsIEvJ_c_KUK-rx__QAEAY0uzDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc4/Ny5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/Lce8iEjARlsEzdtxJic1hqE1VfPytnb3LvDr1V-aNa4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc4/Ny5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/ixEGS_Va4wcmiPoOaM-MFdWmM3aMFqZlC1pDC8MNx94/rs:fit/g:sm/q:90/h:438/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyNDQ4ODc4/MS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/ixEGS_Va4wcmiPoOaM-MFdWmM3aMFqZlC1pDC8MNx94/rs:fit/g:sm/q:90/h:438/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyNDQ4ODc4/MS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/i1P3ktAJzJaNsY_JUmJX0cmbEh6gEnVE_AacWe_ALvk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyNDQ4ODc4/MS5qcGVn.jpeg",
+      "width": 600,
+      "height": 438
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/c-lZsap9_UNab7N7gAMf1fO9Z7OzMXlpDXqY5VMu-F0/rs:fit/g:sm/q:90/h:600/w:507/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyNDQ4ODgw/My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/c-lZsap9_UNab7N7gAMf1fO9Z7OzMXlpDXqY5VMu-F0/rs:fit/g:sm/q:90/h:600/w:507/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyNDQ4ODgw/My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/FzqzLcyWzr0wbNa8ByXpSiuxkVyj04i2qyt571vf92k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyNDQ4ODgw/My5qcGVn.jpeg",
+      "width": 507,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/Kn0xkoAijdwRXhu8dyPbvOTiMh7QZt2BZx90yYIG6uU/rs:fit/g:sm/q:90/h:135/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyNDQ4ODgy/MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/Kn0xkoAijdwRXhu8dyPbvOTiMh7QZt2BZx90yYIG6uU/rs:fit/g:sm/q:90/h:135/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyNDQ4ODgy/MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/M0Q38aw7sRII24lsMShIVqOFf9nLs0dSQluw11vyYJU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyNDQ4ODgy/MC5qcGVn.jpeg",
+      "width": 600,
+      "height": 135
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/nSFU98Gwok9lqCPabEjZY3QEbR1Mlwd4fA_n5CJbJuc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg4/Mi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/nSFU98Gwok9lqCPabEjZY3QEbR1Mlwd4fA_n5CJbJuc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg4/Mi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/82fN6qqF7sf3uKwScU5r4QHuyqber8sYPxPMBZPTle0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg4/Mi5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/BRNeASOysdGvPWyYTh1ozg2u4jJMMbzRhEvcOxT5jXk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg5/MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/BRNeASOysdGvPWyYTh1ozg2u4jJMMbzRhEvcOxT5jXk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg5/MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/FjyJp9GYL-F0S3l-gY2D1UvXsZIx9SlIyG7EwG38Kqg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTg5/MC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/kV1c53w-oX7CLCqcYfM-xfdBdIIjyPxh19iWmPtb86s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTky/My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/kV1c53w-oX7CLCqcYfM-xfdBdIIjyPxh19iWmPtb86s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTky/My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/KJtvQ3xhkh4hWdS3fJLOBzo7deYA2Ktzs4g4eb3ftKc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTky/My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/AvY-Qp37M9wAydTzgmoReyDwUCS88iYVkGlWKj7mnQc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTkw/OC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/AvY-Qp37M9wAydTzgmoReyDwUCS88iYVkGlWKj7mnQc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTkw/OC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/YoXHl0qZhIQ2K5hzkNdoSnja3fObpCyOqB68tnxp8ew/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTkw/OC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/sHSO2AeKmcjP0jFSFqQoQXD0osLHY3YKo_qewTqW92c/rs:fit/g:sm/q:90/h:304/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg4MDE2/NS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/sHSO2AeKmcjP0jFSFqQoQXD0osLHY3YKo_qewTqW92c/rs:fit/g:sm/q:90/h:304/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg4MDE2/NS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/x0nyBAmCjvGvHegUCynE32Ge2SHYBVp3hwEVQNVwmN4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg4MDE2/NS5qcGVn.jpeg",
+      "width": 600,
+      "height": 304
+    }
+  ],
+  "thumb": "https://i.discogs.com/-zV8N2qASgAKOYIYpqEhvwG5DN1eN2O06sz_uO2b-vM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc2/Ni5qcGVn.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

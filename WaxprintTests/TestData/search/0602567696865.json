@@ -1,0 +1,199 @@
+{
+  "pagination": {
+    "page": 1,
+    "pages": 1,
+    "per_page": 100,
+    "items": 2,
+    "urls": {}
+  },
+  "results": [
+    {
+      "country": "US",
+      "year": "2018",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Apple Records",
+        "Capitol Records",
+        "UMe",
+        "Calderstone Productions Limited",
+        "Apple Corps Ltd.",
+        "Calderstone Productions Limited",
+        "Apple Corps Ltd.",
+        "Universal Music Group",
+        "Capitol Records",
+        "Capitol Records",
+        "Sony/ATV Music Publishing LLC",
+        "Harrisongs Ltd.",
+        "Universal Music Publishing MGB Ltd.",
+        "Quality Record Pressings"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Pop Rock",
+        "Rock & Roll",
+        "Experimental"
+      ],
+      "id": 12771610,
+      "barcode": [
+        "602567696865",
+        "6 02567 69686 5",
+        "B002883101 6757196 A² MILES.ABBEYROAD½SPEED.RM30.",
+        "6757196 B² B0028831-01 B² MILES.ABBEYROAD½SPEED.ROOM30.",
+        "6757197 [Crossed out A²] B0028831-01 C² MILES.ABBEYROAD½SPEED.ROOM30.",
+        "6757197 [Crossed out B²] B002883101 D² MILES.ABBEYROAD½SPEED.ROOM30.",
+        "6757196 A2 BOOZ8831-01 AZ 3    MILES.ABBEY ROAD1/2 SPEED.RM30.",
+        "6757196 BZ BOOZ8381-01 BZ 4   MILES.ABBEY ROAD1/2SPEED.ROOM30.",
+        "6757197 A2 BOOZ8381-01 CZ 2   MILES.ABBEY ROAD1/2 SPEED. ROOM 30.",
+        "6757197 B2 BOOZ8831-01 DZ 3   MILES. ABBEYROAD1/2SPEED. ROOM 30.",
+        "6757196 A² B0028831-01 A² MILES.ABBEYROAD½SPEED.RM30.",
+        "6757196 B² B0028831-01 B² MILES.ABBEYROAD½SPEED.ROOM30.",
+        "6757197 A² B0028831-01 C² MILES.ABBEYROAD½SPEED.RM30.",
+        "6757197 B² B0028831-01 D² MILES.ABBEYROAD½SPEED.RM30."
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 46402,
+      "master_url": "https://api.discogs.com/masters/46402",
+      "uri": "/release/12771610-The-Beatles-The-Beatles",
+      "catno": "B0028831-01",
+      "title": "The Beatles - The Beatles",
+      "thumb": "https://i.discogs.com/JaEUDaCkLntBAtpW2FQacf7HWncSD0Rvbb8FWc0TJ9w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzcx/NjEwLTE2MDc4NDUw/NjUtMjc1My5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/dSCJLyyvNoFgg_8IQA5XQwfALy_KP6yKPEmkOJYY9uM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzcx/NjEwLTE2MDc4NDUw/NjUtMjc1My5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/12771610",
+      "community": {
+        "want": 1787,
+        "have": 12703
+      },
+      "format_quantity": 2,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "text": "Remix, ½ Speed Master, 180 Gram, 50th Anniversary Edition, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "year": "2018",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Apple Records",
+        "Universal Music Group International",
+        "Universal Music Group",
+        "Calderstone Productions Limited",
+        "Calderstone Productions Limited",
+        "Apple Corps Ltd.",
+        "Apple Corps Ltd.",
+        "Apple Corps Ltd.",
+        "Sony/ATV Music Publishing LLC",
+        "Harrisongs Ltd.",
+        "Universal Music Publishing MGB Ltd.",
+        "Sony/ATV Music Publishing LLC",
+        "Harrisongs Ltd.",
+        "Universal Music Publishing MGB Ltd.",
+        "Abbey Road Studios",
+        "Optimal Media GmbH",
+        "Optimal Media GmbH"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Prog Rock",
+        "Pop Rock",
+        "Psychedelic Rock",
+        "Beat",
+        "Rock & Roll"
+      ],
+      "id": 12770560,
+      "barcode": [
+        "0602567696865",
+        "6 02567 69686 5",
+        "LC01846",
+        "Sdrm Biem",
+        "0602567696841",
+        "0602567696858",
+        "6757196 BI32800-01 A1 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30",
+        "6757196 BI32800-01 B1 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30",
+        "6757197 BI32801-01 A1 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "6757197 BI32801-01 B1 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30",
+        "6757196 BI32800-01 A1 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30 2∆",
+        "6757196 BI32800-01 B1 1T= MILES. ABBEY ROAD 1/2 SPEED. ROOM 30",
+        "6757197 BI32801-01 A1 1∨∧ MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "6757197 BI32801-01 B1 1∨- MILES. ABBEY ROAD 1/2 SPEED. ROOM 30",
+        "6757196 BI32800-01 A1 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30  v = s",
+        "6757196 BI32800-01 B1 X 1 2 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30",
+        "6757197 V T ▽ BI32801-01 A1 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "6757197 BI32801-01 B1 | △ 1 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30",
+        "6757196 BI32800-01 A1  V⟘–    MILES. ABBEY ROAD 1/2 SPEED. ROOM 30",
+        "6757196 BI32800-01 B1     MILES. ABBEY ROAD 1/2 SPEED. ROOM 30   XIƸ",
+        "6757197 BI32801-01 A1   △2ꜞ    MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "6757197 BI32801-01 B1   X ℇ  MILES. ABBEY ROAD 1/2 SPEED. ROOM 30",
+        "6757196 V⊥T BI32800-01 A1 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30",
+        "6757196 BI32800-01 B1 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30 VI⊥",
+        "6757197 BI32801-01 A1 ∆S MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "6757197 BI32801-01 B1 X3 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": true
+      },
+      "master_id": 46402,
+      "master_url": "https://api.discogs.com/masters/46402",
+      "uri": "/release/12770560-The-Beatles-The-Beatles",
+      "catno": "0602567696865",
+      "title": "The Beatles - The Beatles",
+      "thumb": "https://i.discogs.com/TzNCXMVU6_ZUso6_69ewu1FCZZ4KfXn6vZ-yWfIgDxE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzcw/NTYwLTE2MTc0OTE4/NzYtMjEzNC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/-NFm1uAt21lDyM6FI3AI3331zXf4xIHMtEvjDn7oUg0/rs:fit/g:sm/q:90/h:580/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzcw/NTYwLTE2MTc0OTE4/NzYtMjEzNC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/12770560",
+      "community": {
+        "want": 1804,
+        "have": 16070
+      },
+      "format_quantity": 2,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "text": " ½ Speed Master, Remix, Anniversary Edition, Gatefold, Embossed",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    }
+  ]
+}

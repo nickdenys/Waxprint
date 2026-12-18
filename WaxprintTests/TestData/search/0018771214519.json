@@ -1,0 +1,157 @@
+{
+  "pagination": {
+    "page": 1,
+    "pages": 1,
+    "per_page": 100,
+    "items": 2,
+    "urls": {}
+  },
+  "results": [
+    {
+      "country": "US",
+      "year": "2023",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Record Store Day",
+        "Limited Edition",
+        "Reissue",
+        "Stereo"
+      ],
+      "label": [
+        "ABKCO",
+        "London Records",
+        "ABKCO Music And Records, Inc.",
+        "ABKCO Music And Records, Inc.",
+        "ABKCO Music And Records, Inc.",
+        "ABKCO Music, Inc.",
+        "Wynwood Music Co. Inc.",
+        "Gateway Mastering",
+        "Abbey Road Studios",
+        "Record Technology Incorporated",
+        "Precision Record Pressing"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Blues Rock",
+        "Rock & Roll"
+      ],
+      "id": 26847500,
+      "barcode": [
+        "018771214519",
+        "0 18771 21451 9",
+        "7120481-A-1 SELECTION # 2048-1 PART # 9539 39718.1(3)...",
+        "7120481-B-1 SELECTION # 2048-1 PART # 9539 39718.2(3)...",
+        "018771214519 Record #7539"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 30220,
+      "master_url": "https://api.discogs.com/masters/30220",
+      "uri": "/release/26847500-The-Rolling-Stones-Beggars-Banquet",
+      "catno": "018771214519",
+      "title": "The Rolling Stones - Beggars Banquet",
+      "thumb": "https://i.discogs.com/S-C99N3AZqviic1N_STJ4JioBDiPCoxn6FEMGWb8ZZU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODQ3/NTAwLTE2ODIxOTQy/NDAtNTk5OS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/1rNRU0swx-At8X_Pwq-G5lMa7ywo-dPxXp4VVMGBbNE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODQ3/NTAwLTE2ODIxOTQy/NDAtNTk5OS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/26847500",
+      "community": {
+        "want": 402,
+        "have": 2018
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Grey/Blue/Black/White Swirl [\"Swirling Mass\"], 180g",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Record Store Day",
+            "Limited Edition",
+            "Reissue",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "year": "2023",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Record Store Day",
+        "Limited Edition",
+        "Reissue",
+        "Stereo"
+      ],
+      "label": [
+        "ABKCO",
+        "London Records",
+        "ABKCO Music And Records, Inc.",
+        "ABKCO Music And Records, Inc.",
+        "ABKCO Music And Records, Inc.",
+        "Schallplattenfabrik Pallas GmbH",
+        "ABKCO Music, Inc.",
+        "Wynwood Music Co. Inc.",
+        "Gateway Mastering",
+        "Abbey Road Studios"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Blues Rock"
+      ],
+      "id": 26830400,
+      "barcode": [
+        "018771214519",
+        "-61476- 7121451-A-1 SELECTION #2145-1  RECORD #7539 ",
+        "-61476- 7121451 B1 ",
+        "-61476- 7121451-A-1 SELECTION #2145-1 RECORD #7359",
+        "-61476- 7121451 B1"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": true
+      },
+      "master_id": 30220,
+      "master_url": "https://api.discogs.com/masters/30220",
+      "uri": "/release/26830400-The-Rolling-Stones-Beggars-Banquet",
+      "catno": "018771214519",
+      "title": "The Rolling Stones - Beggars Banquet",
+      "thumb": "https://i.discogs.com/c__tdSeplH46nha7Jr9KePDObSuinSz89lWH6ACSyho/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODUtODEzOS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/cbAVjVrC2CmUsdYR7yo12NnrOb2P3VnAfvv-DJ1T4vI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODUtODEzOS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/26830400",
+      "community": {
+        "want": 447,
+        "have": 2682
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Grey/Blue/Black/White,180g",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Record Store Day",
+            "Limited Edition",
+            "Reissue",
+            "Stereo"
+          ]
+        }
+      ]
+    }
+  ]
+}

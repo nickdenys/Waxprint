@@ -1,0 +1,604 @@
+{
+  "id": 35764129,
+  "status": "Accepted",
+  "year": 2026,
+  "resource_url": "https://api.discogs.com/releases/35764129",
+  "uri": "https://www.discogs.com/release/35764129-John-Williams-4London-Symphony-Orchestra-Star-Wars-A-New-Hope-スターウォーズ-新たなる希",
+  "artists": [
+    {
+      "name": "John Williams (4)",
+      "anv": "",
+      "join": ",",
+      "role": "",
+      "tracks": "",
+      "id": 273394,
+      "resource_url": "https://api.discogs.com/artists/273394",
+      "thumbnail_url": "https://i.discogs.com/UWlO46mR5sOZ8V35t2qNS_BxvgSUReMuOHcgmHg0S-g/rs:fit/g:sm/q:90/h:466/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI3MzM5/NC0xNDA1NzgyODQy/LTUxNTguanBlZw.jpeg"
+    },
+    {
+      "name": "London Symphony Orchestra",
+      "anv": "The London Symphony Orchestra",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 212726,
+      "resource_url": "https://api.discogs.com/artists/212726",
+      "thumbnail_url": "https://i.discogs.com/EWCK2dw8dNQzfmK3MXIX1Y7NgPe_pkWpAeoyJDIeiFE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIxMjcy/Ni0xNzAxODY4MzE3/LTYwNzUucG5n.jpeg"
+    }
+  ],
+  "artists_sort": "John Williams (4), London Symphony Orchestra",
+  "labels": [
+    {
+      "name": "Walt Disney Records",
+      "catno": "UWJD-9047/8",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 30630,
+      "resource_url": "https://api.discogs.com/labels/30630",
+      "thumbnail_url": "https://i.discogs.com/d7-0C0zcoaallEBV4K5zyWDzAp6m-fOMTgjKZE1yQEs/rs:fit/g:sm/q:90/h:202/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNjMw/LTE0OTYxNzAwODIt/NTI1MC5wbmc.jpeg"
+    },
+    {
+      "name": "Lucasfilm Ltd.",
+      "catno": "UWJD-9047/8",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 267882,
+      "resource_url": "https://api.discogs.com/labels/267882",
+      "thumbnail_url": "https://i.discogs.com/8_ItqJsGd06bVcTRIOA-IMEwG0dOCBNJgZnJBoB_2fg/rs:fit/g:sm/q:90/h:240/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2Nzg4/Mi0xMzM5MTk1MjAy/LTU0ODguanBlZw.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Lucasfilm Ltd.",
+      "catno": "",
+      "entity_type": "13",
+      "entity_type_name": "Phonographic Copyright (p)",
+      "id": 267882,
+      "resource_url": "https://api.discogs.com/labels/267882",
+      "thumbnail_url": "https://i.discogs.com/8_ItqJsGd06bVcTRIOA-IMEwG0dOCBNJgZnJBoB_2fg/rs:fit/g:sm/q:90/h:240/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2Nzg4/Mi0xMzM5MTk1MjAy/LTU0ODguanBlZw.jpeg"
+    },
+    {
+      "name": "Lucasfilm Ltd.",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 267882,
+      "resource_url": "https://api.discogs.com/labels/267882",
+      "thumbnail_url": "https://i.discogs.com/8_ItqJsGd06bVcTRIOA-IMEwG0dOCBNJgZnJBoB_2fg/rs:fit/g:sm/q:90/h:240/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2Nzg4/Mi0xMzM5MTk1MjAy/LTU0ODguanBlZw.jpeg"
+    },
+    {
+      "name": "Lucasfilm Ltd.",
+      "catno": "",
+      "entity_type": "47",
+      "entity_type_name": "Trademark Owner",
+      "id": 267882,
+      "resource_url": "https://api.discogs.com/labels/267882",
+      "thumbnail_url": "https://i.discogs.com/8_ItqJsGd06bVcTRIOA-IMEwG0dOCBNJgZnJBoB_2fg/rs:fit/g:sm/q:90/h:240/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2Nzg4/Mi0xMzM5MTk1MjAy/LTU0ODguanBlZw.jpeg"
+    },
+    {
+      "name": "Lucasfilm Ltd.",
+      "catno": "",
+      "entity_type": "4",
+      "entity_type_name": "Record Company",
+      "id": 267882,
+      "resource_url": "https://api.discogs.com/labels/267882",
+      "thumbnail_url": "https://i.discogs.com/8_ItqJsGd06bVcTRIOA-IMEwG0dOCBNJgZnJBoB_2fg/rs:fit/g:sm/q:90/h:240/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2Nzg4/Mi0xMzM5MTk1MjAy/LTU0ODguanBlZw.jpeg"
+    },
+    {
+      "name": "Universal Music LLC",
+      "catno": "",
+      "entity_type": "9",
+      "entity_type_name": "Distributed By",
+      "id": 273086,
+      "resource_url": "https://api.discogs.com/labels/273086",
+      "thumbnail_url": "https://i.discogs.com/IGnb5ZG6DB1aCTGjjQ_sh5NVz-YAGqj5knI1TueW8as/rs:fit/g:sm/q:90/h:392/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3MzA4/Ni0xNjQ3NTg2NTEw/LTk4ODMuanBlZw.jpeg"
+    },
+    {
+      "name": "Universal Music LLC",
+      "catno": "",
+      "entity_type": "10",
+      "entity_type_name": "Manufactured By",
+      "id": 273086,
+      "resource_url": "https://api.discogs.com/labels/273086",
+      "thumbnail_url": "https://i.discogs.com/IGnb5ZG6DB1aCTGjjQ_sh5NVz-YAGqj5knI1TueW8as/rs:fit/g:sm/q:90/h:392/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3MzA4/Ni0xNjQ3NTg2NTEw/LTk4ODMuanBlZw.jpeg"
+    },
+    {
+      "name": "Bantha Music",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 268327,
+      "resource_url": "https://api.discogs.com/labels/268327"
+    },
+    {
+      "name": "Warner-Tamerlane Publishing Corp.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 267941,
+      "resource_url": "https://api.discogs.com/labels/267941",
+      "thumbnail_url": "https://i.discogs.com/CHThcdWZ1r2HLX8olhbKfLbWWzp56K4KrhfJ_yxv8CQ/rs:fit/g:sm/q:90/h:347/w:516/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2Nzk0/MS0xNzQwMTkxNzg3/LTUxMDYuanBlZw.jpeg"
+    },
+    {
+      "name": "Skywalker Sound",
+      "catno": "",
+      "entity_type": "26",
+      "entity_type_name": "Produced At",
+      "id": 298578,
+      "resource_url": "https://api.discogs.com/labels/298578",
+      "thumbnail_url": "https://i.discogs.com/S1Wdt5oHaTuORPszSWBCaQSxCcmXg7y07h9f_b-hryA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5ODU3/OC0xNjIwOTg3NjUx/LTgzMDAucG5n.jpeg"
+    },
+    {
+      "name": "Bernie Grundman Mastering",
+      "catno": "",
+      "entity_type": "29",
+      "entity_type_name": "Mastered At",
+      "id": 263896,
+      "resource_url": "https://api.discogs.com/labels/263896",
+      "thumbnail_url": "https://i.discogs.com/nsGBKV1E7CmO2wHP4oMbHuOfMxw-5FIZjetOKyez7GU/rs:fit/g:sm/q:90/h:182/w:383/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2Mzg5/Ni0xMzE1MzQ3NDEy/LmpwZWc.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "2",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Limited Edition",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "text": "Blue [Translucent]"
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 396,
+    "want": 91,
+    "rating": {
+      "count": 46,
+      "average": 4.89
+    },
+    "submitter": {
+      "username": "Cmptrblu808",
+      "resource_url": "https://api.discogs.com/users/Cmptrblu808"
+    },
+    "contributors": [
+      {
+        "username": "Cmptrblu808",
+        "resource_url": "https://api.discogs.com/users/Cmptrblu808"
+      },
+      {
+        "username": "hausofluke",
+        "resource_url": "https://api.discogs.com/users/hausofluke"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 2,
+  "date_added": "2025-11-25T14:02:37-08:00",
+  "date_changed": "2026-06-24T19:21:43-07:00",
+  "num_for_sale": 16,
+  "lowest_price": 65.1,
+  "master_id": 25529,
+  "master_url": "https://api.discogs.com/masters/25529",
+  "title": "Star Wars: A New Hope = スター・ウォーズ / 新たなる希望",
+  "country": "Japan",
+  "released": "2026-04-24",
+  "notes": "Issued in a single pocket cover with an obi and records in plastic sleeves within white, die cut paper sleeves. In a re-sealable plastic sleeve with the hype-sticker on it. Limited bundles purchased through Disney Music Emporium Japan including this release, [r=35764138] and [r=35764165] came with a bonus case which houses all three albums, a slip mat featuring an image of the Death Star II, a Star Wars tote bag and a pin featuring one of the album covers (randomly distributed).\n\n℗ 2018 © 2026 & TM Lucasfilm Ltd.\nMade in Japan.\n",
+  "released_formatted": "24 Apr 2026",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "4 988031 841983",
+      "description": "Text"
+    },
+    {
+      "type": "Barcode",
+      "value": "4988031841983",
+      "description": "Scanned"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9047",
+      "description": "Record 1 label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9048",
+      "description": "Record 2 label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9024 A ",
+      "description": "Side A runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9024 B 3",
+      "description": "Side B runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9025 A2 5",
+      "description": "Side C runout"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "UWJD-9025 B3 4",
+      "description": "Side D runout"
+    },
+    {
+      "type": "Other",
+      "value": "¥8,500",
+      "description": "Price"
+    },
+    {
+      "type": "Other",
+      "value": "¥7,727",
+      "description": "Price, excluding tax"
+    },
+    {
+      "type": "Rights Society",
+      "value": "JASRAC"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=e9lapdvLSGw",
+      "title": "Main Title",
+      "description": "Provided to YouTube by Universal Music Group\n\nMain Title · John Williams · London Symphony Orchestra\n\nStar Wars: A New Hope\n\n℗ 2018 Lucas Film Ltd.\n\nReleased on: 1977-01-01\n\nProducer: George Lucas\nRecording Engineer, Mixing Engineer: Eric Tomlinson\nRecord",
+      "duration": 325,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=trYeKG17hYc",
+      "title": "The Throne Room and End Title",
+      "description": "Provided to YouTube by Universal Music Group\n\nThe Throne Room and End Title · John Williams · London Symphony Orchestra\n\nStar Wars: A New Hope\n\n℗ 2018 Lucas Film Ltd.\n\nReleased on: 1977-01-01\n\nProducer: George Lucas\nRecording Engineer, Mixing Engineer: Er",
+      "duration": 335,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=tVA4AxyT7T0",
+      "title": "Star Wars Episode IV A New Hope (1977) Soundtrack 23 The Battle of Yavin",
+      "description": "Soundtracks from video games • ➣ https://amzn.to/4fXzzVF\nSoundtracks from tv shows • ➣ https://amzn.to/40fdFYd\nSoundtracks from movies • ➣ https://amzn.to/4aikzjY\nBrowse Gaming on Amazon • ➣ https://amzn.to/3DXUfzw\nStar Wars Episode IV A New Hope (1977) S",
+      "duration": 548,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=EsvfptdFXf4",
+      "title": "Cantina Band",
+      "description": "Provided to YouTube by Universal Music Group\n\nCantina Band · John Williams · London Symphony Orchestra\n\nStar Wars: A New Hope\n\n℗ 2018 Lucas Film Ltd.\n\nReleased on: 1977-01-01\n\nProducer: George Lucas\nMixing Engineer, Recording Engineer: Eric Tomlinson\nReco",
+      "duration": 165,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=5HyEXrrihYE",
+      "title": "Star Wars - A New Hope (1977) Soundtrack - J.O.H.N  W.L.L.I.A.M.S (Full Vinyl Rip)",
+      "description": "Star Wars - A New Hope (1977) Soundtrack - J.O.H.N  W.L.L.I.A.M.S\nOriginal Jap pressing\n\nList of songs in comments\n\nTurntable : Technics SL 1500C + AT VM95ML\nAmp : Marantz PM6005\nAudio : Vinyl Rip on PC by Audacity (FLAC) ---- Youtube Compression AAC 192 ",
+      "duration": 0,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=54hoKbTWon4",
+      "title": "John Williams & Wiener Philharmoniker – \"Main Title\" from \"Star Wars: A New Hope\"",
+      "description": "John Williams & Wiener Philharmoniker – \"Main Title\" from \"Star Wars: A New Hope\"\nListen to “John Williams in Vienna”: https://DG.lnk.to/DGWilliams\nSubscribe here for more classical video clips – The Best Of Classical Music: http://bit.ly/Subscribe_DG\n\nTh",
+      "duration": 402,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=rqErQ1sn74k",
+      "title": "John Williams Conducts \"Imperial March\" at 90 Years Old | National Symphony Orchestra",
+      "description": "Film composer and Kennedy Center Honoree John Williams is persuaded to conduct the National Symphony Orchestra in a memorable performance of his \"Imperial March\" from Star Wars during a gala to celebrate his 90th Birthday.\n\nSubscribe to The Kennedy Center",
+      "duration": 334,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=vsMWVW4xtwI",
+      "title": "John Williams & Vienna Philharmonic – Williams: Imperial March (from “Star Wars”)",
+      "description": "John Williams & Vienna Philharmonic – Williams: Imperial March (from “Star Wars”)\nDiscover “John Williams in Vienna”: http://dg.lnk.to/Williams \n\nJohn Williams’ movie soundtracks are among the best-loved of all time. Before a single note had been played a",
+      "duration": 230,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Stage & Screen"
+  ],
+  "styles": [
+    "Score",
+    "Soundtrack"
+  ],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Main Title = スター・ウォーズのテーマ",
+      "duration": ""
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Imperial Attack = 帝国の襲撃",
+      "duration": ""
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Princess Leia's Theme = 王女レイアのテーマ",
+      "duration": ""
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "The Desert And The Robot Auction = 砂漠とロボットの競売",
+      "duration": ""
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Ben's Death And TIE Fighter Attack = ベンの死とTIE戦闘機の攻撃",
+      "duration": ""
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "The Little People Work = 小人のジャワズ",
+      "duration": ""
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Rescue Of The Princess = 王女の救出",
+      "duration": ""
+    },
+    {
+      "position": "B4",
+      "type_": "track",
+      "title": "Inner City = 秘密都市",
+      "duration": ""
+    },
+    {
+      "position": "B5",
+      "type_": "track",
+      "title": "Cantina Band = 酒場のバンド",
+      "duration": ""
+    },
+    {
+      "position": "C1",
+      "type_": "track",
+      "title": "The Land Of The Sand People = 砂漠の蛮族タスケン・レイダース",
+      "duration": ""
+    },
+    {
+      "position": "C2",
+      "type_": "track",
+      "title": "Mouse Robot And Blasting Off = デス・スターとマウス・ロボット",
+      "duration": ""
+    },
+    {
+      "position": "C3",
+      "type_": "track",
+      "title": "The Return Home = 故郷へ急げ",
+      "duration": ""
+    },
+    {
+      "position": "C4",
+      "type_": "track",
+      "title": "The Walls Converge = 殺人壁の恐怖",
+      "duration": ""
+    },
+    {
+      "position": "C5",
+      "type_": "track",
+      "title": "The Princess Appears = 王女の姿を見た",
+      "duration": ""
+    },
+    {
+      "position": "D1",
+      "type_": "track",
+      "title": "The Last Battle = 最後の闘い",
+      "duration": ""
+    },
+    {
+      "position": "D2",
+      "type_": "track",
+      "title": "The Throne Room And End Title = 王座の間とエンド・タイトル",
+      "duration": ""
+    }
+  ],
+  "extraartists": [
+    {
+      "name": "John Williams (4)",
+      "anv": "",
+      "join": "",
+      "role": "Composed By, Conductor [Conducted By]",
+      "tracks": "",
+      "id": 273394,
+      "resource_url": "https://api.discogs.com/artists/273394"
+    },
+    {
+      "name": "Mark Willsher",
+      "anv": "",
+      "join": "",
+      "role": "Editor [Edited By]",
+      "tracks": "",
+      "id": 859540,
+      "resource_url": "https://api.discogs.com/artists/859540"
+    },
+    {
+      "name": "Timeri Duplat",
+      "anv": "",
+      "join": "",
+      "role": "Editor [Edited By]",
+      "tracks": "",
+      "id": 5531362,
+      "resource_url": "https://api.discogs.com/artists/5531362"
+    },
+    {
+      "name": "Randy Thornton (2)",
+      "anv": "",
+      "join": "",
+      "role": "Executive-Producer [For Walt Disney Records]",
+      "tracks": "",
+      "id": 1220379,
+      "resource_url": "https://api.discogs.com/artists/1220379"
+    },
+    {
+      "name": "Patricia Sullivan",
+      "anv": "",
+      "join": "",
+      "role": "Mastered By",
+      "tracks": "",
+      "id": 382928,
+      "resource_url": "https://api.discogs.com/artists/382928"
+    },
+    {
+      "name": "London Symphony Orchestra",
+      "anv": "The London Symphony Orchestra",
+      "join": "",
+      "role": "Performer [Performed By]",
+      "tracks": "",
+      "id": 212726,
+      "resource_url": "https://api.discogs.com/artists/212726"
+    },
+    {
+      "name": "George Lucas",
+      "anv": "",
+      "join": "",
+      "role": "Producer [Album Produced By]",
+      "tracks": "",
+      "id": 369287,
+      "resource_url": "https://api.discogs.com/artists/369287"
+    },
+    {
+      "name": "Leslie Ann Jones",
+      "anv": "",
+      "join": "",
+      "role": "Producer [Pre-Mastering Production By]",
+      "tracks": "",
+      "id": 377345,
+      "resource_url": "https://api.discogs.com/artists/377345"
+    },
+    {
+      "name": "Shawn Murphy",
+      "anv": "",
+      "join": "",
+      "role": "Producer [Pre-Mastering Production By]",
+      "tracks": "",
+      "id": 333548,
+      "resource_url": "https://api.discogs.com/artists/333548"
+    },
+    {
+      "name": "Eric Tomlinson",
+      "anv": "",
+      "join": "",
+      "role": "Recorded By, Mixed By",
+      "tracks": "",
+      "id": 382722,
+      "resource_url": "https://api.discogs.com/artists/382722"
+    },
+    {
+      "name": "Dann Thompson",
+      "anv": "",
+      "join": "",
+      "role": "Transferred By [Transfers Of Analog Masters To Hi Resolution Digital By], Producer [Pre-Mastering Assistant]",
+      "tracks": "",
+      "id": 516435,
+      "resource_url": "https://api.discogs.com/artists/516435"
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/WuDhynYa2IwW-lXlZTTDIVeMcn92E63gNyW8kNd_ouk/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtNTgzMi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/WuDhynYa2IwW-lXlZTTDIVeMcn92E63gNyW8kNd_ouk/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtNTgzMi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/3WVF_wZBhpJlbcmvwkPnsHvlfgpwRttvdnhD2ea3ymw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtNTgzMi5qcGVn.jpeg",
+      "width": 597,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/ZZ_NI85y0wlHdWTKwkFXuBx8TJzKc5PklkL_bGIWlsI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3ODIzNTM5/OTItNzM1NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/ZZ_NI85y0wlHdWTKwkFXuBx8TJzKc5PklkL_bGIWlsI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3ODIzNTM5/OTItNzM1NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/3ekPSE_1OOm1MK4DR6dSB5ta5aJJ50WNgRFAxjLneeY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3ODIzNTM5/OTItNzM1NC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/ohUyP7RyNiVz7MIB8x3yCaXiXzcVI9yRYs0JcZ297-0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtNzQ5OC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/ohUyP7RyNiVz7MIB8x3yCaXiXzcVI9yRYs0JcZ297-0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtNzQ5OC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/pJyFS9CTInTtqrNUkaXaVoHpU3utJciOAV_VW7m-uvM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtNzQ5OC5qcGVn.jpeg",
+      "width": 600,
+      "height": 597
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/L4JM0ZFgDdtgTFl9ShAVXHgU6Xd2L8WKEeri_IH61D0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3ODIzNTM5/OTItODY1My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/L4JM0ZFgDdtgTFl9ShAVXHgU6Xd2L8WKEeri_IH61D0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3ODIzNTM5/OTItODY1My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/xpFCDr3eMYb2uBkpVaDO5RT1w41AaRjfImHaF3Qqz2s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3ODIzNTM5/OTItODY1My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/0DlKOVl8qlOEzoCkGPlFnyTt3bCu2_NFmkv-8aychoY/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjctMzM2MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/0DlKOVl8qlOEzoCkGPlFnyTt3bCu2_NFmkv-8aychoY/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjctMzM2MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/ayke7XIr8WmN0GHtmTS69nsLZ_jqvTPnDR6gUz26CyE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjctMzM2MC5qcGVn.jpeg",
+      "width": 599,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/rAULKbjzQn-OsDxTKhap6MJZ7jEqAFVm8Wt0tcoz8Mg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjctMTc5OC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/rAULKbjzQn-OsDxTKhap6MJZ7jEqAFVm8Wt0tcoz8Mg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjctMTc5OC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/haVYxkHdjHX0KpGGsnAe7_MiCFPV1JjWKzjXmyu2zj4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjctMTc5OC5qcGVn.jpeg",
+      "width": 599,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/mbODGEOzplns7UCwT5EEK68OChxK1p_x-pskjvedMUk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjctOTg1OC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/mbODGEOzplns7UCwT5EEK68OChxK1p_x-pskjvedMUk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjctOTg1OC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/5PHRDbv7WeHi6eYR_UqYbv-zSNw-xlpo5kz_2EgEGMw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjctOTg1OC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/nXJoFvhK8wK4jaecrp5DUvs6uk0Mh8XKjIDxyUiArGs/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtODY2Mi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/nXJoFvhK8wK4jaecrp5DUvs6uk0Mh8XKjIDxyUiArGs/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtODY2Mi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/jmPga0WT9_qdvptoUS7su3gOGI7saQqqiLysV_V4clE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtODY2Mi5qcGVn.jpeg",
+      "width": 599,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/ohlGJJhM5yGh9Xr62DMvFUFBI6faQN2_CjFa7TAZH0I/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjYtODQxOC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/ohlGJJhM5yGh9Xr62DMvFUFBI6faQN2_CjFa7TAZH0I/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjYtODQxOC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/6rF3o_m1p-th8FA6VZjWwRyIQ45iR1htbhcZU0P65s0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjYtODQxOC5qcGVn.jpeg",
+      "width": 599,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/glvh8NnehrQV2-EX9rdS1QoB0X_eZGKsT8dlDSZ7-A8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3ODIzNTM5/OTEtNDE4MS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/glvh8NnehrQV2-EX9rdS1QoB0X_eZGKsT8dlDSZ7-A8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3ODIzNTM5/OTEtNDE4MS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/TZwPFPe8Sp18SVP-0d2e0bJv2NxSnAKdUs6QjAqqaPw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3ODIzNTM5/OTEtNDE4MS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/3WVF_wZBhpJlbcmvwkPnsHvlfgpwRttvdnhD2ea3ymw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtNTgzMi5qcGVn.jpeg",
+  "estimated_weight": 460,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

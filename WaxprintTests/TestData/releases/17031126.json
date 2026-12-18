@@ -1,0 +1,715 @@
+{
+  "id": 17031126,
+  "status": "Accepted",
+  "year": 2021,
+  "resource_url": "https://api.discogs.com/releases/17031126",
+  "uri": "https://www.discogs.com/release/17031126-David-Bowie-Station-To-Station",
+  "artists": [
+    {
+      "name": "David Bowie",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 10263,
+      "resource_url": "https://api.discogs.com/artists/10263",
+      "thumbnail_url": "https://i.discogs.com/Nc1FSm4J27mP2ZdvaR9uluSd7T8Vhn6uf5jw2SHdI3I/rs:fit/g:sm/q:90/h:591/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMjYz/LTEzNDA4NzIyMTMt/OTc4MC5qcGVn.jpeg"
+    }
+  ],
+  "artists_sort": "David Bowie",
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "0190295990282",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 2294,
+      "resource_url": "https://api.discogs.com/labels/2294",
+      "thumbnail_url": "https://i.discogs.com/sSHvafK_7vhXYlIb4uG3obiCcc90uaIuTpImRS8a5LU/rs:fit/g:sm/q:90/h:554/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyOTQt/MTYxNTE5Njk3OS03/NTM4LmpwZWc.jpeg"
+    },
+    {
+      "name": "Parlophone",
+      "catno": "DB 74766",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 2294,
+      "resource_url": "https://api.discogs.com/labels/2294",
+      "thumbnail_url": "https://i.discogs.com/sSHvafK_7vhXYlIb4uG3obiCcc90uaIuTpImRS8a5LU/rs:fit/g:sm/q:90/h:554/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyOTQt/MTYxNTE5Njk3OS03/NTM4LmpwZWc.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Warner Music Group",
+      "catno": "",
+      "entity_type": "4",
+      "entity_type_name": "Record Company",
+      "id": 2345,
+      "resource_url": "https://api.discogs.com/labels/2345",
+      "thumbnail_url": "https://i.discogs.com/95s0HdOCUU8FyLsHNEDnOWp4uyplgYi8soEbgIdX1dY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzNDUt/MTc4MTM2Mjc2MS0x/OTYyLmpwZWc.jpeg"
+    },
+    {
+      "name": "Parlophone Records Ltd.",
+      "catno": "",
+      "entity_type": "5",
+      "entity_type_name": "Licensed To",
+      "id": 563997,
+      "resource_url": "https://api.discogs.com/labels/563997",
+      "thumbnail_url": "https://i.discogs.com/8f9WSyu2ihEtb1r6LDqmLVSyz5WrEHqenR20PDR5N-w/rs:fit/g:sm/q:90/h:52/w:405/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2Mzk5/Ny0xNjMxNTE1NzY4/LTgwOTAuanBlZw.jpeg"
+    },
+    {
+      "name": "Jones/Tintoretto Entertainment Co., LLC",
+      "catno": "",
+      "entity_type": "13",
+      "entity_type_name": "Phonographic Copyright (p)",
+      "id": 281591,
+      "resource_url": "https://api.discogs.com/labels/281591"
+    },
+    {
+      "name": "Jones/Tintoretto Entertainment Co., LLC",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 281591,
+      "resource_url": "https://api.discogs.com/labels/281591"
+    },
+    {
+      "name": "Parlophone Records Ltd.",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 563997,
+      "resource_url": "https://api.discogs.com/labels/563997",
+      "thumbnail_url": "https://i.discogs.com/8f9WSyu2ihEtb1r6LDqmLVSyz5WrEHqenR20PDR5N-w/rs:fit/g:sm/q:90/h:52/w:405/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2Mzk5/Ny0xNjMxNTE1NzY4/LTgwOTAuanBlZw.jpeg"
+    },
+    {
+      "name": "Optimal Media GmbH",
+      "catno": "BG28980",
+      "entity_type": "17",
+      "entity_type_name": "Pressed By",
+      "id": 313190,
+      "resource_url": "https://api.discogs.com/labels/313190",
+      "thumbnail_url": "https://i.discogs.com/VHruzHmKvGgDvoWX6iI_4n5eC7mKyVei1mNz573rJtk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMzE5/MC0xNTE2MzgxNjk2/LTIzMTgucG5n.jpeg"
+    },
+    {
+      "name": "Tintoretto Music",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 278705,
+      "resource_url": "https://api.discogs.com/labels/278705",
+      "thumbnail_url": "https://i.discogs.com/ibwBSPiabKnKdwXzqe__ZLSR8D0BvL4vpFc7ls7NvRE/rs:fit/g:sm/q:90/h:46/w:166/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3ODcw/NS0xNTYyMjMxNDU3/LTU3MzEuanBlZw.jpeg"
+    },
+    {
+      "name": "RZO Music, Inc.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 303660,
+      "resource_url": "https://api.discogs.com/labels/303660"
+    },
+    {
+      "name": "Screen Gems-EMI Music Inc.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 271521,
+      "resource_url": "https://api.discogs.com/labels/271521",
+      "thumbnail_url": "https://i.discogs.com/oNcSzXGcjlTNaA0PT09jqCMMUDwVRrFKPy15tBKIROo/rs:fit/g:sm/q:90/h:45/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3MTUy/MS0xNzMxNjcwOTgz/LTQ0NjUuanBlZw.jpeg"
+    },
+    {
+      "name": "EMI Music Publishing Ltd.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 265460,
+      "resource_url": "https://api.discogs.com/labels/265460",
+      "thumbnail_url": "https://i.discogs.com/QUVURY3OB4iixKDJbWXcejxXVjfw64FEPr6tx2MyyFc/rs:fit/g:sm/q:90/h:192/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NTQ2/MC0xNjE3MDIxMTM3/LTQxMjguanBlZw.jpeg"
+    },
+    {
+      "name": "Chrysalis Songs",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 277109,
+      "resource_url": "https://api.discogs.com/labels/277109",
+      "thumbnail_url": "https://i.discogs.com/tJTsk4_SSCaPkTQCKsF6w-Re2L1g1z_mRRqJluMkJoc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3NzEw/OS0xMzQ0Njc3Njcy/LTM4MzEuanBlZw.jpeg"
+    },
+    {
+      "name": "RZO Music Ltd.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 278703,
+      "resource_url": "https://api.discogs.com/labels/278703"
+    },
+    {
+      "name": "Chrysalis Music Ltd.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 264362,
+      "resource_url": "https://api.discogs.com/labels/264362",
+      "thumbnail_url": "https://i.discogs.com/efE5vXTkzNH3NwZi61Q3cB_7nnpUmpi6RQOfENIIXNg/rs:fit/g:sm/q:90/h:188/w:297/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NDM2/Mi0xNjU1NzE2MDcx/LTU3NjcuanBlZw.jpeg"
+    },
+    {
+      "name": "Anne-Rachel Music Corp.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 286755,
+      "resource_url": "https://api.discogs.com/labels/286755",
+      "thumbnail_url": "https://i.discogs.com/Z8LNM6KqTLbZzNYfzAvM7Fq-iKsvAKW8DGqiAC0Hroo/rs:fit/g:sm/q:90/h:162/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4Njc1/NS0xNjU1OTQ3OTAx/LTkwNDAuanBlZw.jpeg"
+    },
+    {
+      "name": "Patti Washington Music",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 727270,
+      "resource_url": "https://api.discogs.com/labels/727270"
+    },
+    {
+      "name": "Catharine Hinen Music",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 747925,
+      "resource_url": "https://api.discogs.com/labels/747925"
+    },
+    {
+      "name": "Shapiro Bernstein & Co. Ltd.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 266180,
+      "resource_url": "https://api.discogs.com/labels/266180",
+      "thumbnail_url": "https://i.discogs.com/CeqIP6U4w1tGcfAsj4FO7E4nESA7U_fvOi_n_VKimBs/rs:fit/g:sm/q:90/h:54/w:331/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NjE4/MC0xNDgxOTk0NDc3/LTU4ODUuanBlZw.jpeg"
+    },
+    {
+      "name": "Carlin Music Corp.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 265523,
+      "resource_url": "https://api.discogs.com/labels/265523",
+      "thumbnail_url": "https://i.discogs.com/phAgzudf3PeZNQWjmKfCbtBxqFEjA8jmfx8BVKu6Hwc/rs:fit/g:sm/q:90/h:63/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NTUy/My0xNzMyOTc3MzEz/LTU1MzAuanBlZw.jpeg"
+    },
+    {
+      "name": "Universal Music Publishing MGB Ltd.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 280518,
+      "resource_url": "https://api.discogs.com/labels/280518",
+      "thumbnail_url": "https://i.discogs.com/54YaLwO5WlwAx8BAeOXp87pLrc6_w3rgpgnH4H2nmg4/rs:fit/g:sm/q:90/h:43/w:521/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4MDUx/OC0xNjMxNTE2MDUy/LTcxNTAuanBlZw.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Limited Edition",
+        "Reissue",
+        "Remastered",
+        "Repress",
+        "Stereo"
+      ],
+      "text": "White"
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 2529,
+    "want": 703,
+    "rating": {
+      "count": 209,
+      "average": 4.64
+    },
+    "submitter": {
+      "username": "paulietheboss",
+      "resource_url": "https://api.discogs.com/users/paulietheboss"
+    },
+    "contributors": [
+      {
+        "username": "paulietheboss",
+        "resource_url": "https://api.discogs.com/users/paulietheboss"
+      },
+      {
+        "username": "luetgewatz",
+        "resource_url": "https://api.discogs.com/users/luetgewatz"
+      },
+      {
+        "username": "SyntheticBiscuits",
+        "resource_url": "https://api.discogs.com/users/SyntheticBiscuits"
+      },
+      {
+        "username": "Berwboy",
+        "resource_url": "https://api.discogs.com/users/Berwboy"
+      },
+      {
+        "username": "victorvictorww",
+        "resource_url": "https://api.discogs.com/users/victorvictorww"
+      },
+      {
+        "username": "Mr.Rooibos",
+        "resource_url": "https://api.discogs.com/users/Mr.Rooibos"
+      },
+      {
+        "username": "bruisedviolet",
+        "resource_url": "https://api.discogs.com/users/bruisedviolet"
+      },
+      {
+        "username": "F56",
+        "resource_url": "https://api.discogs.com/users/F56"
+      },
+      {
+        "username": "marropi",
+        "resource_url": "https://api.discogs.com/users/marropi"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2021-01-21T05:48:08-08:00",
+  "date_changed": "2026-02-15T15:05:35-08:00",
+  "num_for_sale": 23,
+  "lowest_price": 23.0,
+  "master_id": 22420,
+  "master_url": "https://api.discogs.com/masters/22420",
+  "title": "Station To Station",
+  "country": "Worldwide",
+  "released": "2021-01-22",
+  "notes": "45th Anniversary coloured vinyl limited edition.\nThis special limited edition is pressed on 'random' coloured vinyl, either red or white.\nThis is the white vinyl version. For the red vinyl version see '[r=17004588]'.\nThis release was due to be exclusive to 'bricks & mortar' stores, but became available to order online due to the continued restrictions of the coronavirus pandemic.\n\nIncludes printed insert with credits in red caps letters.\n\nRunouts are etched.\nAll Optimal plating symbols may be inverted (e.g., \"⊥\" vs \"T\"), and the entire Optimal character string is mirrored (e.g., \"1△\" vs \"△↾\").\n\nTracks A1 to B2:\nPublished by North America - Tintoretto Music (BMI) administered by RZO Music, Inc., Screen Gems-EMI Music, Inc. (BMI) o/b/o EMI Music Publishing Ltd., Chrysalis Songs (BMI). Rest of World - Tintoretto Music/RZO Music Ltd., EMI Music Publishing Ltd., Chrysalis Music Ltd.\n\nTrack B3:\nPublished by North America - Anne Rachel Music Corp. (ASCAP), Patti Washington Music (ASCAP), Catherine Hinen Music (ASCAP). Rest of World - Shapiro Bernstein & Co. Ltd., Carlin Music Corp., Universal Music Publishing MGB Ltd.\n\nOriginally ℗ 1976 The copyright in this sound recording is owned by Jones/Tintoretto Entertainment Co., LLC under exclusive license to Parlophone Records Ltd.\nRemaster ℗ 2016 The copyright in this sound recording is owned by Jones/Tintoretto Entertainment Co., LLC under exclusive license to Parlophone Records Ltd.\n© 2016 Jones/Tintoretto Entertainment Co., LLC.\n© 2016 Parlophone Records Ltd.\nA Warner Music Group Company.\n\nMade in the EU.",
+  "released_formatted": "22 Jan 2021",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "0 190295 140625",
+      "description": "Text"
+    },
+    {
+      "type": "Barcode",
+      "value": "190295140625",
+      "description": "Scanned"
+    },
+    {
+      "type": "Label Code",
+      "value": "LC30419"
+    },
+    {
+      "type": "Rights Society",
+      "value": "GEMA / MCPS"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BMI"
+    },
+    {
+      "type": "Rights Society",
+      "value": "ASCAP"
+    },
+    {
+      "type": "Other",
+      "value": "0190295140625",
+      "description": "Sticker catalog number"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "DB 74766 A",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "DB 74766 B",
+      "description": "Side B label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BG28980-01 A1 0190295990282",
+      "description": "Side A variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BG28980-01 B1 0190295990282",
+      "description": "Side B variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BG28980-01 A1 5= 0190295990282",
+      "description": "Side A variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "BG28980-01 B1 5IX 0190295990282",
+      "description": "Side B variant 2"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=ZpIhsGg2SJ0",
+      "title": "Station to Station (2016 Remaster)",
+      "description": "Provided to YouTube by Parlophone UK\n\nStation to Station (2016 Remaster) · David Bowie\n\nStation to Station\n\n℗ under exclusive licence to Parlophone Records Limited, ℗ 1976, 2016 Jones/Tintoretto Entertainment Company LLC\n\nGuitar: Carlos Alomar\nGuitar, Mel",
+      "duration": 0,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=ApHM1ct4tdM",
+      "title": "Golden Years (2016 Remaster)",
+      "description": "Provided to YouTube by Parlophone UK\n\nGolden Years (2016 Remaster) · David Bowie\n\nStation to Station\n\n℗ under exclusive licence to Parlophone Records Limited, ℗ 1976, 2016 Jones/Tintoretto Entertainment Company LLC\n\nGuitar: Carlos Alomar\nGuitar, Mellotron",
+      "duration": 244,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=hmtL3RxiVjc",
+      "title": "Word on a Wing (2016 Remaster)",
+      "description": "Provided to YouTube by Parlophone UK\n\nWord on a Wing (2016 Remaster) · David Bowie\n\nStation to Station\n\n℗ under exclusive licence to Parlophone Records Limited, ℗ 1976, 2016 Jones/Tintoretto Entertainment Company LLC\n\nGuitar: Carlos Alomar\nGuitar, Mellotr",
+      "duration": 365,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=Dh8RDktOdnc",
+      "title": "TVC15 (2016 Remaster)",
+      "description": "Provided to YouTube by Parlophone UK\n\nTVC15 (2016 Remaster) · David Bowie\n\nStation to Station\n\n℗ under exclusive licence to Parlophone Records Limited, ℗ 1976, 2016 Jones/Tintoretto Entertainment Company LLC\n\nGuitar: Carlos Alomar\nGuitar, Mellotron, Moog,",
+      "duration": 336,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=eGuu7NiALvo",
+      "title": "Stay (2016 Remaster)",
+      "description": "Provided to YouTube by Parlophone UK\n\nStay (2016 Remaster) · David Bowie\n\nStation to Station\n\n℗ under exclusive licence to Parlophone Records Limited, ℗ 1976, 2016 Jones/Tintoretto Entertainment Company LLC\n\nGuitar: Carlos Alomar\nGuitar, Mellotron, Moog, ",
+      "duration": 377,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=YsqlXkkEKxI",
+      "title": "David Bowie - Wild Is The Wind (Official Video) [HD]",
+      "description": "The official music video for David Bowie - Wild Is The Wind (From Station To Station) from Bowie's 10th studio album 'Station To Station' released in 1976, which featured the singles 'TVC 15' & 'Golden Years'.\n\n★ Subscribe to David Bowie https://www.youtu",
+      "duration": 214,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Rock",
+    "Funk / Soul"
+  ],
+  "styles": [
+    "Art Rock",
+    "Classic Rock",
+    "Funk",
+    "Soul"
+  ],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Station To Station",
+      "extraartists": [
+        {
+          "name": "David Bowie",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 10263,
+          "resource_url": "https://api.discogs.com/artists/10263"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Golden Years",
+      "extraartists": [
+        {
+          "name": "David Bowie",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 10263,
+          "resource_url": "https://api.discogs.com/artists/10263"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Word On A Wing",
+      "extraartists": [
+        {
+          "name": "David Bowie",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 10263,
+          "resource_url": "https://api.discogs.com/artists/10263"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "TVC 15",
+      "extraartists": [
+        {
+          "name": "David Bowie",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 10263,
+          "resource_url": "https://api.discogs.com/artists/10263"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Stay",
+      "extraartists": [
+        {
+          "name": "David Bowie",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 10263,
+          "resource_url": "https://api.discogs.com/artists/10263"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Wild Is The Wind",
+      "extraartists": [
+        {
+          "name": "Dimitri Tiomkin",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 621175,
+          "resource_url": "https://api.discogs.com/artists/621175"
+        },
+        {
+          "name": "Ned Washington",
+          "anv": "",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 299280,
+          "resource_url": "https://api.discogs.com/artists/299280"
+        }
+      ],
+      "duration": ""
+    }
+  ],
+  "extraartists": [
+    {
+      "name": "David Bowie",
+      "anv": "",
+      "join": "",
+      "role": "Arranged By",
+      "tracks": "",
+      "id": 10263,
+      "resource_url": "https://api.discogs.com/artists/10263"
+    },
+    {
+      "name": "George Murray",
+      "anv": "",
+      "join": "",
+      "role": "Bass",
+      "tracks": "",
+      "id": 255173,
+      "resource_url": "https://api.discogs.com/artists/255173"
+    },
+    {
+      "name": "Dennis Davis",
+      "anv": "",
+      "join": "",
+      "role": "Drums",
+      "tracks": "",
+      "id": 255174,
+      "resource_url": "https://api.discogs.com/artists/255174"
+    },
+    {
+      "name": "Carlos Alomar",
+      "anv": "",
+      "join": "",
+      "role": "Guitar",
+      "tracks": "",
+      "id": 112167,
+      "resource_url": "https://api.discogs.com/artists/112167"
+    },
+    {
+      "name": "Earl Slick",
+      "anv": "",
+      "join": "",
+      "role": "Guitar",
+      "tracks": "",
+      "id": 256148,
+      "resource_url": "https://api.discogs.com/artists/256148"
+    },
+    {
+      "name": "Steve Schapiro",
+      "anv": "",
+      "join": "",
+      "role": "Photography By",
+      "tracks": "",
+      "id": 1760950,
+      "resource_url": "https://api.discogs.com/artists/1760950"
+    },
+    {
+      "name": "Roy Bittan",
+      "anv": "",
+      "join": "",
+      "role": "Piano",
+      "tracks": "",
+      "id": 254878,
+      "resource_url": "https://api.discogs.com/artists/254878"
+    },
+    {
+      "name": "David Bowie",
+      "anv": "",
+      "join": "",
+      "role": "Producer",
+      "tracks": "",
+      "id": 10263,
+      "resource_url": "https://api.discogs.com/artists/10263"
+    },
+    {
+      "name": "Harry Maslin",
+      "anv": "",
+      "join": "",
+      "role": "Producer",
+      "tracks": "",
+      "id": 179208,
+      "resource_url": "https://api.discogs.com/artists/179208"
+    },
+    {
+      "name": "David Bowie",
+      "anv": "Bowie",
+      "join": "",
+      "role": "Recorded By",
+      "tracks": "",
+      "id": 10263,
+      "resource_url": "https://api.discogs.com/artists/10263"
+    },
+    {
+      "name": "Harry Maslin",
+      "anv": "",
+      "join": "",
+      "role": "Recorded By",
+      "tracks": "",
+      "id": 179208,
+      "resource_url": "https://api.discogs.com/artists/179208"
+    },
+    {
+      "name": "Warren Peace",
+      "anv": "",
+      "join": "",
+      "role": "Vocals",
+      "tracks": "",
+      "id": 257015,
+      "resource_url": "https://api.discogs.com/artists/257015"
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/8mo0h9obgtPaejMqrfssY5SHcyfjCx_QccSg916UIoE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzgtOTk0NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/8mo0h9obgtPaejMqrfssY5SHcyfjCx_QccSg916UIoE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzgtOTk0NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/LS1LgpXKooPPcl9UAOrAUWBjjPAwhOmUtGCkYTLVkeI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzgtOTk0NC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/cC6KSQ5BXf0do0LkqyfRarHGliaxO8ov5X9MqYUeEFk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzgtNTgwOC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/cC6KSQ5BXf0do0LkqyfRarHGliaxO8ov5X9MqYUeEFk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzgtNTgwOC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/bDatgywjXfsEugBnFwu6wNLMrtKHYaFMnxjPcTWgPo8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzgtNTgwOC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/XG9aSREiYw8ZeDOiPoonPpdL--rdDNx9cAcEpTFEJvE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzktNTUwMC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/XG9aSREiYw8ZeDOiPoonPpdL--rdDNx9cAcEpTFEJvE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzktNTUwMC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/cLjM1X7o3E-8oc-pIqq7InkKg_oGet-wgtyC3KCoPRo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzktNTUwMC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/Wnp2-LygAytxNniyeUM5uewZOVKEcCgCCuXDTk2s7DA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM4/MTMtNzY0My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/Wnp2-LygAytxNniyeUM5uewZOVKEcCgCCuXDTk2s7DA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM4/MTMtNzY0My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/_eNkNvn1l4NUIqwJt3ttxOKzIjlUlFCDcZHbzSgEHdw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM4/MTMtNzY0My5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/_HjQ8Ph5OEP-AoCqP6DKb_cpzFDOaX51RBGnNjkK_NI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM5/NzEtOTIyMi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/_HjQ8Ph5OEP-AoCqP6DKb_cpzFDOaX51RBGnNjkK_NI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM5/NzEtOTIyMi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/1EfXuEA38j1a4r4TvWw2tfPP5sDeSpD2MMPTzpFHD7o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM5/NzEtOTIyMi5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/WCn-U4mtn-QLLibWbVrKUZ148vTXNiIgHSFatn2XhME/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTYz/NTYtNDIyMi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/WCn-U4mtn-QLLibWbVrKUZ148vTXNiIgHSFatn2XhME/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTYz/NTYtNDIyMi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/ZviWwGwnBHs576saPKtt62iZZPwQazCi15UKRMtTp4A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTYz/NTYtNDIyMi5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/rFxTkVF6byQh3SG0KU4FzOZdn_yv26r8oYLT8a00EOg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTYz/NTYtNzQ2Mi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/rFxTkVF6byQh3SG0KU4FzOZdn_yv26r8oYLT8a00EOg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTYz/NTYtNzQ2Mi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/5eKqivlDIuinTPV4uwfNePSxcqaHY6-IaiZSzBWeB7w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTYz/NTYtNzQ2Mi5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/udQP0NDSwYdJSYcZrX8S55sSNIuiowNDzt3myG1d6Z0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE3MDIxMzk0/MjItMjAzMy5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/udQP0NDSwYdJSYcZrX8S55sSNIuiowNDzt3myG1d6Z0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE3MDIxMzk0/MjItMjAzMy5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/n4UWi7uHaDgMekLVhsnaCapMqO_EX1LYnCfuER7tCSA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE3MDIxMzk0/MjItMjAzMy5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/c1owm-NfItewfxyLiXkNLiaCw2QeAHJPWABoH_ty1IM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTEyMzY5/MDktMTYxOC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/c1owm-NfItewfxyLiXkNLiaCw2QeAHJPWABoH_ty1IM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTEyMzY5/MDktMTYxOC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/8PW0pdb2mRHF8cLeuJIci2ueeNpzdBPKmDt2RYbNmaE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTEyMzY5/MDktMTYxOC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/mY-t355VCu7XITmHItOWPEMCUdTicWw0HWw-hOlSN8U/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTEyMzY5/MTktMzYyMi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/mY-t355VCu7XITmHItOWPEMCUdTicWw0HWw-hOlSN8U/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTEyMzY5/MTktMzYyMi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/uFgjBScIJ3jSRCcpX0VaSAfxMdrVZEJKLl5evvodvgo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTEyMzY5/MTktMzYyMi5qcGVn.jpeg",
+      "width": 600,
+      "height": 599
+    }
+  ],
+  "thumb": "https://i.discogs.com/LS1LgpXKooPPcl9UAOrAUWBjjPAwhOmUtGCkYTLVkeI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzgtOTk0NC5qcGVn.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

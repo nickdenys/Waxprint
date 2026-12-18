@@ -1,0 +1,197 @@
+{
+  "pagination": {
+    "page": 1,
+    "pages": 1,
+    "per_page": 100,
+    "items": 2,
+    "urls": {}
+  },
+  "results": [
+    {
+      "country": "USA & Europe",
+      "year": "2021",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Limited Edition",
+        "Reissue",
+        "Remastered"
+      ],
+      "label": [
+        "Parlophone",
+        "Parlophone",
+        "Jones/Tintoretto Entertainment Co., LLC",
+        "Parlophone Records Ltd.",
+        "Jones/Tintoretto Entertainment Co., LLC",
+        "Parlophone Records Ltd.",
+        "Tintoretto Music",
+        "RZO Music, Inc.",
+        "Screen Gems-EMI Music Inc.",
+        "EMI Music Publishing Ltd.",
+        "Chrysalis Songs",
+        "RZO Music Ltd.",
+        "Chrysalis Music Ltd.",
+        "Anne-Rachel Music Corp.",
+        "Patti Washington Music",
+        "Catharine Hinen Music",
+        "Shapiro Bernstein & Co. Ltd.",
+        "Carlin Music Corp.",
+        "Universal Music Publishing MGB Ltd.",
+        "Optimal Media GmbH"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock",
+        "Funk / Soul"
+      ],
+      "style": [
+        "Classic Rock",
+        "Soul",
+        "Funk",
+        "Art Rock"
+      ],
+      "id": 17004588,
+      "barcode": [
+        "0 190295 140625",
+        "0190295140625",
+        "LC 30419",
+        "GEMA/MCPS",
+        "ASCAP",
+        "BMI",
+        "DB 74766 A",
+        "DB 74766 B",
+        "BG28980-01 A1 +5 0190295990282",
+        "BG28980-01 B1 0190295990282 I.6"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 22420,
+      "master_url": "https://api.discogs.com/masters/22420",
+      "uri": "/release/17004588-David-Bowie-Station-To-Station",
+      "catno": "DB 74766",
+      "title": "David Bowie - Station To Station",
+      "thumb": "https://i.discogs.com/c1HpL9VWVp3sN1ixs6aoPODqaYISdZe4cGUIfn88cQ4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDA0/NTg4LTE2MTMxNjM3/NjYtNDIxNi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/UOibfWDy8XCqAOtecNpMQ559wWnYnkW37MnzbJ1F-bY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDA0/NTg4LTE2MTMxNjM3/NjYtNDIxNi5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/17004588",
+      "community": {
+        "want": 854,
+        "have": 3565
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Red",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Limited Edition",
+            "Reissue",
+            "Remastered"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Worldwide",
+      "year": "2021",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Limited Edition",
+        "Reissue",
+        "Remastered",
+        "Repress",
+        "Stereo"
+      ],
+      "label": [
+        "Parlophone",
+        "Parlophone",
+        "Warner Music Group",
+        "Parlophone Records Ltd.",
+        "Jones/Tintoretto Entertainment Co., LLC",
+        "Jones/Tintoretto Entertainment Co., LLC",
+        "Parlophone Records Ltd.",
+        "Optimal Media GmbH",
+        "Tintoretto Music",
+        "RZO Music, Inc.",
+        "Screen Gems-EMI Music Inc.",
+        "EMI Music Publishing Ltd.",
+        "Chrysalis Songs",
+        "RZO Music Ltd.",
+        "Chrysalis Music Ltd.",
+        "Anne-Rachel Music Corp.",
+        "Patti Washington Music",
+        "Catharine Hinen Music",
+        "Shapiro Bernstein & Co. Ltd.",
+        "Carlin Music Corp.",
+        "Universal Music Publishing MGB Ltd."
+      ],
+      "type": "release",
+      "genre": [
+        "Rock",
+        "Funk / Soul"
+      ],
+      "style": [
+        "Art Rock",
+        "Classic Rock",
+        "Funk",
+        "Soul"
+      ],
+      "id": 17031126,
+      "barcode": [
+        "0 190295 140625",
+        "190295140625",
+        "LC30419",
+        "GEMA / MCPS",
+        "BMI",
+        "ASCAP",
+        "0190295140625",
+        "DB 74766 A",
+        "DB 74766 B",
+        "BG28980-01 A1 0190295990282",
+        "BG28980-01 B1 0190295990282",
+        "BG28980-01 A1 5= 0190295990282",
+        "BG28980-01 B1 5IX 0190295990282"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": true
+      },
+      "master_id": 22420,
+      "master_url": "https://api.discogs.com/masters/22420",
+      "uri": "/release/17031126-David-Bowie-Station-To-Station",
+      "catno": "0190295990282",
+      "title": "David Bowie - Station To Station",
+      "thumb": "https://i.discogs.com/LS1LgpXKooPPcl9UAOrAUWBjjPAwhOmUtGCkYTLVkeI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzgtOTk0NC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/8mo0h9obgtPaejMqrfssY5SHcyfjCx_QccSg916UIoE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMx/MTI2LTE2MTE3NTM2/NzgtOTk0NC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/17031126",
+      "community": {
+        "want": 703,
+        "have": 2529
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "White",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Limited Edition",
+            "Reissue",
+            "Remastered",
+            "Repress",
+            "Stereo"
+          ]
+        }
+      ]
+    }
+  ]
+}

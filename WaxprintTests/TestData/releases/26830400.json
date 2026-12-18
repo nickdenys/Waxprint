@@ -1,0 +1,576 @@
+{
+  "id": 26830400,
+  "status": "Accepted",
+  "year": 2023,
+  "resource_url": "https://api.discogs.com/releases/26830400",
+  "uri": "https://www.discogs.com/release/26830400-The-Rolling-Stones-Beggars-Banquet",
+  "artists": [
+    {
+      "name": "The Rolling Stones",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 20991,
+      "resource_url": "https://api.discogs.com/artists/20991",
+      "thumbnail_url": "https://i.discogs.com/SKVv6IV3G9qYXZwYk6lAao1OnVbogks50GvVk6eISqk/rs:fit/g:sm/q:90/h:600/w:521/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwOTkx/LTE2NTY5NjI2MTUt/OTA3Ny5qcGVn.jpeg"
+    }
+  ],
+  "artists_sort": "Rolling Stones, The",
+  "labels": [
+    {
+      "name": "ABKCO",
+      "catno": "018771214519",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 34613,
+      "resource_url": "https://api.discogs.com/labels/34613",
+      "thumbnail_url": "https://i.discogs.com/jCS4BJh0Dy1tXIS1vHScJG2QU0OwAFfAKXgRjwGylsI/rs:fit/g:sm/q:90/h:245/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0NjEz/LTE1MTQxMzY5ODgt/OTUyNy5wbmc.jpeg"
+    },
+    {
+      "name": "London Records",
+      "catno": "018771214519",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 1060,
+      "resource_url": "https://api.discogs.com/labels/1060",
+      "thumbnail_url": "https://i.discogs.com/ySoLQMpNKbElzwnl6JvDQ58vM6tf9GKA10UwPC5Lq98/rs:fit/g:sm/q:90/h:290/w:343/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNjAt/MTY4MTE3Nzc1Ni02/NzM4LnBuZw.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "ABKCO Music And Records, Inc.",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 273699,
+      "resource_url": "https://api.discogs.com/labels/273699"
+    },
+    {
+      "name": "ABKCO Music And Records, Inc.",
+      "catno": "",
+      "entity_type": "13",
+      "entity_type_name": "Phonographic Copyright (p)",
+      "id": 273699,
+      "resource_url": "https://api.discogs.com/labels/273699"
+    },
+    {
+      "name": "ABKCO Music And Records, Inc.",
+      "catno": "",
+      "entity_type": "10",
+      "entity_type_name": "Manufactured By",
+      "id": 273699,
+      "resource_url": "https://api.discogs.com/labels/273699"
+    },
+    {
+      "name": "Schallplattenfabrik Pallas GmbH",
+      "catno": "61476",
+      "entity_type": "17",
+      "entity_type_name": "Pressed By",
+      "id": 271440,
+      "resource_url": "https://api.discogs.com/labels/271440",
+      "thumbnail_url": "https://i.discogs.com/1oEfQath40RFwuPMf5klufULyv1EzUZh8XH2ptL07o4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3MTQ0/MC0xNjk1MTExNzMw/LTkwMzguanBlZw.jpeg"
+    },
+    {
+      "name": "ABKCO Music, Inc.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 288400,
+      "resource_url": "https://api.discogs.com/labels/288400",
+      "thumbnail_url": "https://i.discogs.com/WiODjU5tvx9l6uU0nxvoFFRhmugzHb6PwJ6oR8f46mY/rs:fit/g:sm/q:90/h:90/w:548/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4ODQw/MC0xNzIxMDU4ODY1/LTcwNzMuanBlZw.jpeg"
+    },
+    {
+      "name": "Wynwood Music Co. Inc.",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 340564,
+      "resource_url": "https://api.discogs.com/labels/340564"
+    },
+    {
+      "name": "Gateway Mastering",
+      "catno": "",
+      "entity_type": "29",
+      "entity_type_name": "Mastered At",
+      "id": 265594,
+      "resource_url": "https://api.discogs.com/labels/265594",
+      "thumbnail_url": "https://i.discogs.com/4HnkaZBiC6dByYPD1mdHlZb6cVLJ1_OVsFSoCzGRLwo/rs:fit/g:sm/q:90/h:154/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NTU5/NC0xNjU3OTE4MjUx/LTU3ODEuanBlZw.jpeg"
+    },
+    {
+      "name": "Abbey Road Studios",
+      "catno": "",
+      "entity_type": "30",
+      "entity_type_name": "Lacquer Cut At",
+      "id": 217694,
+      "resource_url": "https://api.discogs.com/labels/217694",
+      "thumbnail_url": "https://i.discogs.com/XDYTZcjSSoTI3eUuMARX4Yjr7f6Ajl1tGgCYQr24Qms/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxNzY5/NC0xNTI0Njg3MDc3/LTM2NzEucG5n.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Record Store Day",
+        "Limited Edition",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Grey/Blue/Black/White,180g"
+    }
+  ],
+  "data_quality": "Correct",
+  "community": {
+    "have": 2683,
+    "want": 447,
+    "rating": {
+      "count": 185,
+      "average": 4.72
+    },
+    "submitter": {
+      "username": "zepp69",
+      "resource_url": "https://api.discogs.com/users/zepp69"
+    },
+    "contributors": [
+      {
+        "username": "zepp69",
+        "resource_url": "https://api.discogs.com/users/zepp69"
+      },
+      {
+        "username": "MrShocktime",
+        "resource_url": "https://api.discogs.com/users/MrShocktime"
+      },
+      {
+        "username": "mark_foster1",
+        "resource_url": "https://api.discogs.com/users/mark_foster1"
+      },
+      {
+        "username": "meggi2106",
+        "resource_url": "https://api.discogs.com/users/meggi2106"
+      },
+      {
+        "username": "Opdiner",
+        "resource_url": "https://api.discogs.com/users/Opdiner"
+      },
+      {
+        "username": "gboe",
+        "resource_url": "https://api.discogs.com/users/gboe"
+      },
+      {
+        "username": "manicmun",
+        "resource_url": "https://api.discogs.com/users/manicmun"
+      },
+      {
+        "username": "prouteau",
+        "resource_url": "https://api.discogs.com/users/prouteau"
+      },
+      {
+        "username": "JonLS",
+        "resource_url": "https://api.discogs.com/users/JonLS"
+      },
+      {
+        "username": "Graceland76",
+        "resource_url": "https://api.discogs.com/users/Graceland76"
+      },
+      {
+        "username": "F56",
+        "resource_url": "https://api.discogs.com/users/F56"
+      },
+      {
+        "username": "nuntrebron",
+        "resource_url": "https://api.discogs.com/users/nuntrebron"
+      },
+      {
+        "username": "Spiny.Norman",
+        "resource_url": "https://api.discogs.com/users/Spiny.Norman"
+      }
+    ],
+    "data_quality": "Correct",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2023-04-21T02:26:11-07:00",
+  "date_changed": "2026-10-04T09:35:22-07:00",
+  "num_for_sale": 44,
+  "lowest_price": 27.9,
+  "master_id": 30220,
+  "master_url": "https://api.discogs.com/masters/30220",
+  "title": "Beggars Banquet",
+  "country": "Europe",
+  "released": "2023-04-22",
+  "notes": "180 Gram vinyl. \nMarketed as vinyl on \"Swirling Mass Of Grey, Blue, Black & White\" though the pressing shows no actual swirl but more splatter distribution of colors.\nComes with OBI and includes a 11\" x 18\" folded poster.\nGatefold cover with the original intended but rejected toilet artwork version.\n\"Made in Germany\" sticker on back.\n9000 copies world wide (European + US versions).\n\nRunouts, variant 1: -61476- 7121451-A-1 / ...B1 is stamped. The rest in side A's runout is etched\nRunouts, variant 2: \n- side A: -61476- is stamped. The rest in side A's runout is etched\n- side B: all stamped\n",
+  "released_formatted": "22 Apr 2023",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "018771214519"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "-61476- 7121451-A-1 SELECTION #2145-1  RECORD #7539 ",
+      "description": "Runout side A, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "-61476- 7121451 B1 ",
+      "description": "Runout side B, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "-61476- 7121451-A-1 SELECTION #2145-1 RECORD #7359",
+      "description": "Runout side A, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "-61476- 7121451 B1",
+      "description": "Runout side B, variant 2"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=5ri6FtCktCw",
+      "title": "Dear Doctor",
+      "description": "Provided to YouTube by Universal Music Group\n\nDear Doctor · The Rolling Stones\n\nBeggars Banquet\n\n℗ 1968 ABKCO Music & Records Inc.\n\nReleased on: 1968-12-06\n\nProducer: Jimmy Miller\nComposer Lyricist: Mick Jagger\nComposer Lyricist: Keith Richards\n\nAuto-gene",
+      "duration": 202,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=hBPEDYDO2Vc",
+      "title": "Parachute Woman",
+      "description": "Provided to YouTube by Universal Music Group\n\nParachute Woman · The Rolling Stones\n\nBeggars Banquet\n\n℗ 1968 ABKCO Music & Records Inc.\n\nReleased on: 1968-12-06\n\nProducer: Jimmy Miller\nComposer Lyricist: Mick Jagger\nComposer Lyricist: Keith Richards\n\nAuto-",
+      "duration": 140,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=5O8wa3vY1pM",
+      "title": "Jigsaw Puzzle",
+      "description": "Provided to YouTube by Universal Music Group\n\nJigsaw Puzzle · The Rolling Stones\n\nBeggars Banquet\n\n℗ 1968 ABKCO Music & Records Inc.\n\nReleased on: 1968-12-06\n\nProducer: Jimmy Miller\nComposer Lyricist: Mick Jagger\nComposer Lyricist: Keith Richards\n\nAuto-ge",
+      "duration": 366,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=hU8o6usr_oU",
+      "title": "Street Fighting Man",
+      "description": "Provided to YouTube by Universal Music Group\n\nStreet Fighting Man · The Rolling Stones\n\nBeggars Banquet\n\n℗ 2008 ABKCO Music & Records, Inc.\n\nReleased on: 1968-12-06\n\nProducer: Jimmy Miller\nComposer Lyricist: Mick Jagger\nComposer Lyricist: Keith Richards\n\n",
+      "duration": 195,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=yQg-J3wS9IM",
+      "title": "Prodigal Son",
+      "description": "Provided to YouTube by Universal Music Group\n\nProdigal Son · The Rolling Stones\n\nBeggars Banquet\n\n℗ 1968 ABKCO Music & Records Inc.\n\nReleased on: 1968-12-06\n\nProducer: Jimmy Miller\nComposer Lyricist: Wilkins\n\nAuto-generated by YouTube.",
+      "duration": 171,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=umWuNsJKRps",
+      "title": "Stray Cat Blues",
+      "description": "Provided to YouTube by Universal Music Group\n\nStray Cat Blues · The Rolling Stones\n\nBeggars Banquet\n\n℗ 1968 ABKCO Music & Records Inc.\n\nReleased on: 1968-12-06\n\nProducer: Jimmy Miller\nComposer Lyricist: Mick Jagger\nComposer Lyricist: Keith Richards\n\nAuto-",
+      "duration": 278,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=3hzlCHl7PWc",
+      "title": "Factory Girl",
+      "description": "Provided to YouTube by Universal Music Group\n\nFactory Girl · The Rolling Stones\n\nBeggars Banquet\n\n℗ 1968 ABKCO Music & Records Inc.\n\nReleased on: 1968-12-06\n\nProducer: Jimmy Miller\nComposer Lyricist: Mick Jagger\nComposer Lyricist: Keith Richards\n\nAuto-gen",
+      "duration": 129,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=zGFjF3qkOX4",
+      "title": "Salt Of The Earth",
+      "description": "Provided to YouTube by Universal Music Group\n\nSalt Of The Earth · The Rolling Stones\n\nBeggars Banquet\n\n℗ 1968 ABKCO Music & Records Inc.\n\nReleased on: 1968-12-06\n\nProducer: Jimmy Miller\nComposer Lyricist: Mick Jagger\nComposer Lyricist: Keith Richards\n\nAut",
+      "duration": 288,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Rock"
+  ],
+  "styles": [
+    "Blues Rock"
+  ],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Sympathy For The Devil",
+      "duration": ""
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "No Expectations",
+      "duration": ""
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Dear Doctor",
+      "duration": ""
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "Parachute Woman",
+      "duration": ""
+    },
+    {
+      "position": "A5",
+      "type_": "track",
+      "title": "Jig-Saw Puzzle",
+      "duration": ""
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Street Fighting Man",
+      "duration": ""
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Prodigal Son",
+      "extraartists": [
+        {
+          "name": "Robert Wilkins",
+          "anv": "Rev. Wilkins",
+          "join": "",
+          "role": "Written-By",
+          "tracks": "",
+          "id": 386908,
+          "resource_url": "https://api.discogs.com/artists/386908"
+        }
+      ],
+      "duration": ""
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Stray Cat Blues",
+      "duration": ""
+    },
+    {
+      "position": "B4",
+      "type_": "track",
+      "title": "Factory Girl",
+      "duration": ""
+    },
+    {
+      "position": "B5",
+      "type_": "track",
+      "title": "Salt Of The Earth",
+      "duration": ""
+    }
+  ],
+  "extraartists": [
+    {
+      "name": "Alisa Coleman-Ritz",
+      "anv": "",
+      "join": "",
+      "role": "Art Direction [Repackage]",
+      "tracks": "",
+      "id": 1881769,
+      "resource_url": "https://api.discogs.com/artists/1881769"
+    },
+    {
+      "name": "Julian Klein (3)",
+      "anv": "",
+      "join": "",
+      "role": "Art Direction [Repackage]",
+      "tracks": "",
+      "id": 5342076,
+      "resource_url": "https://api.discogs.com/artists/5342076"
+    },
+    {
+      "name": "Lenne Allik",
+      "anv": "",
+      "join": "",
+      "role": "Concept By",
+      "tracks": "",
+      "id": 452833,
+      "resource_url": "https://api.discogs.com/artists/452833"
+    },
+    {
+      "name": "Erin Hickey",
+      "anv": "",
+      "join": "",
+      "role": "Creative Director",
+      "tracks": "",
+      "id": 10214164,
+      "resource_url": "https://api.discogs.com/artists/10214164"
+    },
+    {
+      "name": "Tom Wilkes (2)",
+      "anv": "",
+      "join": "",
+      "role": "Design [Original]",
+      "tracks": "",
+      "id": 1827830,
+      "resource_url": "https://api.discogs.com/artists/1827830"
+    },
+    {
+      "name": "Sean Magee",
+      "anv": "",
+      "join": "",
+      "role": "Lacquer Cut By",
+      "tracks": "",
+      "id": 276851,
+      "resource_url": "https://api.discogs.com/artists/276851"
+    },
+    {
+      "name": "William Pittenger",
+      "anv": "",
+      "join": "",
+      "role": "Legal",
+      "tracks": "",
+      "id": 6891978,
+      "resource_url": "https://api.discogs.com/artists/6891978"
+    },
+    {
+      "name": "Bob Ludwig",
+      "anv": "",
+      "join": "",
+      "role": "Mastered By",
+      "tracks": "",
+      "id": 271098,
+      "resource_url": "https://api.discogs.com/artists/271098"
+    },
+    {
+      "name": "Barry Feinstein",
+      "anv": "",
+      "join": "",
+      "role": "Photography By [Front & Back Sleeves]",
+      "tracks": "",
+      "id": 1829897,
+      "resource_url": "https://api.discogs.com/artists/1829897"
+    },
+    {
+      "name": "Michael Joseph (4)",
+      "anv": "",
+      "join": "",
+      "role": "Photography By [Inside Photo]",
+      "tracks": "",
+      "id": 2250658,
+      "resource_url": "https://api.discogs.com/artists/2250658"
+    },
+    {
+      "name": "Jimmy Miller",
+      "anv": "",
+      "join": "",
+      "role": "Producer",
+      "tracks": "",
+      "id": 17207,
+      "resource_url": "https://api.discogs.com/artists/17207"
+    },
+    {
+      "name": "Teri Landi",
+      "anv": "",
+      "join": "",
+      "role": "Restoration",
+      "tracks": "",
+      "id": 679013,
+      "resource_url": "https://api.discogs.com/artists/679013"
+    },
+    {
+      "name": "Teri Landi",
+      "anv": "",
+      "join": "",
+      "role": "Transferred By [Analog To Digital]",
+      "tracks": "",
+      "id": 679013,
+      "resource_url": "https://api.discogs.com/artists/679013"
+    },
+    {
+      "name": "Jagger-Richards",
+      "anv": "",
+      "join": "",
+      "role": "Written-By",
+      "tracks": "A1 to B1, B3 to B5",
+      "id": 845581,
+      "resource_url": "https://api.discogs.com/artists/845581"
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/cbAVjVrC2CmUsdYR7yo12NnrOb2P3VnAfvv-DJ1T4vI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODUtODEzOS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/cbAVjVrC2CmUsdYR7yo12NnrOb2P3VnAfvv-DJ1T4vI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODUtODEzOS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/c__tdSeplH46nha7Jr9KePDObSuinSz89lWH6ACSyho/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODUtODEzOS5qcGVn.jpeg",
+      "width": 600,
+      "height": 596
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/AZqUlzDIV487fjx3-vCqnU1918wpjxs2q7ST4lBNWas/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODctOTA5NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/AZqUlzDIV487fjx3-vCqnU1918wpjxs2q7ST4lBNWas/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODctOTA5NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/iq2sjpIFSTwBGm5lSnyF358UTbP6d-_1c_v2thwCTFg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODctOTA5NC5qcGVn.jpeg",
+      "width": 600,
+      "height": 594
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/WeOhYeNDMGSveQBjuSn8aDA3-wTAu6d7gVQ_yqVjEeY/rs:fit/g:sm/q:90/h:567/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODIxMzY0/MjgtNzU4OC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/WeOhYeNDMGSveQBjuSn8aDA3-wTAu6d7gVQ_yqVjEeY/rs:fit/g:sm/q:90/h:567/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODIxMzY0/MjgtNzU4OC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/iW8vh4ZByrvt7a64YcqhCnQ-gpr2utAtf2c8yd2Vc-k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODIxMzY0/MjgtNzU4OC5qcGVn.jpeg",
+      "width": 600,
+      "height": 567
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/3C4Oo6ymfHNmvwgDVZ-9G7qbwkoOZm8VL3bPl8nMGy4/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODIxMzY0/MzMtOTI4MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/3C4Oo6ymfHNmvwgDVZ-9G7qbwkoOZm8VL3bPl8nMGy4/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODIxMzY0/MzMtOTI4MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/NjGSTyYmQSZaCSk_B_GgVwjS7ENIe_3zwQaZM9dyI3A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODIxMzY0/MzMtOTI4MC5qcGVn.jpeg",
+      "width": 600,
+      "height": 575
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/daExkyMmSEu8nU8LbixxDtXxJErg1H8E_0ZDTu1Rm8E/rs:fit/g:sm/q:90/h:600/w:375/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODYtMzY1MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/daExkyMmSEu8nU8LbixxDtXxJErg1H8E_0ZDTu1Rm8E/rs:fit/g:sm/q:90/h:600/w:375/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODYtMzY1MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/wYVZD3NuHN2wXgOIxhoCyJPt0OtHLuM4gJ672QscDUo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODYtMzY1MC5qcGVn.jpeg",
+      "width": 375,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/qgdQsiLzwg_eEsIUsv2WPdYgfS_sJO8UMjQin84A6xc/rs:fit/g:sm/q:90/h:78/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODQtNzIzOS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/qgdQsiLzwg_eEsIUsv2WPdYgfS_sJO8UMjQin84A6xc/rs:fit/g:sm/q:90/h:78/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODQtNzIzOS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/0ro7k4NyHtf56XmKKsywocz_Oswx1CrTnMohGP-ssCo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODQtNzIzOS5qcGVn.jpeg",
+      "width": 600,
+      "height": 78
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/JmNgJbAnnqBvLOmTGFAlpaAt7sthe3dnwqcHAi99Zzs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODYtNzI2OS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/JmNgJbAnnqBvLOmTGFAlpaAt7sthe3dnwqcHAi99Zzs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODYtNzI2OS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/GRTM26QhKTPMGaZ5gnw3g3ZRnqVnEuReQtsTtmrvUmY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODYtNzI2OS5qcGVn.jpeg",
+      "width": 600,
+      "height": 599
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/_dPoDw3GhDPCUvJ4T82H3Cdp3GSB9qhsfMlhPbgfuJ8/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODctOTI1Ny5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/_dPoDw3GhDPCUvJ4T82H3Cdp3GSB9qhsfMlhPbgfuJ8/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODctOTI1Ny5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/uiFfnFISoTjcHYLMog0CNa-3I5alXJNDmeIsOjPqLTs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODctOTI1Ny5qcGVn.jpeg",
+      "width": 595,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/h-Gj4t2LUTAOOGnLaPreWtV-9Zd38kEFh9vJ9DhYXa8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODYtODA0My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/h-Gj4t2LUTAOOGnLaPreWtV-9Zd38kEFh9vJ9DhYXa8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODYtODA0My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/Q2-6Yyg0X-eqRspz86gi3Flw1wiJOa_OW_zakoqLNWw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODYtODA0My5qcGVn.jpeg",
+      "width": 600,
+      "height": 599
+    }
+  ],
+  "thumb": "https://i.discogs.com/c__tdSeplH46nha7Jr9KePDObSuinSz89lWH6ACSyho/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMw/NDAwLTE2ODQ0NTAy/ODUtODEzOS5qcGVn.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

@@ -1,0 +1,87 @@
+{
+  "pagination": {
+    "page": 1,
+    "pages": 1,
+    "per_page": 100,
+    "items": 1,
+    "urls": {}
+  },
+  "results": [
+    {
+      "country": "Worldwide",
+      "year": "2024",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Record Store Day",
+        "Limited Edition",
+        "Reissue",
+        "Stereo"
+      ],
+      "label": [
+        "BMG",
+        "Sanctuary Records Group Ltd.",
+        "BMG Rights Management (UK) Limited",
+        "BMG Rights Management (UK) Limited",
+        "Tony Hall Enterprises",
+        "Regent Sound Studios",
+        "Island Studios",
+        "GZ Media",
+        "Finyl Tweek"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Hard Rock",
+        "Heavy Metal"
+      ],
+      "id": 30448664,
+      "barcode": [
+        "4099964007558",
+        "4099964007558",
+        "BIEM/SABAM",
+        "BIEM/GEMA",
+        "LC 06448",
+        "144188E1 1809337",
+        "144188E2/A3 GREG @ FINYL TWEEK",
+        "144188E1 1809337",
+        "144188E2 1809106 GREG @ FINYL TWEEK"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": true
+      },
+      "master_id": 302,
+      "master_url": "https://api.discogs.com/masters/302",
+      "uri": "/release/30448664-Black-Sabbath-Paranoid",
+      "catno": "BMGCAT899LP",
+      "title": "Black Sabbath - Paranoid",
+      "thumb": "https://i.discogs.com/TUQ7s4GADwYGADBWhyAqpv7h0_4m3v06N89nPjKOrek/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTM2MDg4/NTctMjg0OC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/xGmWHXCwip59rLRs609o2apDtr2tQKjPIt6czt-idSo/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTM2MDg4/NTctMjg0OC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/30448664",
+      "community": {
+        "want": 1059,
+        "have": 3650
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Red With Black Splatter, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Record Store Day",
+            "Limited Edition",
+            "Reissue",
+            "Stereo"
+          ]
+        }
+      ]
+    }
+  ]
+}

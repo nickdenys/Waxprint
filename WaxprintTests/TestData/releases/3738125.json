@@ -1,0 +1,715 @@
+{
+  "id": 3738125,
+  "status": "Accepted",
+  "year": 2012,
+  "resource_url": "https://api.discogs.com/releases/3738125",
+  "uri": "https://www.discogs.com/release/3738125-The-Doors-Strange-Days",
+  "artists": [
+    {
+      "name": "The Doors",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 56798,
+      "resource_url": "https://api.discogs.com/artists/56798",
+      "thumbnail_url": "https://i.discogs.com/M86ixhlxrWz2RyjI4UMs9TPGISQ6q9WLSjrg6VQJuT0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU2Nzk4/LTE0NDAzMzU1NzEt/MTM1OC5qcGVn.jpeg"
+    }
+  ],
+  "artists_sort": "Doors, The",
+  "labels": [
+    {
+      "name": "Analogue Productions",
+      "catno": "APP 74014-45",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 57179,
+      "resource_url": "https://api.discogs.com/labels/57179",
+      "thumbnail_url": "https://i.discogs.com/9A6Vz5ia3MypUyoqfpI70y6ddY6zoYR3kfECG8_sLI4/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3MTc5/LTE0OTQwOTg4Mzct/MzA2MC5qcGVn.jpeg"
+    },
+    {
+      "name": "Elektra",
+      "catno": "EKS-74014",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 651,
+      "resource_url": "https://api.discogs.com/labels/651",
+      "thumbnail_url": "https://i.discogs.com/7IF4_7mC2pKLD1z0VwHX7dQwilfeiq4zBww61ijrzXw/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1MS0x/NjYwMjQ3ODcwLTUw/MDQuanBlZw.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Doors Music Company",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 117033,
+      "resource_url": "https://api.discogs.com/labels/117033",
+      "thumbnail_url": "https://i.discogs.com/6Gj0iZ_l7gWIOoiQhvoi7hBdge_BmKxITvmwvJ2AN5c/rs:fit/g:sm/q:90/h:175/w:352/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNzAz/My0xNDQ1OTY2MzYz/LTgyNzMuanBlZw.jpeg"
+    },
+    {
+      "name": "Rhino Entertainment Company",
+      "catno": "",
+      "entity_type": "10",
+      "entity_type_name": "Manufactured By",
+      "id": 53821,
+      "resource_url": "https://api.discogs.com/labels/53821",
+      "thumbnail_url": "https://i.discogs.com/1pQN0dn7xS3D14bQ9g270ruksU4q7GEMYR8PJN3HYZQ/rs:fit/g:sm/q:90/h:204/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUzODIx/LTE2MDM1NzU5MDAt/Mjc3NC5qcGVn.jpeg"
+    },
+    {
+      "name": "Quality Record Pressings",
+      "catno": "",
+      "entity_type": "17",
+      "entity_type_name": "Pressed By",
+      "id": 300589,
+      "resource_url": "https://api.discogs.com/labels/300589",
+      "thumbnail_url": "https://i.discogs.com/u9g8Cql4oHfYqEkwOfg7QPVbNwo898Nc2vuGSRHqUOc/rs:fit/g:sm/q:90/h:115/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwMDU4/OS0xMzMzMzg5NDUx/LmpwZWc.jpeg"
+    },
+    {
+      "name": "Sunset Sound Recorders",
+      "catno": "",
+      "entity_type": "23",
+      "entity_type_name": "Recorded At",
+      "id": 271079,
+      "resource_url": "https://api.discogs.com/labels/271079",
+      "thumbnail_url": "https://i.discogs.com/R1cUVLuq0jeEzw5GVmIEikJup9YHkwt-Ida8gNweKmQ/rs:fit/g:sm/q:90/h:150/w:492/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3MTA3/OS0xNDg1ODYzNDcx/LTU5NjEuanBlZw.jpeg"
+    },
+    {
+      "name": "The Mastering Lab",
+      "catno": "",
+      "entity_type": "29",
+      "entity_type_name": "Mastered At",
+      "id": 186075,
+      "resource_url": "https://api.discogs.com/labels/186075",
+      "thumbnail_url": "https://i.discogs.com/30WifI0ttd4y3IdHe_PioUXwm95y-6aQ96WO4y8F200/rs:fit/g:sm/q:90/h:280/w:274/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjA3/NS0xMzk3NjgzNjI4/LTQzODkuanBlZw.jpeg"
+    },
+    {
+      "name": "Elektra Entertainment Group",
+      "catno": "",
+      "entity_type": "13",
+      "entity_type_name": "Phonographic Copyright (p)",
+      "id": 44673,
+      "resource_url": "https://api.discogs.com/labels/44673",
+      "thumbnail_url": "https://i.discogs.com/gyAZph3_RT4uwPiwghJUKBaKWh2BOFdGCjugNKCNyCs/rs:fit/g:sm/q:90/h:65/w:257/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0Njcz/LTE1OTAyMzA4OTEt/MjEyNC5qcGVn.jpeg"
+    },
+    {
+      "name": "Elektra Entertainment Group",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 44673,
+      "resource_url": "https://api.discogs.com/labels/44673",
+      "thumbnail_url": "https://i.discogs.com/gyAZph3_RT4uwPiwghJUKBaKWh2BOFdGCjugNKCNyCs/rs:fit/g:sm/q:90/h:65/w:257/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0Njcz/LTE1OTAyMzA4OTEt/MjEyNC5qcGVn.jpeg"
+    },
+    {
+      "name": "Elektra Entertainment Group",
+      "catno": "",
+      "entity_type": "6",
+      "entity_type_name": "Licensed From",
+      "id": 44673,
+      "resource_url": "https://api.discogs.com/labels/44673",
+      "thumbnail_url": "https://i.discogs.com/gyAZph3_RT4uwPiwghJUKBaKWh2BOFdGCjugNKCNyCs/rs:fit/g:sm/q:90/h:65/w:257/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0Njcz/LTE1OTAyMzA4OTEt/MjEyNC5qcGVn.jpeg"
+    },
+    {
+      "name": "The Mastering Lab",
+      "catno": "",
+      "entity_type": "30",
+      "entity_type_name": "Lacquer Cut At",
+      "id": 186075,
+      "resource_url": "https://api.discogs.com/labels/186075",
+      "thumbnail_url": "https://i.discogs.com/30WifI0ttd4y3IdHe_PioUXwm95y-6aQ96WO4y8F200/rs:fit/g:sm/q:90/h:280/w:274/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjA3/NS0xMzk3NjgzNjI4/LTQzODkuanBlZw.jpeg"
+    },
+    {
+      "name": "Wixen Music Publishing",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 295070,
+      "resource_url": "https://api.discogs.com/labels/295070",
+      "thumbnail_url": "https://i.discogs.com/QSDRtiBzc35gMlLpS4zBMJ7--Ja2yO9hpIod2M281wA/rs:fit/g:sm/q:90/h:192/w:262/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5NTA3/MC0xNDg1ODk2NzQ2/LTgyODcucG5n.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "2",
+      "descriptions": [
+        "12\"",
+        "45 RPM",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "text": "200g, Gatefold"
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 2730,
+    "want": 1079,
+    "rating": {
+      "count": 363,
+      "average": 4.75
+    },
+    "submitter": {
+      "username": "skproductions",
+      "resource_url": "https://api.discogs.com/users/skproductions"
+    },
+    "contributors": [
+      {
+        "username": "skproductions",
+        "resource_url": "https://api.discogs.com/users/skproductions"
+      },
+      {
+        "username": "William-Lee",
+        "resource_url": "https://api.discogs.com/users/William-Lee"
+      },
+      {
+        "username": "gubarenko",
+        "resource_url": "https://api.discogs.com/users/gubarenko"
+      },
+      {
+        "username": "ivo6",
+        "resource_url": "https://api.discogs.com/users/ivo6"
+      },
+      {
+        "username": "Mister.Marken",
+        "resource_url": "https://api.discogs.com/users/Mister.Marken"
+      },
+      {
+        "username": "DiscogsUpdateBot",
+        "resource_url": "https://api.discogs.com/users/DiscogsUpdateBot"
+      },
+      {
+        "username": "zionsgate",
+        "resource_url": "https://api.discogs.com/users/zionsgate"
+      },
+      {
+        "username": "Dr_Robert",
+        "resource_url": "https://api.discogs.com/users/Dr_Robert"
+      },
+      {
+        "username": "phallancz",
+        "resource_url": "https://api.discogs.com/users/phallancz"
+      },
+      {
+        "username": "VictoryHighway",
+        "resource_url": "https://api.discogs.com/users/VictoryHighway"
+      },
+      {
+        "username": "LPauper",
+        "resource_url": "https://api.discogs.com/users/LPauper"
+      },
+      {
+        "username": "MrShocktime",
+        "resource_url": "https://api.discogs.com/users/MrShocktime"
+      },
+      {
+        "username": "sejo",
+        "resource_url": "https://api.discogs.com/users/sejo"
+      },
+      {
+        "username": "34newman",
+        "resource_url": "https://api.discogs.com/users/34newman"
+      },
+      {
+        "username": "leeving",
+        "resource_url": "https://api.discogs.com/users/leeving"
+      },
+      {
+        "username": "Baddog.Vinyl",
+        "resource_url": "https://api.discogs.com/users/Baddog.Vinyl"
+      },
+      {
+        "username": "RSdeMauroy75",
+        "resource_url": "https://api.discogs.com/users/RSdeMauroy75"
+      },
+      {
+        "username": "phonobox",
+        "resource_url": "https://api.discogs.com/users/phonobox"
+      },
+      {
+        "username": "fab_1",
+        "resource_url": "https://api.discogs.com/users/fab_1"
+      },
+      {
+        "username": "raymanuw",
+        "resource_url": "https://api.discogs.com/users/raymanuw"
+      },
+      {
+        "username": "Tiffspot",
+        "resource_url": "https://api.discogs.com/users/Tiffspot"
+      },
+      {
+        "username": "RecordChaser9",
+        "resource_url": "https://api.discogs.com/users/RecordChaser9"
+      },
+      {
+        "username": "superinox",
+        "resource_url": "https://api.discogs.com/users/superinox"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 2,
+  "date_added": "2012-07-15T11:22:35-07:00",
+  "date_changed": "2025-12-03T17:56:55-08:00",
+  "num_for_sale": 39,
+  "lowest_price": 39.05,
+  "master_id": 45326,
+  "master_url": "https://api.discogs.com/masters/45326",
+  "title": "Strange Days",
+  "country": "US",
+  "released": "2012",
+  "notes": "Runouts are etched, \"TML-M\" and \"QRP\" stamped.",
+  "released_formatted": "2012",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "753088401473"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAP-74014-45-A",
+      "description": "Side A label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAP-74014-45-B",
+      "description": "Side B label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAP-74014-45-C",
+      "description": "Side C label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAP-74014-45-D",
+      "description": "Side D label"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAP 74014-45-A  TML-M  QRP",
+      "description": "Side A runout, variation 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAP 74014-45-B  TML-M  QRP",
+      "description": "Side B runout, variation 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAP 74014-45-C  TML-M  QRP",
+      "description": "Side C runout, variation 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAP 74014-45-D  TML-M  QRP",
+      "description": "Side D runout, variation 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAPP 74014-45  A TML-M  QRP",
+      "description": "Side A runout, variation 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAPP 74014-45  B TML-M  QRP",
+      "description": "Side B runout, variation 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAPP 74014-45  C TML-M  QRP",
+      "description": "Side C runout, variation 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "AAPP 74014-45  D TML-M  QRP",
+      "description": "Side D runout, variation 2"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=tHOK87ozcho",
+      "title": "Strange Days",
+      "description": "Provided to YouTube by Rhino/Elektra\n\nStrange Days · The Doors\n\nStrange Days\n\n℗ 2026 Rhino Entertainment Company\n\nEngineer, Recorder: Bruce Botnick\nGuitar: Douglas Lubahn\nEngineer: Jac Holzman\nPercussion, Synthesizer, Vocals: Jim Morrison\nDrums: John Dens",
+      "duration": 187,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=ZuWqrBaq9xE",
+      "title": "You're Lost Little Girl",
+      "description": "Provided to YouTube by Rhino/Elektra\n\nYou're Lost Little Girl · The Doors\n\nStrange Days\n\n℗ 1967 Elektra Entertainment Group Inc. for the United States and WEA International Inc. for the world outside of the United States\n\nAudio Recording Engineer: Bruce B",
+      "duration": 181,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=7117R3yO_lA",
+      "title": "Love Me Two Times (2017 Remaster)",
+      "description": "Provided to YouTube by Rhino/Elektra\n\nLove Me Two Times (2017 Remaster) · The Doors\n\nStrange Days (50th Anniversary Expanded Edition)\n\n℗ 1967 The Doors Music Company 2017 Remastered Rhino Entertainment\n\nEngineer: Bruce Botnick\nGuitar: Douglas Lubahn\nPercu",
+      "duration": 197,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=6BFDRY2Ijdk",
+      "title": "Unhappy Girl",
+      "description": "Provided to YouTube by Rhino/Elektra\n\nUnhappy Girl · The Doors\n\nStrange Days\n\n℗ 1967 Elektra Entertainment Group Inc. for the United States and WEA International Inc. for the world outside of the United States\n\nEngineer, Recorder: Bruce Botnick\nGuitar: Do",
+      "duration": 118,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=NL1EaockZvs",
+      "title": "Moonlight Drive (2017 Remaster)",
+      "description": "Provided to YouTube by Rhino/Elektra\n\nMoonlight Drive (2017 Remaster) · The Doors\n\nStrange Days (50th Anniversary Expanded Edition)\n\n℗ 1967 The Doors Music Company 2017 Remastered Rhino Entertainment\n\nEngineer: Bruce Botnick\nGuitar: Douglas Lubahn\nPercuss",
+      "duration": 185,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=N23X70m37L8",
+      "title": "People Are Strange (2017 Remaster)",
+      "description": "Provided to YouTube by Rhino/Elektra\n\nPeople Are Strange (2017 Remaster) · The Doors\n\nStrange Days (50th Anniversary Expanded Edition)\n\n℗ 1967 The Doors Music Company 2017 Remastered Rhino Entertainment\n\nProducer: Bruce Botnick\nBacking Vocals: Bruce Botni",
+      "duration": 133,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=nNCI5PwCEfE",
+      "title": "My Eyes Have Seen You",
+      "description": "Provided to YouTube by Rhino/Elektra\n\nMy Eyes Have Seen You · The Doors\n\nStrange Days\n\n℗ 1967 Elektra Entertainment Group Inc. for the United States and WEA International Inc. for the world outside of the United States\n\nEngineer, Recorder: Bruce Botnick\nG",
+      "duration": 148,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=KElzMBKBGZo",
+      "title": "I Can't See Your Face in My Mind",
+      "description": "Provided to YouTube by Rhino/Elektra\n\nI Can't See Your Face in My Mind · The Doors\n\nStrange Days\n\n℗ 1967 Elektra Entertainment Group Inc. for the United States and WEA International Inc. for the world outside of the United States\n\nEngineer, Recorder: Bruc",
+      "duration": 204,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=e17KtDqxFRU",
+      "title": "When the Music's Over (2017 Remaster)",
+      "description": "Provided to YouTube by Rhino/Elektra\n\nWhen the Music's Over (2017 Remaster) · The Doors\n\nStrange Days (50th Anniversary Expanded Edition)\n\n℗ 1967 The Doors Music Company 2017 Remastered Rhino Entertainment\n\nAudio Recording Engineer: Bruce Botnick\nBass Gui",
+      "duration": 0,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=MfMyVBSLhKw",
+      "title": "The Doors - Strange Days (Full Album) [Official Video]",
+      "description": "Building on the success of their debut album, the Doors released 'Strange Days' in September 1967, exploring a mix of psychedelic rock, blues, and experimental sounds. It features well-known tracks such as \"People Are Strange,\" \"Love Me Two Times,\" and \"W",
+      "duration": 0,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Rock"
+  ],
+  "styles": [
+    "Blues Rock",
+    "Psychedelic Rock"
+  ],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Strange Days",
+      "duration": "3:05"
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "You're Lost Little Girl",
+      "duration": "3:01"
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Love Me Two Times",
+      "duration": "3:23"
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Unhappy Girl",
+      "duration": "2:00"
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Horse Latitudes",
+      "duration": "1:30"
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Moonlight Drive",
+      "duration": "3:00"
+    },
+    {
+      "position": "C1",
+      "type_": "track",
+      "title": "People Are Strange",
+      "duration": "2:10"
+    },
+    {
+      "position": "C2",
+      "type_": "track",
+      "title": "My Eyes Have Seen You",
+      "duration": "2:22"
+    },
+    {
+      "position": "C3",
+      "type_": "track",
+      "title": "I Can't See Your Face In My Mind",
+      "duration": "3:18"
+    },
+    {
+      "position": "D",
+      "type_": "track",
+      "title": "When The Music's Over",
+      "duration": "11:00"
+    }
+  ],
+  "extraartists": [
+    {
+      "name": "Doug Lubahn",
+      "anv": "Douglas Lubahn",
+      "join": "",
+      "role": "Bass [Occasional]",
+      "tracks": "",
+      "id": 252840,
+      "resource_url": "https://api.discogs.com/artists/252840"
+    },
+    {
+      "name": "William S. Harvey",
+      "anv": "",
+      "join": "",
+      "role": "Design Concept [Cover Concept]",
+      "tracks": "",
+      "id": 681789,
+      "resource_url": "https://api.discogs.com/artists/681789"
+    },
+    {
+      "name": "John Densmore",
+      "anv": "",
+      "join": "",
+      "role": "Drums",
+      "tracks": "",
+      "id": 271572,
+      "resource_url": "https://api.discogs.com/artists/271572"
+    },
+    {
+      "name": "Bruce Botnick",
+      "anv": "",
+      "join": "",
+      "role": "Engineer",
+      "tracks": "",
+      "id": 252436,
+      "resource_url": "https://api.discogs.com/artists/252436"
+    },
+    {
+      "name": "Chad Kassem",
+      "anv": "",
+      "join": "",
+      "role": "Executive-Producer [Analogue Productions Reissue]",
+      "tracks": "",
+      "id": 1990343,
+      "resource_url": "https://api.discogs.com/artists/1990343"
+    },
+    {
+      "name": "Robby Krieger",
+      "anv": "",
+      "join": "",
+      "role": "Guitar",
+      "tracks": "",
+      "id": 271569,
+      "resource_url": "https://api.discogs.com/artists/271569"
+    },
+    {
+      "name": "Ray Manzarek",
+      "anv": "",
+      "join": "",
+      "role": "Keyboards, Marimba",
+      "tracks": "",
+      "id": 242088,
+      "resource_url": "https://api.discogs.com/artists/242088"
+    },
+    {
+      "name": "Doug Sax",
+      "anv": "",
+      "join": "",
+      "role": "Mastered By [Analogue Productions Reissue]",
+      "tracks": "",
+      "id": 365860,
+      "resource_url": "https://api.discogs.com/artists/365860"
+    },
+    {
+      "name": "Sangwook Nam",
+      "anv": "Sanwook \"Sunny\" Nam",
+      "join": "",
+      "role": "Mastered By [Analogue Productions Reissue]",
+      "tracks": "",
+      "id": 620154,
+      "resource_url": "https://api.discogs.com/artists/620154"
+    },
+    {
+      "name": "Joel Brodsky",
+      "anv": "",
+      "join": "",
+      "role": "Photography By [Front Cover]",
+      "tracks": "",
+      "id": 2083295,
+      "resource_url": "https://api.discogs.com/artists/2083295"
+    },
+    {
+      "name": "Paul A. Rothchild",
+      "anv": "",
+      "join": "",
+      "role": "Producer",
+      "tracks": "",
+      "id": 252435,
+      "resource_url": "https://api.discogs.com/artists/252435"
+    },
+    {
+      "name": "Bruce Botnick",
+      "anv": "",
+      "join": "",
+      "role": "Reissue Producer [Production Supervisor] [Analogue Productions Reissue]",
+      "tracks": "",
+      "id": 252436,
+      "resource_url": "https://api.discogs.com/artists/252436"
+    },
+    {
+      "name": "Jeffrey Jampol",
+      "anv": "Jeff Jampol",
+      "join": "",
+      "role": "Supervised By [Production Supervisor, Analogue Productions Reissue]",
+      "tracks": "",
+      "id": 1663048,
+      "resource_url": "https://api.discogs.com/artists/1663048"
+    },
+    {
+      "name": "Jac Holzman",
+      "anv": "",
+      "join": "",
+      "role": "Supervised By [Production Supervisor]",
+      "tracks": "",
+      "id": 275444,
+      "resource_url": "https://api.discogs.com/artists/275444"
+    },
+    {
+      "name": "Jim Morrison",
+      "anv": "",
+      "join": "",
+      "role": "Vocals",
+      "tracks": "",
+      "id": 260501,
+      "resource_url": "https://api.discogs.com/artists/260501"
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/J6aabo5eJpIU9owBQTV6KVhwgu8k4XPs6hklU8PANAw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC0xNjg4LmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/J6aabo5eJpIU9owBQTV6KVhwgu8k4XPs6hklU8PANAw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC0xNjg4LmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/2qT0mB3gRIrhDPhKCI5v7F1cYR-vnApGBWSOAbHR3ZM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC0xNjg4LmpwZWc.jpeg",
+      "width": 600,
+      "height": 590
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/o1aIk3MAiJXfYtqWiHNlDWeluJSfk_IB5PZsYwOHQgk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC03Nzk3LmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/o1aIk3MAiJXfYtqWiHNlDWeluJSfk_IB5PZsYwOHQgk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC03Nzk3LmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/aiGXL2UgsF6Q8ePHOUy1lVbhMRTlksfNjw0qlcOfYQ4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC03Nzk3LmpwZWc.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/1NIE80m2F_X3bVaVIHgp2C2MkKmh_k9s8p6K-38K8S4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC02MTMxLmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/1NIE80m2F_X3bVaVIHgp2C2MkKmh_k9s8p6K-38K8S4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC02MTMxLmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/0Sxpqi-C4m6Yce1BR0Ji4PDCkzOcDp2dawXaGHILwmY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC02MTMxLmpwZWc.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/LELTslQifqOBR80C3njtqyC0IAvqepiExogVV_PRPIY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC03ODU0LmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/LELTslQifqOBR80C3njtqyC0IAvqepiExogVV_PRPIY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC03ODU0LmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/b6PsImcmdNdi4i1fnKxzooPahzghGpJOX-JZRMj3d7s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC03ODU0LmpwZWc.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/-7TRY0Kmm48oRpiLZaqDJKDqXOg59Y-kJt_oF9tzPew/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQx/Ny0yMzIxLmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/-7TRY0Kmm48oRpiLZaqDJKDqXOg59Y-kJt_oF9tzPew/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQx/Ny0yMzIxLmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/Loy4TitmlHeOIQON4HTf0IhnIuPExANIuJJrnbz-JD8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQx/Ny0yMzIxLmpwZWc.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/YRloWdf24Cpne3RWRBQdq_hurqh2G96BUz9Yx7ostGE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQy/OC0xNTA1LmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/YRloWdf24Cpne3RWRBQdq_hurqh2G96BUz9Yx7ostGE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQy/OC0xNTA1LmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/O3i_9qIIZrTHKEKEn7ejEDzuUCFWKb3513WCCC3Dhzo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQy/OC0xNTA1LmpwZWc.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/dCbOrVo_rQStwhdjQjBJGZeyraD1tNhjLvPcnUOPBrg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQz/OC0xODQxLmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/dCbOrVo_rQStwhdjQjBJGZeyraD1tNhjLvPcnUOPBrg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQz/OC0xODQxLmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/Sz0v26KK_ZNjU00DoqqOAYNdPEG1Z7YpVeLh5dkAxgo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQz/OC0xODQxLmpwZWc.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/Ib_HRpleolygDQQ3vIyRIm1RJT_s_PRH-8dXUs0k-Lg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQ1/MC04NjE3LmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/Ib_HRpleolygDQQ3vIyRIm1RJT_s_PRH-8dXUs0k-Lg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQ1/MC04NjE3LmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/LgWRv4fhtGlYLch7raeJryh-f0v_gKeaAKHyVK3PabM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTM0MjM3NjQ1/MC04NjE3LmpwZWc.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/1BobMBaHC44iAVVd3-gqGfpbMzKb4qYZywftYNCtD1s/rs:fit/g:sm/q:90/h:600/w:431/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/Mi0xNDUyLmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/1BobMBaHC44iAVVd3-gqGfpbMzKb4qYZywftYNCtD1s/rs:fit/g:sm/q:90/h:600/w:431/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/Mi0xNDUyLmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/lrOleAt6Owk7l7BFMsPq51QRM_SVHZdtfju0t-iFRaU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/Mi0xNDUyLmpwZWc.jpeg",
+      "width": 431,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/QB4hXwp1qm1GXvE9f_ve41_iqlnfwV3FDOnewryzXOg/rs:fit/g:sm/q:90/h:359/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/Mi0yNDUwLmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/QB4hXwp1qm1GXvE9f_ve41_iqlnfwV3FDOnewryzXOg/rs:fit/g:sm/q:90/h:359/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/Mi0yNDUwLmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/1En7bY5l11yU4UIQZDNGjnu1yWJRRhlPPcavQmj1Smc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/Mi0yNDUwLmpwZWc.jpeg",
+      "width": 600,
+      "height": 359
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/s1cwsetZCUGumD8MoleQvKYi5KL_ndZjxKm0JFycIq8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/Mi05NDM4LmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/s1cwsetZCUGumD8MoleQvKYi5KL_ndZjxKm0JFycIq8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/Mi05NDM4LmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/jOi4pcn_nHH3TZhMxAIS_1jMkZf8ugchOFsf_HEPrd8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/Mi05NDM4LmpwZWc.jpeg",
+      "width": 600,
+      "height": 596
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/AtSNKG1vSgrkEtpL5jFTIw7AqGLHLv-oKASLPAmTaf4/rs:fit/g:sm/q:90/h:295/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/MS00NDQxLmpwZWc.jpeg",
+      "resource_url": "https://i.discogs.com/AtSNKG1vSgrkEtpL5jFTIw7AqGLHLv-oKASLPAmTaf4/rs:fit/g:sm/q:90/h:295/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/MS00NDQxLmpwZWc.jpeg",
+      "uri150": "https://i.discogs.com/Y5dFNQuLDdEofIeVQR5vq3XicGFgJwxpmXvAx7TlhGo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTYzOTQyMjgx/MS00NDQxLmpwZWc.jpeg",
+      "width": 600,
+      "height": 295
+    }
+  ],
+  "thumb": "https://i.discogs.com/2qT0mB3gRIrhDPhKCI5v7F1cYR-vnApGBWSOAbHR3ZM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgx/MjUtMTUzNzY1NjEz/NC0xNjg4LmpwZWc.jpeg",
+  "estimated_weight": 460,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

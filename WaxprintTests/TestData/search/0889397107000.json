@@ -1,0 +1,80 @@
+{
+  "pagination": {
+    "page": 1,
+    "pages": 1,
+    "per_page": 100,
+    "items": 1,
+    "urls": {}
+  },
+  "results": [
+    {
+      "country": "Russia",
+      "year": "2017",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Unofficial Release",
+        "Stereo"
+      ],
+      "label": [
+        "Audio Clarity",
+        "Audio Clarity",
+        "Audio Clarity",
+        "Universal Music Publishing",
+        "GZ Media",
+        "Van Gelder Studio, Englewood Cliffs, New Jersey",
+        "Viceroy"
+      ],
+      "type": "release",
+      "genre": [
+        "Jazz"
+      ],
+      "style": [],
+      "id": 10136969,
+      "barcode": [
+        "8 8939710700 0",
+        "889397107000",
+        "ACL 0001-A",
+        "ACL 0001-B",
+        "154218E1/A",
+        "154218E2/A",
+        "154218E1/B",
+        "154218E2/B",
+        "154218E1/C",
+        "154218E2/C"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": true
+      },
+      "master_id": 32287,
+      "master_url": "https://api.discogs.com/masters/32287",
+      "uri": "/release/10136969-John-Coltrane-A-Love-Supreme",
+      "catno": "ACL 0001",
+      "title": "John Coltrane - A Love Supreme",
+      "thumb": "https://i.discogs.com/-mXir1-Lpo5uSZzR-hkz0EvToCgBUvkDYaPUuqmGJBc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NTUtNjQ2Ny5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/miEsy2wGa-us3wYIF8PWZZChFbgtQMWNCwZ3ZopOVu4/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NTUtNjQ2Ny5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/10136969",
+      "community": {
+        "want": 768,
+        "have": 3424
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Unofficial Release",
+            "Stereo"
+          ]
+        }
+      ]
+    }
+  ]
+}

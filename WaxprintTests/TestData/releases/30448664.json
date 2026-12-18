@@ -1,0 +1,550 @@
+{
+  "id": 30448664,
+  "status": "Accepted",
+  "year": 2024,
+  "resource_url": "https://api.discogs.com/releases/30448664",
+  "uri": "https://www.discogs.com/release/30448664-Black-Sabbath-Paranoid",
+  "artists": [
+    {
+      "name": "Black Sabbath",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 144998,
+      "resource_url": "https://api.discogs.com/artists/144998",
+      "thumbnail_url": "https://i.discogs.com/Cmw5vVHa8YTjAizq1xI_KZia-ZmgGZJa0hOd8tTl37w/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0NDk5/OC0xNTg0OTkyNjIz/LTU2NjAuanBlZw.jpeg"
+    }
+  ],
+  "artists_sort": "Black Sabbath",
+  "labels": [
+    {
+      "name": "BMG",
+      "catno": "BMGCAT899LP",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 1003,
+      "resource_url": "https://api.discogs.com/labels/1003",
+      "thumbnail_url": "https://i.discogs.com/npeTfOdI-oWjqDG6ZDcUV-B-Dc52kRNQ9g_UQbT61sg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDMt/MTc5MzQxNDcwNy05/Njc0LnBuZw.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Sanctuary Records Group Ltd.",
+      "catno": "",
+      "entity_type": "4",
+      "entity_type_name": "Record Company",
+      "id": 133661,
+      "resource_url": "https://api.discogs.com/labels/133661",
+      "thumbnail_url": "https://i.discogs.com/orGj1ZNGPrrKre7PLuW_5pGNPYAbw7ykS8lM_db-zu0/rs:fit/g:sm/q:90/h:349/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzMzY2/MS0xNzc1MjgzNDUw/LTk5NzkuanBlZw.jpeg"
+    },
+    {
+      "name": "BMG Rights Management (UK) Limited",
+      "catno": "",
+      "entity_type": "13",
+      "entity_type_name": "Phonographic Copyright (p)",
+      "id": 408323,
+      "resource_url": "https://api.discogs.com/labels/408323",
+      "thumbnail_url": "https://i.discogs.com/wXos3AYdn79BIiCILYQ5DrooajtUBGxRK1fQzzelp84/rs:fit/g:sm/q:90/h:46/w:423/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwODMy/My0xNjQ5OTYwNjk1/LTQ4MjAuanBlZw.jpeg"
+    },
+    {
+      "name": "BMG Rights Management (UK) Limited",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 408323,
+      "resource_url": "https://api.discogs.com/labels/408323",
+      "thumbnail_url": "https://i.discogs.com/wXos3AYdn79BIiCILYQ5DrooajtUBGxRK1fQzzelp84/rs:fit/g:sm/q:90/h:46/w:423/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwODMy/My0xNjQ5OTYwNjk1/LTQ4MjAuanBlZw.jpeg"
+    },
+    {
+      "name": "Tony Hall Enterprises",
+      "catno": "",
+      "entity_type": "37",
+      "entity_type_name": "Produced For",
+      "id": 292396,
+      "resource_url": "https://api.discogs.com/labels/292396"
+    },
+    {
+      "name": "Regent Sound Studios",
+      "catno": "",
+      "entity_type": "23",
+      "entity_type_name": "Recorded At",
+      "id": 273895,
+      "resource_url": "https://api.discogs.com/labels/273895",
+      "thumbnail_url": "https://i.discogs.com/vaacTtDWUbZU-qeU2W3POfzYrzRLhoBfo0Su44l1XZQ/rs:fit/g:sm/q:90/h:297/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3Mzg5/NS0xMzU4NTEyMDkw/LTE0MDYuanBlZw.jpeg"
+    },
+    {
+      "name": "Island Studios",
+      "catno": "",
+      "entity_type": "23",
+      "entity_type_name": "Recorded At",
+      "id": 100168,
+      "resource_url": "https://api.discogs.com/labels/100168",
+      "thumbnail_url": "https://i.discogs.com/rBMKtB5QogfsDQxunyZ-vcebW6NfOHTAMsJnoOlv7-g/rs:fit/g:sm/q:90/h:185/w:346/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDE2/OC0xMzU3NzcwMzAz/LTMzNjEuanBlZw.jpeg"
+    },
+    {
+      "name": "GZ Media",
+      "catno": "144188E",
+      "entity_type": "17",
+      "entity_type_name": "Pressed By",
+      "id": 430654,
+      "resource_url": "https://api.discogs.com/labels/430654",
+      "thumbnail_url": "https://i.discogs.com/tsQO8Fa5vPMtcFal_YMkjrAm8fO6g9lwwTSN64t0mo8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzMDY1/NC0xNzUzMTExMDY1/LTM2ODcucG5n.jpeg"
+    },
+    {
+      "name": "Finyl Tweek",
+      "catno": "",
+      "entity_type": "30",
+      "entity_type_name": "Lacquer Cut At",
+      "id": 269983,
+      "resource_url": "https://api.discogs.com/labels/269983",
+      "thumbnail_url": "https://i.discogs.com/sxg7Zxluza_nSgpePcM4Rs7DHI68rmV2V7yVPC2qQDI/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2OTk4/My0xNTIzMTc4ODM5/LTk4NDkuanBlZw.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Record Store Day",
+        "Limited Edition",
+        "Reissue",
+        "Stereo"
+      ],
+      "text": "Red With Black Splatter, Gatefold"
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 3650,
+    "want": 1058,
+    "rating": {
+      "count": 277,
+      "average": 4.72
+    },
+    "submitter": {
+      "username": "adambrunckhorst",
+      "resource_url": "https://api.discogs.com/users/adambrunckhorst"
+    },
+    "contributors": [
+      {
+        "username": "adambrunckhorst",
+        "resource_url": "https://api.discogs.com/users/adambrunckhorst"
+      },
+      {
+        "username": "god-injeans",
+        "resource_url": "https://api.discogs.com/users/god-injeans"
+      },
+      {
+        "username": "nedy4j",
+        "resource_url": "https://api.discogs.com/users/nedy4j"
+      },
+      {
+        "username": "0xA7X",
+        "resource_url": "https://api.discogs.com/users/0xA7X"
+      },
+      {
+        "username": "trotti27",
+        "resource_url": "https://api.discogs.com/users/trotti27"
+      },
+      {
+        "username": "andrasmf",
+        "resource_url": "https://api.discogs.com/users/andrasmf"
+      },
+      {
+        "username": "MaFt",
+        "resource_url": "https://api.discogs.com/users/MaFt"
+      },
+      {
+        "username": "jorgepm91",
+        "resource_url": "https://api.discogs.com/users/jorgepm91"
+      },
+      {
+        "username": "Xmipod",
+        "resource_url": "https://api.discogs.com/users/Xmipod"
+      },
+      {
+        "username": "Giorgioneone",
+        "resource_url": "https://api.discogs.com/users/Giorgioneone"
+      },
+      {
+        "username": "Agathusia",
+        "resource_url": "https://api.discogs.com/users/Agathusia"
+      },
+      {
+        "username": "wprog75",
+        "resource_url": "https://api.discogs.com/users/wprog75"
+      },
+      {
+        "username": "B.Ross",
+        "resource_url": "https://api.discogs.com/users/B.Ross"
+      },
+      {
+        "username": "VinylsLove",
+        "resource_url": "https://api.discogs.com/users/VinylsLove"
+      },
+      {
+        "username": "Opdiner",
+        "resource_url": "https://api.discogs.com/users/Opdiner"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2024-04-19T21:53:31-07:00",
+  "date_changed": "2025-12-27T08:06:54-08:00",
+  "num_for_sale": 41,
+  "lowest_price": 36.0,
+  "master_id": 302,
+  "master_url": "https://api.discogs.com/masters/302",
+  "title": "Paranoid",
+  "country": "Worldwide",
+  "released": "2024-04-20",
+  "notes": "Limited to 2000 copies for RSD 2024.\nRSD 2024 exclusive release outside the US including Australia, Germany, Austria, Switzerland, UK, France, Spain and Italy.\nGatefold cover, black inner sleeve.\n\n℗ 2009 & © 2017 BMG Rights Management (UK) Ltd. \nAll rights of the producer and the owner of the recorded work reserved. Unauthorised copying, hiring, renting, public performance and broadcasting of this record prohibited.\nSanctuary Records Group Limited, a BMG company, 8th Floor, 5 Merchant Square, Paddington, London W2 1AS. \ninfo.uk@bmg.com / www.bmg.com\nwww.blacksabbath.com\nManufactured in the Czech Republic.\n\nRunouts are stamped, except for \"GREG @ FINYL TWEEK\" which is etched.\nPressing plant and lacquer cut at identified based on the runout areas.",
+  "released_formatted": "20 Apr 2024",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "4099964007558",
+      "description": "Text"
+    },
+    {
+      "type": "Barcode",
+      "value": "4099964007558",
+      "description": "Scanned, EAN-13"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM/SABAM",
+      "description": "On Cover"
+    },
+    {
+      "type": "Rights Society",
+      "value": "BIEM/GEMA",
+      "description": "On LP"
+    },
+    {
+      "type": "Label Code",
+      "value": "LC 06448"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "144188E1 1809337",
+      "description": "Runout side A, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "144188E2/A3 GREG @ FINYL TWEEK",
+      "description": "Runout side B, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "144188E1 1809337",
+      "description": "Runout side A, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "144188E2 1809106 GREG @ FINYL TWEEK",
+      "description": "Runout side B, variant 2"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=fWvKvOViM3g",
+      "title": "BLACK SABBATH - Paranoid (Full Album)",
+      "description": "'Paranoid' is the second studio album from Black Sabbath. Released in September 1970, it was the band's only LP to top the UK Albums Chart until the release of the '13' album in 2013. Paranoid contains several of the band's signature songs, including \"Iro",
+      "duration": 0,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=0qanF-91aJo",
+      "title": "BLACK SABBATH - \"Paranoid\" (Official Video)",
+      "description": "Black Sabbath filmed a music video for \"Paranoid\" in Belgium 1970\n\nFacebook: http://www.facebook.com/BlackSabbath\nInstagram: http://www.instagram.com/BlackSabbath\nTwitter: http://www.twitter.com/BlackSabbath\nWebsite: http://BlackSabbath.com\nSpotify: http:",
+      "duration": 172,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=mYpJAqX662M",
+      "title": "Black Sabbath - \"Paranoid\" - Live in Paris 1970 [HD] [Remastered]",
+      "description": "𝑩𝑳𝑨𝑪𝑲 𝑺𝑨𝑩𝑩𝑨𝑻𝑯\nLive at L'Olympia Bruno Coquatrix • Paris, France\nDecember 20th, 1970\n\n🔗 Full show playlist: https://www.youtube.com/playlist?list=PLZ-P5NWA5LyIgNYZmhqEKT0z8v3R89lV6\n\n🆕 𝟰𝙆 𝙍𝙀𝙎𝙊𝙇𝙐𝙏𝙄𝙊𝙉 𝙑𝙀𝙍𝙎𝙄𝙊𝙉: https://www.youtube.com/watch?v=3by5pUjzJZM\n\nTouc",
+      "duration": 169,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=Uq42HUUJFzU",
+      "title": "BLACK SABBATH  - \"Paranoid\" on Top of the Pops 1970",
+      "description": "Black Sabbath performing \"Paranoid\" on the U.K. television show Top of the Pops in 1970\n\nFacebook: http://www.facebook.com/BlackSabbath\nInstagram: http://www.instagram.com/BlackSabbath\nTwitter: http://www.twitter.com/BlackSabbath\nWebsite: http://BlackSabb",
+      "duration": 161,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=ti36edmfaZk",
+      "title": "Black Sabbath - Paranoid (1970)",
+      "description": "Black Sabbath were an English rock band from Birmingham (1968) formed by Tony Iommi, Bill Ward, Geezer Butler, and Ozzy Osbourne. They're considered pioneers of heavy metal, defining the genre with albums like \"Black Sabbath\" (1970), \"Paranoid\" (1970), an",
+      "duration": 167,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=qRcYjJQ0JHg",
+      "title": "Black Sabbath - Iron Man (1970)",
+      "description": "Black Sabbath were an English rock band formed in Birmingham in 1968 by guitarist Tony Iommi, drummer Bill Ward, bassist Geezer Butler and vocalist Ozzy Osbourne. They are often cited as pioneers of heavy metal music. The band helped define the genre with",
+      "duration": 352,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=9wQTNlyzJcM",
+      "title": "Ozzy Osbourne - Mama, I’m Coming Home (Lyrics)",
+      "description": "🍕Ozzy Osbourne - Mama, I’m Coming Home (Lyrics) \n\n🍕Lyrics:\n\n\n[Verse 1]\nTimes have changed and times are strange\nHere I come, but I ain't the same\nMama, I'm coming home\nTime's gone by, it seems to be\nYou could have been a better friend to me\nMama, I'm comi",
+      "duration": 251,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=DFsC6A_nkYg",
+      "title": "Ozzy Osbourne - Mama, I'm Coming Home (Live)",
+      "description": "\"Mama, I'm Coming Home\" Live by Ozzy Osbourne\nListen to Ozzy Osbourne: https://OzzyOsbourne.lnk.to/listenYD\nWatch more Ozzy Osbourne videos: \nhttps://OzzyOsbourne.lnk.to/listenYD/youtube \n\nSubscribe to the official Ozzy Osbourne YouTube channel: https://O",
+      "duration": 263,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=mxqmEeOU9EI",
+      "title": "Black Sabbath feat. Ozzy Osbourne - Paranoid (Live Aid 1985)",
+      "description": "Black Sabbath featuring Ozzy Osbourne performing at Live Aid in front of 100,000 people in the John F. Kennedy Stadium, Philadelphia USA on the 13th July, 1985. The event was organised by Sir Bob Geldof and Midge Ure to raise funds for the Ethiopian famin",
+      "duration": 235,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Rock"
+  ],
+  "styles": [
+    "Hard Rock",
+    "Heavy Metal"
+  ],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "War Pigs",
+      "duration": "7:54"
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Paranoid",
+      "duration": "2:48"
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Planet Caravan",
+      "duration": "4:29"
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "Iron Man",
+      "duration": "5:55"
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Electric Funeral",
+      "duration": "4:50"
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Hand of Doom",
+      "duration": "7:08"
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Rat Salad",
+      "duration": "2:29"
+    },
+    {
+      "position": "B4",
+      "type_": "track",
+      "title": "Fairies Wear Boots",
+      "duration": "6:14"
+    }
+  ],
+  "extraartists": [
+    {
+      "name": "Geezer Butler",
+      "anv": "Terry \"Geezer\" Butler",
+      "join": "",
+      "role": "Bass Guitar",
+      "tracks": "",
+      "id": 300663,
+      "resource_url": "https://api.discogs.com/artists/300663"
+    },
+    {
+      "name": "Bill Ward",
+      "anv": "Ward",
+      "join": "",
+      "role": "Composed By [All Compositions By]",
+      "tracks": "",
+      "id": 255017,
+      "resource_url": "https://api.discogs.com/artists/255017"
+    },
+    {
+      "name": "Geezer Butler",
+      "anv": "Butler",
+      "join": "",
+      "role": "Composed By [All Compositions By]",
+      "tracks": "",
+      "id": 300663,
+      "resource_url": "https://api.discogs.com/artists/300663"
+    },
+    {
+      "name": "Ozzy Osbourne",
+      "anv": "Osbourne",
+      "join": "",
+      "role": "Composed By [All Compositions By]",
+      "tracks": "",
+      "id": 59770,
+      "resource_url": "https://api.discogs.com/artists/59770"
+    },
+    {
+      "name": "Tony Iommi",
+      "anv": "Iommi",
+      "join": "",
+      "role": "Composed By [All Compositions By]",
+      "tracks": "",
+      "id": 253791,
+      "resource_url": "https://api.discogs.com/artists/253791"
+    },
+    {
+      "name": "Keef (4)",
+      "anv": "",
+      "join": "",
+      "role": "Design [Album Design By], Photography By",
+      "tracks": "",
+      "id": 1574074,
+      "resource_url": "https://api.discogs.com/artists/1574074"
+    },
+    {
+      "name": "Bill Ward",
+      "anv": "",
+      "join": "",
+      "role": "Drums",
+      "tracks": "",
+      "id": 255017,
+      "resource_url": "https://api.discogs.com/artists/255017"
+    },
+    {
+      "name": "Brian Humphries",
+      "anv": "",
+      "join": "",
+      "role": "Engineer",
+      "tracks": "",
+      "id": 258792,
+      "resource_url": "https://api.discogs.com/artists/258792"
+    },
+    {
+      "name": "Tom Allom",
+      "anv": "",
+      "join": "",
+      "role": "Engineer",
+      "tracks": "",
+      "id": 255759,
+      "resource_url": "https://api.discogs.com/artists/255759"
+    },
+    {
+      "name": "Greg Moore (4)",
+      "anv": "Greg",
+      "join": "",
+      "role": "Lacquer Cut By",
+      "tracks": "",
+      "id": 682522,
+      "resource_url": "https://api.discogs.com/artists/682522"
+    },
+    {
+      "name": "Tony Iommi",
+      "anv": "",
+      "join": "",
+      "role": "Lead Guitar",
+      "tracks": "",
+      "id": 253791,
+      "resource_url": "https://api.discogs.com/artists/253791"
+    },
+    {
+      "name": "Rodger Bain",
+      "anv": "",
+      "join": "",
+      "role": "Producer [Produced By]",
+      "tracks": "",
+      "id": 251641,
+      "resource_url": "https://api.discogs.com/artists/251641"
+    },
+    {
+      "name": "Ozzy Osbourne",
+      "anv": "",
+      "join": "",
+      "role": "Vocals",
+      "tracks": "",
+      "id": 59770,
+      "resource_url": "https://api.discogs.com/artists/59770"
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/xGmWHXCwip59rLRs609o2apDtr2tQKjPIt6czt-idSo/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTM2MDg4/NTctMjg0OC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/xGmWHXCwip59rLRs609o2apDtr2tQKjPIt6czt-idSo/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTM2MDg4/NTctMjg0OC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/TUQ7s4GADwYGADBWhyAqpv7h0_4m3v06N89nPjKOrek/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTM2MDg4/NTctMjg0OC5qcGVn.jpeg",
+      "width": 600,
+      "height": 591
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/hDOXrcq4Jr5JAZgPbIK1GWGY-xzQXgdz9V5RqeVpnOw/rs:fit/g:sm/q:90/h:300/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MjU2NDMy/NTEtNDgyOC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/hDOXrcq4Jr5JAZgPbIK1GWGY-xzQXgdz9V5RqeVpnOw/rs:fit/g:sm/q:90/h:300/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MjU2NDMy/NTEtNDgyOC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/CPxcIgLSHmPA_qDYnxCtMgC76k_TT-qJmXKJT_SiIM4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MjU2NDMy/NTEtNDgyOC5qcGVn.jpeg",
+      "width": 600,
+      "height": 300
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/Hw4rs65aBkEmiUoln9PHEdqdOVv0qTZbPZgJDuz67JA/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTkzNDU2/MTAtNTYxNi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/Hw4rs65aBkEmiUoln9PHEdqdOVv0qTZbPZgJDuz67JA/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTkzNDU2/MTAtNTYxNi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/eD9XeeZfJpiCoGlFIL0PF9N1JEv701HnFXyGsFFBHlE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTkzNDU2/MTAtNTYxNi5qcGVn.jpeg",
+      "width": 600,
+      "height": 531
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/-s4OJsmqmMfP-KpKeUwD55Bd5gk6TnKCoEzssl3u3Ls/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MjU2NDM3/ODAtMzcxOC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/-s4OJsmqmMfP-KpKeUwD55Bd5gk6TnKCoEzssl3u3Ls/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MjU2NDM3/ODAtMzcxOC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/2C3RonmDHJHBY5V3UHuLb22zuAUdglF3Q5O5txk8eok/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MjU2NDM3/ODAtMzcxOC5qcGVn.jpeg",
+      "width": 600,
+      "height": 598
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/Xcy2PpUUWS0IEv9phc8E-0bEzbHZWPHAR74zxHbQ-m0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MjU2NDM3/ODQtOTkxNy5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/Xcy2PpUUWS0IEv9phc8E-0bEzbHZWPHAR74zxHbQ-m0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MjU2NDM3/ODQtOTkxNy5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/e86-vyZ25eSkCO5KZJPsBFoFJeVsOIntFoTULRIz0Ro/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MjU2NDM3/ODQtOTkxNy5qcGVn.jpeg",
+      "width": 600,
+      "height": 593
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/-Wekdm6LVqbH5T-S_Y9DCWn_uvlvl4lnZTNJXtmvBaA/rs:fit/g:sm/q:90/h:600/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTM2MDg4/NTgtNzE1OS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/-Wekdm6LVqbH5T-S_Y9DCWn_uvlvl4lnZTNJXtmvBaA/rs:fit/g:sm/q:90/h:600/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTM2MDg4/NTgtNzE1OS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/BGY5Q0h2MMfhnkGjChKOj8eQ65VrHk2COmhrdIvdPbg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTM2MDg4/NTgtNzE1OS5qcGVn.jpeg",
+      "width": 371,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/TUQ7s4GADwYGADBWhyAqpv7h0_4m3v06N89nPjKOrek/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQ4/NjY0LTE3MTM2MDg4/NTctMjg0OC5qcGVn.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

@@ -45,7 +45,27 @@ actor DiscogsClient {
         return page.results
     }
 
+    /// Full release details (runouts, companies, formats), cached on disk so a
+    /// release is never loaded twice (ADR 4).
+    func release(id: Int) async throws -> Release {
+        let file = Self.releaseCache.appending(path: "\(id).json")
+        if let data = try? Data(contentsOf: file), let release = try? JSONDecoder().decode(Release.self, from: data) {
+            return release
+        }
+        let data = try await getData("releases/\(id)")
+        let release = try JSONDecoder().decode(Release.self, from: data)
+        try? FileManager.default.createDirectory(at: Self.releaseCache, withIntermediateDirectories: true)
+        try? data.write(to: file)
+        return release
+    }
+
+    private static let releaseCache = URL.cachesDirectory.appending(path: "releases")
+
     private func get<T: Decodable>(_ path: String, query: [URLQueryItem] = []) async throws -> T {
+        try JSONDecoder().decode(T.self, from: await getData(path, query: query))
+    }
+
+    private func getData(_ path: String, query: [URLQueryItem] = []) async throws -> Data {
         var url = Self.baseURL.appending(path: path)
         if !query.isEmpty { url.append(queryItems: query) }
         var request = URLRequest(url: url)
@@ -66,7 +86,7 @@ actor DiscogsClient {
             switch http.statusCode {
             case 200..<300:
                 limiter.recordResponse(remaining: remaining)
-                return try JSONDecoder().decode(T.self, from: data)
+                return data
             case 429:
                 limiter.recordRateLimited(at: .now)
             case 401, 403:

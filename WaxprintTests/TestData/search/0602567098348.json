@@ -1,0 +1,905 @@
+{
+  "pagination": {
+    "page": 1,
+    "pages": 1,
+    "per_page": 100,
+    "items": 11,
+    "urls": {}
+  },
+  "results": [
+    {
+      "country": "France",
+      "year": "2017",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Special Cut",
+        "Stereo"
+      ],
+      "label": [
+        "Parlophone",
+        "Universal Music Group International B.V.",
+        "Sony/ATV Music Publishing LLC",
+        "Calderstone Productions Limited",
+        "Calderstone Productions Limited",
+        "Apple Corps Ltd.",
+        "Apple Corps Ltd.",
+        "Abbey Road Studios",
+        "Abbey Road Studios"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Rock & Roll",
+        "Psychedelic Rock"
+      ],
+      "id": 14291094,
+      "barcode": [
+        "0602567098348",
+        "MILES ABBEY ROAD RMSO HALF SPEED",
+        "0602557455397 B       MPO 18 04557"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 23934,
+      "master_url": "https://api.discogs.com/masters/23934",
+      "uri": "/release/14291094-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+      "catno": "PCS 7027",
+      "title": "The Beatles - Sgt. Pepper's Lonely Hearts Club Band",
+      "thumb": "https://i.discogs.com/3_KQZEZyR5eQ8s5d56lHy_TWhifAN5IM_2G0ASTq0KU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjkx/MDk0LTE3ODM1NTcy/OTgtMjA4Mi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/Ru0e2Vbd64Plgff28BPfAfI8R7CJKmfBIMJRmCbWsSc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjkx/MDk0LTE3ODM1NTcy/OTgtMjA4Mi5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/14291094",
+      "community": {
+        "want": 608,
+        "have": 885
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Special Cut",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "US",
+      "year": "2017",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Parlophone",
+        "Capitol Records",
+        "Apple Records",
+        "Universal Music Enterprises",
+        "Calderstone Productions Limited",
+        "Calderstone Productions Limited",
+        "Capitol Records",
+        "Capitol Records",
+        "Apple Corps Ltd.",
+        "Quality Record Pressings",
+        "Abbey Road Studios",
+        "EMI Studios",
+        "Regent Sound Studios"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Rock & Roll",
+        "Psychedelic Rock"
+      ],
+      "id": 13984943,
+      "barcode": [
+        "6 02567 09834 8",
+        "602567098348",
+        "LC01846",
+        "B0027772-01 A",
+        "B0027772-01 B",
+        "B0027772-01 Az  Miles * Abbey Road 1/2 Speed. Room 30",
+        "B0027772-01 Bz  Miles * Abbey Road 1/2 Speed. Room 30"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 23934,
+      "master_url": "https://api.discogs.com/masters/23934",
+      "uri": "/release/13984943-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+      "catno": "PCS 7027",
+      "title": "The Beatles - Sgt. Pepper's Lonely Hearts Club Band",
+      "thumb": "https://i.discogs.com/2uRrYQ_y5XamVIM-oNf7zZfF09oKb7hOvBu05GTTtls/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTg0/OTQzLTE1NzU5MDM1/NTItNjQzNi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/iMmPYMVOf7CL1OjPnYS2mkjDVbrmeC442drL3HfZOx4/rs:fit/g:sm/q:90/h:569/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTg0/OTQzLTE1NzU5MDM1/NTItNjQzNi5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/13984943",
+      "community": {
+        "want": 1100,
+        "have": 9592
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "½ Speed Master, 180 Gram, Anniversary Edition, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "US",
+      "genre": [
+        "Rock"
+      ],
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "style": [
+        "Rock & Roll",
+        "Psychedelic Rock"
+      ],
+      "id": 38763819,
+      "label": [
+        "Parlophone",
+        "Capitol Records",
+        "Apple Records",
+        "Universal Music Enterprises",
+        "Calderstone Productions Limited",
+        "Calderstone Productions Limited",
+        "Capitol Records",
+        "Capitol Records",
+        "Apple Corps Ltd.",
+        "Abbey Road Studios",
+        "GZ Media"
+      ],
+      "type": "release",
+      "barcode": [
+        "6 02567 09834 8",
+        "602567098348",
+        "LC01846",
+        "B0027772-01 A",
+        "B0027772-01 B",
+        "165018E1 1130185 5745539-A  MILES. ABBEY ROAD ½ SPEED. ROOM 30.",
+        "165018E2 1115081 5745539-B  MILES. ABBEY ROAD ½ SPEED. ROOM 30."
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 23934,
+      "master_url": "https://api.discogs.com/masters/23934",
+      "uri": "/release/38763819-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+      "catno": "PCS 7027",
+      "title": "The Beatles - Sgt. Pepper's Lonely Hearts Club Band",
+      "thumb": "",
+      "cover_image": "https://st.discogs.com/0c2ca1cdf60cebe92703e937132539d8c678ec2a/images/spacer.gif",
+      "resource_url": "https://api.discogs.com/releases/38763819",
+      "community": {
+        "want": 24,
+        "have": 3
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "½ Speed Master, 180 Gram, Anniversary Edition, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "USA & Canada",
+      "year": "2017",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Parlophone",
+        "Capitol Records",
+        "Apple Records",
+        "Universal Music Enterprises",
+        "Calderstone Productions Limited",
+        "Calderstone Productions Limited",
+        "Capitol Records",
+        "Capitol Records",
+        "Apple Corps Ltd.",
+        "Abbey Road Studios",
+        "GZ Media"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Rock & Roll",
+        "Psychedelic Rock"
+      ],
+      "id": 18996610,
+      "barcode": [
+        "6 02567 09834 8",
+        "602567098348",
+        "LC01846",
+        "B0027772-01 A",
+        "B0027772-01 B",
+        "0602557455397 A MILES ABBEY ROAD RM 30 HALF SPEED MPO 165018E1/A5 5745539-A",
+        "MILES ABBEY ROAD 1/2 SPEED ROOM 30 165018E2/B1 5745539-B"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 23934,
+      "master_url": "https://api.discogs.com/masters/23934",
+      "uri": "/release/18996610-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+      "catno": "PCS 7027",
+      "title": "The Beatles - Sgt. Pepper's Lonely Hearts Club Band",
+      "thumb": "https://i.discogs.com/u2uEED_lYJ7ciKqhDiQwYfnFTfG9f--Sx_OU3xmtNro/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTk2/NjEwLTE2MjMxMDEz/MTEtODU3Ny5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/xZfTmCvi9wxuM3rQbxApqGqO-EqtK7ygtjwvBnqK2do/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTk2/NjEwLTE2MjMxMDEz/MTEtODU3Ny5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/18996610",
+      "community": {
+        "want": 534,
+        "have": 2198
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "½ Speed Master, 180 Gram, Anniversary Edition, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "year": "2017",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Universal Music Group International",
+        "Apple Records",
+        "Parlophone",
+        "Parlophone",
+        "EMI",
+        "Universal Music Group",
+        "Universal International Music B.V.",
+        "Calderstone Productions Limited",
+        "Apple Corps Ltd.",
+        "Calderstone Productions Limited",
+        "Apple Corps Ltd.",
+        "EMI Studios",
+        "Regent Sound Studios",
+        "Sony/ATV Music Publishing LLC",
+        "Abbey Road Studios",
+        "Optimal Media GmbH"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Rock & Roll",
+        "Psychedelic Rock",
+        "Pop Rock"
+      ],
+      "id": 22334011,
+      "barcode": [
+        "6 02567 09834 8",
+        "602567098348",
+        "LC01846",
+        "5745539 BH71657-01 A1 MILES. ABBEY ROAD 1/2 SPEED.",
+        "5745539 BH71657-01 B1 MILES. ABBEY ROAD 1/2 SPEED.",
+        "5745539 BH71657-01 A2 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30",
+        "5745539 BH71657-01 B2 MILES. ABBEY ROAD 1/2 SPEED. ROOM 30"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 23934,
+      "master_url": "https://api.discogs.com/masters/23934",
+      "uri": "/release/22334011-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+      "catno": "0602567098348",
+      "title": "The Beatles - Sgt. Pepper's Lonely Hearts Club Band",
+      "thumb": "https://i.discogs.com/hNsW2l2JdBapvfrMyzopCNTjP6D-yGXsIxgKor9E3C4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzM0/MDExLTE2NDYwNDgz/MzQtMjAxNy5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/zItMxozBaW5OZwHuOiAveb7pULRxdYcqOjgpdM4cLXE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzM0/MDExLTE2NDYwNDgz/MzQtMjAxNy5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/22334011",
+      "community": {
+        "want": 491,
+        "have": 2477
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Remix, ½ Speed Master, 180 Gram, 50th Anniversary Edition, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "year": "2021",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Repress",
+        "Stereo"
+      ],
+      "label": [
+        "Parlophone",
+        "Apple Records",
+        "Universal Music Group International",
+        "Parlophone",
+        "Calderstone Productions Limited",
+        "Universal Music Group",
+        "Apple Corps Ltd.",
+        "Calderstone Productions Limited",
+        "Apple Corps Ltd.",
+        "Universal International Music B.V.",
+        "EMI Studios Abbey Road",
+        "MPO",
+        "Sony/ATV Music Publishing LLC",
+        "Abbey Road Studios"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Rock & Roll",
+        "Psychedelic Rock"
+      ],
+      "id": 22397635,
+      "barcode": [
+        "6 02567 09834 8",
+        "602567098348",
+        "LC01846",
+        "PCS 7027 602567098348",
+        "© 2017",
+        "MILES ABBEY ROAD. RM30. HALF SPEED. MPO 0602557455397 A {[MPO logo] 21 245542 A",
+        "MPO {[MPO logo] 21 245691} 0602557455397 B",
+        "MILES ABBEY ROAD. RM30. HALF SPEED. MPO 0602557455397 A {[MPO logo] 21 246653 A",
+        "MPO {[MPO logo] 21 246576} 0602557455397 B",
+        "MILES ABBEY ROAD. RM30. HALF SPEED. MPO 0602557455397 A {[MPO logo] 21 245495",
+        "MPO {[MPO logo] 21 243276} 0602557455397 B",
+        "MILES ABBEY ROAD. RM30. HALF SPEED. MPO 0602557455397 A {[MPO logo]® 20 175791 A",
+        "MPO {[MPO logo]® 21 245414} 0602557455397 B"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": true
+      },
+      "master_id": 23934,
+      "master_url": "https://api.discogs.com/masters/23934",
+      "uri": "/release/22397635-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+      "catno": "0602567098348",
+      "title": "The Beatles - Sgt. Pepper's Lonely Hearts Club Band",
+      "thumb": "https://i.discogs.com/UNDBTrEbKR-Jc9kfdT6onoaWY1kU3LnbRUT7V3PX61c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzk3/NjM1LTE2NTc4MzA5/MzYtNTYyMS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/uL6sdEhoY6aVaj04ofmCLeg6otQKYzdzC71pj9PAz0I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzk3/NjM1LTE2NTc4MzA5/MzYtNTYyMS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/22397635",
+      "community": {
+        "want": 1310,
+        "have": 5822
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Anniversary Edition, New Mix, ½-Speed Mastered, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Repress",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "US",
+      "year": "2017",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Special Cut",
+        "Stereo"
+      ],
+      "label": [
+        "Capitol Records",
+        "Apple Records",
+        "Parlophone",
+        "Universal Music Enterprises",
+        "Calderstone Productions Limited",
+        "Calderstone Productions Limited",
+        "Capitol Records",
+        "Capitol Records",
+        "Apple Corps Ltd.",
+        "Quality Record Pressings",
+        "Abbey Road Studios",
+        "Optimal Media GmbH"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Rock & Roll",
+        "Psychedelic Rock"
+      ],
+      "id": 11281453,
+      "barcode": [
+        "6 02567 09834 8",
+        "602567098348",
+        "LC01846",
+        "PCS 7027",
+        "B0027772-01 A",
+        "B0027772-01 B",
+        "5745539 BH71657-01 A1 6709834 SBM1 MILES. ABBEY ROAD 1/2 SPEED.",
+        "5745539 BH71657-01 B1 6709834 SBM1 MILES. ABBEY ROAD 1/2 SPEED.",
+        "5745539 BH71657-01 A1 6709834 A1 MILES. ABBEY ROAD 1/2 SPEED.",
+        "5745539 BH71657-01 B1 MILES. ABBEY ROAD 1/2 SPEED. 6709834 B1 "
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 23934,
+      "master_url": "https://api.discogs.com/masters/23934",
+      "uri": "/release/11281453-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+      "catno": "B0027772-01",
+      "title": "The Beatles - Sgt. Pepper's Lonely Hearts Club Band",
+      "thumb": "https://i.discogs.com/E5zXQ31FzPnchg0a5Wy0eSjm1UTnT0Bf77MyxTQpjec/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjgx/NDUzLTE1MjgwODUw/NTQtNjY2Mi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/nbKbKE0RqImaihguVRO88OZI5CFaX0wiabnwE4SAInk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjgx/NDUzLTE1MjgwODUw/NTQtNjY2Mi5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/11281453",
+      "community": {
+        "want": 1555,
+        "have": 9204
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Remix, ½ Speed Master, 180 Gram, 50th Anniversary Edition, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Special Cut",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "year": "2019",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Repress",
+        "Stereo"
+      ],
+      "label": [
+        "Parlophone",
+        "Apple Records",
+        "Universal Music Group International",
+        "Parlophone",
+        "Calderstone Productions Limited",
+        "Universal Music Group",
+        "Apple Corps Ltd.",
+        "Calderstone Productions Limited",
+        "Apple Corps Ltd.",
+        "Universal International Music B.V.",
+        "EMI Studios Abbey Road",
+        "Abbey Road Studios",
+        "Abbey Road Studios",
+        "MPO",
+        "Sony/ATV Music Publishing LLC"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Psychedelic Rock",
+        "Pop Rock"
+      ],
+      "id": 14066877,
+      "barcode": [
+        "6 02567 09834 8",
+        "602567098348",
+        "LC01846",
+        "Sdrm Biem",
+        "SDRM BIEM",
+        "0602557455397 A MILES ABBEY ROAD. RM30. HALF SPEED. [MPO logo]® 19 106923 MPO",
+        "0602557455397 B [MPO logo]® 19 106882 MPO",
+        "0602557455397 A [MPO logo]® 19 107063 MILES ABBEY ROAD. RM30. HALF SPEED. MPO",
+        "0602557455397 B [MPO logo]® 19 106865 MPO",
+        "0602557455397 A MILES ABBEY ROAD RM30 HALF SPEED [MPO logo]® 19 107100 MPO",
+        "0602557455397 B [MPO logo]® 19 106921 MPO",
+        "0602557455397 A MILES ABBEY ROAD RM30 HALF SPEED [MPO logo]® 19 106853 MPO",
+        "0602557455397 B [MPO logo]® 19 106852 MPO"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 23934,
+      "master_url": "https://api.discogs.com/masters/23934",
+      "uri": "/release/14066877-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+      "catno": "0602567098348",
+      "title": "The Beatles - Sgt. Pepper's Lonely Hearts Club Band",
+      "thumb": "https://i.discogs.com/I4BlQ29a--g_r0sgoeMwVy6K-OuZZYY1nXDMLLEd-TI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDY2/ODc3LTE1NjkxNDE0/NTItMjIwMy5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/8ip15XThypsgvM_tt0V9Ngnp4RgJ5l3PdSgX6HSlRuI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDY2/ODc3LTE1NjkxNDE0/NTItMjIwMy5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/14066877",
+      "community": {
+        "want": 904,
+        "have": 2366
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "New Mix, ½-Speed Mastered, Anniversary Edition, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Repress",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "year": "2020",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Parlophone",
+        "Apple Records",
+        "Universal Music Group International",
+        "Parlophone",
+        "Calderstone Productions Limited",
+        "Universal Music Group",
+        "Apple Corps Ltd.",
+        "Calderstone Productions Limited",
+        "Apple Corps Ltd.",
+        "Universal International Music B.V.",
+        "Abbey Road Studios",
+        "MPO",
+        "Sony/ATV Music Publishing LLC",
+        "Abbey Road Studios"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Rock & Roll",
+        "Psychedelic Rock"
+      ],
+      "id": 15509854,
+      "barcode": [
+        "6 02567 09834 8",
+        "602567098348",
+        "LC01846",
+        "PCS 7027 602567098348",
+        "© 2017",
+        "0602557455397 A  {[MPO logo] 20 150133} A MILES ABBEY ROAD. RM30. HALF SPEED.",
+        "0602557455397 B {[MPO logo] 20 150220}",
+        "0602557455397 A  {[MPO logo]Ⓡ20 165506} A MILES ABBEY ROAD • RM30. HALF SPEED. MPO",
+        "0602557455397 B {[MPO logo]Ⓡ20 165039} MPO",
+        "MPO 0602557455397 A  {[MPO logo]Ⓡ 20 150113} A MILES ABBEY ROAD. RM30. HALF SPEED.",
+        "MPO 0602557455397 B {[MPO logo]Ⓡ 20 150220}",
+        "0602557455397 A  {[MPO logo]Ⓡ20 150219} A MILES ABBEY ROAD • RM30. HALF SPEED. MPO",
+        "0602557455397 B {[MPO logo]Ⓡ20 150220} MPO",
+        "0602557455397 A  {[MPO logo]Ⓡ20 166021} MILES ABBEY ROAD • RM30. HALF SPEED. ",
+        "0602557455397 B {[MPO logo]Ⓡ20 165507} MPO",
+        "0602557455397 A  {[MPO logo]Ⓡ20 175157} MILES ABBEY ROAD • RM30. HALF SPEED.",
+        "0602557455397 B {[MPO logo]Ⓡ20 175526} MPO",
+        "0602557455397 A  {[MPO logo]Ⓡ20 174623} MILES ABBEY ROAD • RM30. HALF SPEED.",
+        "0602557455397 B {[MPO logo]Ⓡ20 174622} MPO",
+        "0602557455397 A {[MPO logo]Ⓡ20 174885} MILES ABBEY ROAD • RM30. HALF SPEED.",
+        "0602557455397 B {[MPO logo]Ⓡ20 174601} MPO",
+        "0602557455397 A {[MPO logo]Ⓡ20 176077} MILES ABBEY ROAD • RM30. HALF SPEED.",
+        "0602557455397 B {[MPO logo]Ⓡ20 176076} MPO",
+        "0602557455397 A {[MPO logo]Ⓡ20 174671} MILES ABBEY ROAD • RM30. HALF SPEED.",
+        "0602557455397 B {[MPO logo]Ⓡ20 175466} MPO"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 23934,
+      "master_url": "https://api.discogs.com/masters/23934",
+      "uri": "/release/15509854-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+      "catno": "0602567098348",
+      "title": "The Beatles - Sgt. Pepper's Lonely Hearts Club Band",
+      "thumb": "https://i.discogs.com/TQCLBoaDywRM7M5iQq6D0twcnUDlWiauieFIDuW17xk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTA5/ODU0LTE1OTI3Mzg0/NTYtODQzMC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/n6h1XrB8KOr10gZBOaSWDa4I3b5QOJM7TXbnbINbFt8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTA5/ODU0LTE1OTI3Mzg0/NTYtODQzMC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/15509854",
+      "community": {
+        "want": 1026,
+        "have": 1959
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "New Mix, ½-Speed Mastered, Anniversary Edition, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "year": "2017",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Stereo"
+      ],
+      "label": [
+        "Apple Records",
+        "Universal Music Group International",
+        "Parlophone",
+        "Parlophone",
+        "Calderstone Productions Limited",
+        "Universal Music Group",
+        "Apple Corps Ltd.",
+        "Calderstone Productions Limited",
+        "Apple Corps Ltd.",
+        "Universal International Music B.V.",
+        "EMI Studios Abbey Road",
+        "Abbey Road Studios",
+        "Abbey Road Studios",
+        "MPO",
+        "Sony/ATV Music Publishing LLC"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Psychedelic Rock",
+        "Pop Rock"
+      ],
+      "id": 11281442,
+      "barcode": [
+        "6 02567 09834 8",
+        "602567098348",
+        "LC01846",
+        "MILES ABBEY ROAD. RM 30. HALF SPEED.",
+        "0602557455397 A MILES ABBEY ROAD RM30 HALF SPEED MPO ",
+        "0602557455397 B MPO",
+        "0602557455397 A MILES ABBEY ROAD • RM30 . HALF SPEED. MPO 19",
+        "0602557455397 B MPO 27",
+        "0602557455397 A MILES ABBEY ROAD. RM30. HALF SPEED. {[MPO logo] 18 04248} MPO",
+        "0602557455397 B {[MPO logo] 18 04978} MPO",
+        "Sdrm Biem",
+        "SDRM BIEM",
+        "0602557455397 A MILES ABBEY ROAD RM 30 HALF SPEED {[MPO logo] 18 04284} MPO",
+        "0602557455397 B  {[MPO logo] 18 04628} MPO",
+        "0602557455397 A MILES ABBEY ROAD RM30 HALF SPEED MPO",
+        "0602557455397 B {[MPO logo] 20 173326} MPO",
+        "0602557455397 A MILES ABBEY ROAD. RM30. HALF SPEED. {[MPO logo] 18 04824} MPO",
+        "0602557455397 B  {[MPO logo] 18 04735} MPO",
+        "0602557455397 A {[MPO logo] 21246721} MILES ABBEY ROAD. RM30. HALF SPEED. MPO",
+        "0602557455397 B {[MPO logo] 21246904} MPO"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 23934,
+      "master_url": "https://api.discogs.com/masters/23934",
+      "uri": "/release/11281442-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+      "catno": "0602567098348",
+      "title": "The Beatles - Sgt. Pepper's Lonely Hearts Club Band",
+      "thumb": "https://i.discogs.com/Ln51uJI27uTWF_3N3eW5yVeDXYu0Iu-9mMK914bv1vY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjgx/NDQyLTE1MjUyNjAw/NzQtMjcxNi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/ON7s-80IBDGuEQdZDce6RxB7gSzmA9WU4wVOXPAZZD8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjgx/NDQyLTE1MjUyNjAw/NzQtMjcxNi5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/11281442",
+      "community": {
+        "want": 1151,
+        "have": 7043
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "New Mix, ½-Speed Mastered, Anniversary Edition, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "US",
+      "year": "2021",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Repress",
+        "Stereo"
+      ],
+      "label": [
+        "Parlophone",
+        "Capitol Records",
+        "Apple Records",
+        "Universal Music Enterprises",
+        "Calderstone Productions Limited",
+        "Calderstone Productions Limited",
+        "Capitol Records",
+        "Capitol Records",
+        "Apple Corps Ltd.",
+        "Abbey Road Studios",
+        "GZ Media"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Rock & Roll",
+        "Psychedelic Rock"
+      ],
+      "id": 23807594,
+      "barcode": [
+        "6 02567 09834 8",
+        "LC01846",
+        "B0027772-01 A",
+        "B0027772-01 B",
+        "165018E1 1134994 5745539-A MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "165018E2 1172685 5745539-B MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "165018E1 1123664 5745539-A MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "165018E2 1120770 5745539-B MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "165018E1 1134994 5745539-A MILES. ABBEY ROAD. 1/2 SPEED. ROOM 30.",
+        "165018E2/B1 1034613 5745539-B MILES. ABBEY ROAD. 1/2 SPEED. ROOM 30.",
+        "165018E1 1202022 5745539-A MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "165018E2 1199746 5745539-B MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "165018E1 1134994 5745539-A MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+        "165018E2 1131084 5745539-B MILES. ABBEY ROAD 1/2 SPEED. ROOM 30."
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 23934,
+      "master_url": "https://api.discogs.com/masters/23934",
+      "uri": "/release/23807594-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+      "catno": "PCS 7027",
+      "title": "The Beatles - Sgt. Pepper's Lonely Hearts Club Band",
+      "thumb": "https://i.discogs.com/LXyXES1unDDyeLRLlqFnm6yUYxh1yKX16yF9_cZqx4s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE3ODg5Mjcz/NjItMjY3NS5wbmc.jpeg",
+      "cover_image": "https://i.discogs.com/-YsLLLxIbzKQTvIqAyk5P_pb8KkbZ5X0XyOPDMy1vcQ/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE3ODg5Mjcz/NjItMjY3NS5wbmc.jpeg",
+      "resource_url": "https://api.discogs.com/releases/23807594",
+      "community": {
+        "want": 527,
+        "have": 1775
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "½ Speed Master, 180 Gram, Anniversary Edition, Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Repress",
+            "Stereo"
+          ]
+        }
+      ]
+    }
+  ]
+}

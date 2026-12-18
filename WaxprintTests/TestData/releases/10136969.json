@@ -1,0 +1,386 @@
+{
+  "id": 10136969,
+  "status": "Accepted",
+  "year": 2017,
+  "resource_url": "https://api.discogs.com/releases/10136969",
+  "uri": "https://www.discogs.com/release/10136969-John-Coltrane-A-Love-Supreme",
+  "artists": [
+    {
+      "name": "John Coltrane",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 97545,
+      "resource_url": "https://api.discogs.com/artists/97545",
+      "thumbnail_url": "https://i.discogs.com/a2drwcEJd6TBMdwaPuexLJmVTK4r6pdq0oM8Eznrjl8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk3NTQ1/LTE3MzQyNDM2ODQt/NjM2MC5qcGVn.jpeg"
+    }
+  ],
+  "artists_sort": "John Coltrane",
+  "labels": [
+    {
+      "name": "Audio Clarity",
+      "catno": "ACL 0001",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 1211069,
+      "resource_url": "https://api.discogs.com/labels/1211069",
+      "thumbnail_url": "https://i.discogs.com/jgZTLP4cPsz9UZPbi-LT1SFDKSJn3ABFL2d7glygKdA/rs:fit/g:sm/q:90/h:321/w:353/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMTEw/NjktMTQ5MjUyNzcw/NS05OTEwLmpwZWc.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Audio Clarity",
+      "catno": "",
+      "entity_type": "13",
+      "entity_type_name": "Phonographic Copyright (p)",
+      "id": 1211069,
+      "resource_url": "https://api.discogs.com/labels/1211069",
+      "thumbnail_url": "https://i.discogs.com/jgZTLP4cPsz9UZPbi-LT1SFDKSJn3ABFL2d7glygKdA/rs:fit/g:sm/q:90/h:321/w:353/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMTEw/NjktMTQ5MjUyNzcw/NS05OTEwLmpwZWc.jpeg"
+    },
+    {
+      "name": "Audio Clarity",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 1211069,
+      "resource_url": "https://api.discogs.com/labels/1211069",
+      "thumbnail_url": "https://i.discogs.com/jgZTLP4cPsz9UZPbi-LT1SFDKSJn3ABFL2d7glygKdA/rs:fit/g:sm/q:90/h:321/w:353/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMTEw/NjktMTQ5MjUyNzcw/NS05OTEwLmpwZWc.jpeg"
+    },
+    {
+      "name": "Universal Music Publishing",
+      "catno": "",
+      "entity_type": "21",
+      "entity_type_name": "Published By",
+      "id": 193558,
+      "resource_url": "https://api.discogs.com/labels/193558",
+      "thumbnail_url": "https://i.discogs.com/8JfQxX4GdfEjS770zVg2u_MNt5kHr8j0hBhuLa6D0XE/rs:fit/g:sm/q:90/h:176/w:286/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MzU1/OC0xMzg0NzQ0MDI5/LTk1NTIuanBlZw.jpeg"
+    },
+    {
+      "name": "GZ Media",
+      "catno": "154218E",
+      "entity_type": "17",
+      "entity_type_name": "Pressed By",
+      "id": 430654,
+      "resource_url": "https://api.discogs.com/labels/430654",
+      "thumbnail_url": "https://i.discogs.com/tsQO8Fa5vPMtcFal_YMkjrAm8fO6g9lwwTSN64t0mo8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzMDY1/NC0xNzUzMTExMDY1/LTM2ODcucG5n.jpeg"
+    },
+    {
+      "name": "Van Gelder Studio, Englewood Cliffs, New Jersey",
+      "catno": "",
+      "entity_type": "23",
+      "entity_type_name": "Recorded At",
+      "id": 274478,
+      "resource_url": "https://api.discogs.com/labels/274478",
+      "thumbnail_url": "https://i.discogs.com/0U9L5_GkK3GL6WS15zFQFOnV3hs9-0vLEhPXKdyAyBc/rs:fit/g:sm/q:90/h:486/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3NDQ3/OC0xMzQyMzMwMTAx/LTYwMzkuanBlZw.jpeg"
+    },
+    {
+      "name": "Viceroy (2)",
+      "catno": "",
+      "entity_type": "33",
+      "entity_type_name": "Designed At",
+      "id": 276933,
+      "resource_url": "https://api.discogs.com/labels/276933"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Unofficial Release",
+        "Stereo"
+      ]
+    }
+  ],
+  "data_quality": "Correct",
+  "community": {
+    "have": 3424,
+    "want": 768,
+    "rating": {
+      "count": 278,
+      "average": 4.51
+    },
+    "submitter": {
+      "username": "Vousk",
+      "resource_url": "https://api.discogs.com/users/Vousk"
+    },
+    "contributors": [
+      {
+        "username": "Vousk",
+        "resource_url": "https://api.discogs.com/users/Vousk"
+      },
+      {
+        "username": "phallancz",
+        "resource_url": "https://api.discogs.com/users/phallancz"
+      },
+      {
+        "username": "CD_WAREHOUSE_817",
+        "resource_url": "https://api.discogs.com/users/CD_WAREHOUSE_817"
+      },
+      {
+        "username": "G.t.D.",
+        "resource_url": "https://api.discogs.com/users/G.t.D."
+      },
+      {
+        "username": "separationend",
+        "resource_url": "https://api.discogs.com/users/separationend"
+      },
+      {
+        "username": "cliffonthemoon",
+        "resource_url": "https://api.discogs.com/users/cliffonthemoon"
+      },
+      {
+        "username": "Opdiner",
+        "resource_url": "https://api.discogs.com/users/Opdiner"
+      }
+    ],
+    "data_quality": "Correct",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2017-04-15T09:14:46-07:00",
+  "date_changed": "2020-05-27T07:52:11-07:00",
+  "num_for_sale": 0,
+  "lowest_price": null,
+  "master_id": 32287,
+  "master_url": "https://api.discogs.com/masters/32287",
+  "title": "A Love Supreme",
+  "country": "Russia",
+  "released": "2017",
+  "released_formatted": "2017",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "8 8939710700 0",
+      "description": "Stickered - text"
+    },
+    {
+      "type": "Barcode",
+      "value": "889397107000",
+      "description": "Stickered - scanned"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "ACL 0001-A",
+      "description": "Label side A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "ACL 0001-B",
+      "description": "Label side B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "154218E1/A",
+      "description": "Runout side A, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "154218E2/A",
+      "description": "Runout side B, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "154218E1/B",
+      "description": "Runout side A, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "154218E2/B",
+      "description": "Runout side B, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "154218E1/C",
+      "description": "Runout side A, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "154218E2/C",
+      "description": "Runout side B, variant 3"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=gta2GOqvjVE",
+      "title": "A Love Supreme, Pt. IV - Psalm",
+      "description": "Provided to YouTube by Universal Music Group\n\nA Love Supreme, Pt. IV - Psalm · John Coltrane\n\nA Love Supreme\n\n℗ 1965 UMG Recordings, Inc.\n\nReleased on: 1964-01-01\n\nProducer: George Douglas\nProducer: Bob Thiele\nProducer, Composer Lyricist: John Coltrane\nRe",
+      "duration": 423,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=vMCHDC2Lurk",
+      "title": "A Love Supreme, Pt. I – Acknowledgement",
+      "description": "Provided to YouTube by Universal Music Group\n\nA Love Supreme, Pt. I – Acknowledgement · John Coltrane\n\nA Love Supreme\n\n℗ 1965 UMG Recordings, Inc.\n\nReleased on: 1964-01-01\n\nProducer: John Coltrane\nProducer: Bob Thiele\nProducer: George Douglas\nAssociated  ",
+      "duration": 463,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=ll3CMgiUPuU",
+      "title": "John Coltrane - A Love Supreme [Full Album] (1965)",
+      "description": "Please Like, Comment & Subscribe.\nIf you like this album, please consider buying it. Enjoy!\nFeel free to leave an album request in the comments :-) [Tracklist below]\n\nPart I - Acknowledgement 0:00\nPart II - Resolution 7:42\nPart III - Pursuance 15:02\nPart ",
+      "duration": 0,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=hIZFqMR1cuM",
+      "title": "A Love Supreme, Pt. II -  Resolution",
+      "description": "Provided to YouTube by Universal Music Group\n\nA Love Supreme, Pt. II -  Resolution · John Coltrane\n\nA Love Supreme\n\n℗ 1965 UMG Recordings, Inc.\n\nReleased on: 1964-01-01\n\nProducer: Bob Thiele\nProducer: George Douglas\nComposer: John Coltrane\n\nAuto-generated",
+      "duration": 438,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=aGT7AFCTpzU",
+      "title": "A Love Supreme, Pt. III - Pursuance",
+      "description": "Provided to YouTube by Universal Music Group\n\nA Love Supreme, Pt. III - Pursuance · John Coltrane\n\nA Love Supreme\n\n℗ 1965 UMG Recordings, Inc.\n\nReleased on: 1964-01-01\n\nComposer, Producer: John Coltrane\nProducer: Bob Thiele\nProducer: George Douglas\nRecord",
+      "duration": 0,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Jazz"
+  ],
+  "styles": [],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Part I - Acknowledgement",
+      "duration": ""
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Part II - Resolution",
+      "duration": ""
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Part III - Pursuance",
+      "duration": ""
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Part IV - Psalm",
+      "duration": ""
+    }
+  ],
+  "extraartists": [
+    {
+      "name": "Jimmy Garrison",
+      "anv": "",
+      "join": "",
+      "role": "Bass",
+      "tracks": "",
+      "id": 254065,
+      "resource_url": "https://api.discogs.com/artists/254065"
+    },
+    {
+      "name": "George Gray (3)",
+      "anv": "",
+      "join": "",
+      "role": "Design [Cover Design]",
+      "tracks": "",
+      "id": 1985311,
+      "resource_url": "https://api.discogs.com/artists/1985311"
+    },
+    {
+      "name": "Elvin Jones",
+      "anv": "",
+      "join": "",
+      "role": "Drums",
+      "tracks": "",
+      "id": 135885,
+      "resource_url": "https://api.discogs.com/artists/135885"
+    },
+    {
+      "name": "Rudy Van Gelder",
+      "anv": "",
+      "join": "",
+      "role": "Engineer",
+      "tracks": "",
+      "id": 252966,
+      "resource_url": "https://api.discogs.com/artists/252966"
+    },
+    {
+      "name": "McCoy Tyner",
+      "anv": "",
+      "join": "",
+      "role": "Piano",
+      "tracks": "",
+      "id": 10620,
+      "resource_url": "https://api.discogs.com/artists/10620"
+    },
+    {
+      "name": "Bob Thiele",
+      "anv": "",
+      "join": "",
+      "role": "Producer, Photography By",
+      "tracks": "",
+      "id": 253353,
+      "resource_url": "https://api.discogs.com/artists/253353"
+    },
+    {
+      "name": "John Coltrane",
+      "anv": "",
+      "join": "",
+      "role": "Written-By, Tenor Saxophone",
+      "tracks": "",
+      "id": 97545,
+      "resource_url": "https://api.discogs.com/artists/97545"
+    }
+  ],
+  "images": [
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/JVVWJpZp2nnkJ4vXrqCZMUFr0tVZB-CPYKW5JQ8qths/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NTUtNjQ2Ny5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/JVVWJpZp2nnkJ4vXrqCZMUFr0tVZB-CPYKW5JQ8qths/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NTUtNjQ2Ny5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/-mXir1-Lpo5uSZzR-hkz0EvToCgBUvkDYaPUuqmGJBc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NTUtNjQ2Ny5qcGVn.jpeg",
+      "width": 598,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/epUTPTPqzr-z4rAkZoDIioKGPUcTeMdFDdbg0BEq--k/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NTEtODE4My5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/epUTPTPqzr-z4rAkZoDIioKGPUcTeMdFDdbg0BEq--k/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NTEtODE4My5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/nJ8qoReEHfUMUYGbk6Us90sgcoAW1gHFpXDPD05WEYA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NTEtODE4My5qcGVn.jpeg",
+      "width": 600,
+      "height": 572
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/xeZHh8l0WZD-_WxM1F3iWnVMgDdd9gIZzx0cAKbEfdQ/rs:fit/g:sm/q:90/h:282/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/MjItNTQ2NS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/xeZHh8l0WZD-_WxM1F3iWnVMgDdd9gIZzx0cAKbEfdQ/rs:fit/g:sm/q:90/h:282/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/MjItNTQ2NS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/uQ0aqVzdO7rtnvVaWHoAYTTL2x6tZQWzGpuybrY1AuQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/MjItNTQ2NS5qcGVn.jpeg",
+      "width": 600,
+      "height": 282
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/KceNL5ryEP_m4kBXRwPh2A6pQ7gFfu8ahkIb31OiQ-I/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NjgtODc5Ni5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/KceNL5ryEP_m4kBXRwPh2A6pQ7gFfu8ahkIb31OiQ-I/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NjgtODc5Ni5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/ZUI9BPwI3qUgvKRn7ezOR4u70ofWvH00Noi214e4-uQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NjgtODc5Ni5qcGVn.jpeg",
+      "width": 583,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/NYi9KR9-NGnRnmC_uFV4cbTv7mICS8h6pv0frlAb558/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NzEtMjg0Mi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/NYi9KR9-NGnRnmC_uFV4cbTv7mICS8h6pv0frlAb558/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NzEtMjg0Mi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/zyLloTfjNjUTyJKdnaIizfKSU0wujdJspB4qc4xVS_E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NzEtMjg0Mi5qcGVn.jpeg",
+      "width": 583,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/-mXir1-Lpo5uSZzR-hkz0EvToCgBUvkDYaPUuqmGJBc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM2/OTY5LTE0OTIyNzI5/NTUtNjQ2Ny5qcGVn.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": true,
+  "is_offensive": false
+}

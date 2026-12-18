@@ -1,0 +1,884 @@
+{
+  "id": 23807594,
+  "status": "Accepted",
+  "year": 2021,
+  "resource_url": "https://api.discogs.com/releases/23807594",
+  "uri": "https://www.discogs.com/release/23807594-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
+  "artists": [
+    {
+      "name": "The Beatles",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 82730,
+      "resource_url": "https://api.discogs.com/artists/82730",
+      "thumbnail_url": "https://i.discogs.com/txwfZBYDvdK2_f0o4rsQXNbsGS4IQS9U0LmGybWMLh8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgyNzMw/LTE0MTk3MTQ5ODgt/OTY3NS5qcGVn.jpeg"
+    }
+  ],
+  "artists_sort": "Beatles, The",
+  "labels": [
+    {
+      "name": "Parlophone",
+      "catno": "PCS 7027",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 2294,
+      "resource_url": "https://api.discogs.com/labels/2294",
+      "thumbnail_url": "https://i.discogs.com/sSHvafK_7vhXYlIb4uG3obiCcc90uaIuTpImRS8a5LU/rs:fit/g:sm/q:90/h:554/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyOTQt/MTYxNTE5Njk3OS03/NTM4LmpwZWc.jpeg"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "B0027772-01",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 654,
+      "resource_url": "https://api.discogs.com/labels/654",
+      "thumbnail_url": "https://i.discogs.com/jOm50Ncnop3VOhKg0rYbdvq7epxn5mnXdOWfVQNjOBg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1NC0x/NzgxODU0Mzk3LTU2/MzcuanBlZw.jpeg"
+    },
+    {
+      "name": "Apple Records",
+      "catno": "B0027772-01",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 25693,
+      "resource_url": "https://api.discogs.com/labels/25693",
+      "thumbnail_url": "https://i.discogs.com/-8y5EP9e3iReEkjpgSA5UbWbIMWobsFcRpc_yX6Lczs/rs:fit/g:sm/q:90/h:253/w:245/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1Njkz/LTExMzgwMjc3MjUu/anBlZw.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Universal Music Enterprises",
+      "catno": "",
+      "entity_type": "4",
+      "entity_type_name": "Record Company",
+      "id": 276180,
+      "resource_url": "https://api.discogs.com/labels/276180",
+      "thumbnail_url": "https://i.discogs.com/sUobPfry1gSRuIE5eNUFsXRF4l_cL-IIZxpmBx0bQ40/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3NjE4/MC0xNTI4NTUyNTU3/LTk1NDkuanBlZw.jpeg"
+    },
+    {
+      "name": "Calderstone Productions Limited",
+      "catno": "",
+      "entity_type": "13",
+      "entity_type_name": "Phonographic Copyright (p)",
+      "id": 601924,
+      "resource_url": "https://api.discogs.com/labels/601924"
+    },
+    {
+      "name": "Calderstone Productions Limited",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 601924,
+      "resource_url": "https://api.discogs.com/labels/601924"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "",
+      "entity_type": "9",
+      "entity_type_name": "Distributed By",
+      "id": 654,
+      "resource_url": "https://api.discogs.com/labels/654",
+      "thumbnail_url": "https://i.discogs.com/jOm50Ncnop3VOhKg0rYbdvq7epxn5mnXdOWfVQNjOBg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1NC0x/NzgxODU0Mzk3LTU2/MzcuanBlZw.jpeg"
+    },
+    {
+      "name": "Capitol Records",
+      "catno": "",
+      "entity_type": "10",
+      "entity_type_name": "Manufactured By",
+      "id": 654,
+      "resource_url": "https://api.discogs.com/labels/654",
+      "thumbnail_url": "https://i.discogs.com/jOm50Ncnop3VOhKg0rYbdvq7epxn5mnXdOWfVQNjOBg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1NC0x/NzgxODU0Mzk3LTU2/MzcuanBlZw.jpeg"
+    },
+    {
+      "name": "Apple Corps Ltd.",
+      "catno": "",
+      "entity_type": "14",
+      "entity_type_name": "Copyright (c)",
+      "id": 264315,
+      "resource_url": "https://api.discogs.com/labels/264315",
+      "thumbnail_url": "https://i.discogs.com/HK4dbVMbNQ7jZ1l_MWDqMGGw7YNo1cXcu9Qj0yxw7Xk/rs:fit/g:sm/q:90/h:600/w:395/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NDMx/NS0xNTQyODc0NzA1/LTg5NTQucG5n.jpeg"
+    },
+    {
+      "name": "Abbey Road Studios",
+      "catno": "",
+      "entity_type": "30",
+      "entity_type_name": "Lacquer Cut At",
+      "id": 217694,
+      "resource_url": "https://api.discogs.com/labels/217694",
+      "thumbnail_url": "https://i.discogs.com/XDYTZcjSSoTI3eUuMARX4Yjr7f6Ajl1tGgCYQr24Qms/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxNzY5/NC0xNTI0Njg3MDc3/LTM2NzEucG5n.jpeg"
+    },
+    {
+      "name": "GZ Media",
+      "catno": "165018E",
+      "entity_type": "44",
+      "entity_type_name": "Plated At",
+      "id": 430654,
+      "resource_url": "https://api.discogs.com/labels/430654",
+      "thumbnail_url": "https://i.discogs.com/tsQO8Fa5vPMtcFal_YMkjrAm8fO6g9lwwTSN64t0mo8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzMDY1/NC0xNzUzMTExMDY1/LTM2ODcucG5n.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Repress",
+        "Stereo"
+      ],
+      "text": "½ Speed Master, 180 Gram, Anniversary Edition, Gatefold"
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 1776,
+    "want": 567,
+    "rating": {
+      "count": 159,
+      "average": 4.79
+    },
+    "submitter": {
+      "username": "jbacus",
+      "resource_url": "https://api.discogs.com/users/jbacus"
+    },
+    "contributors": [
+      {
+        "username": "jbacus",
+        "resource_url": "https://api.discogs.com/users/jbacus"
+      },
+      {
+        "username": "AlbertoSNM",
+        "resource_url": "https://api.discogs.com/users/AlbertoSNM"
+      },
+      {
+        "username": "barcafan0690",
+        "resource_url": "https://api.discogs.com/users/barcafan0690"
+      },
+      {
+        "username": "WeDiveAtDawn",
+        "resource_url": "https://api.discogs.com/users/WeDiveAtDawn"
+      },
+      {
+        "username": "michael_c",
+        "resource_url": "https://api.discogs.com/users/michael_c"
+      },
+      {
+        "username": "thekxngofspades",
+        "resource_url": "https://api.discogs.com/users/thekxngofspades"
+      },
+      {
+        "username": "Calamitous1",
+        "resource_url": "https://api.discogs.com/users/Calamitous1"
+      },
+      {
+        "username": "tour1",
+        "resource_url": "https://api.discogs.com/users/tour1"
+      },
+      {
+        "username": "jmsdvdp",
+        "resource_url": "https://api.discogs.com/users/jmsdvdp"
+      },
+      {
+        "username": "beatrhay",
+        "resource_url": "https://api.discogs.com/users/beatrhay"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2022-07-06T22:01:36-07:00",
+  "date_changed": "2026-11-23T07:42:30-08:00",
+  "num_for_sale": 13,
+  "lowest_price": 26.49,
+  "master_id": 23934,
+  "master_url": "https://api.discogs.com/masters/23934",
+  "title": "Sgt. Pepper's Lonely Hearts Club Band",
+  "country": "US",
+  "released": "2021",
+  "notes": "New stereo mix sourced directly from the 4-track session tapes, guided by the original mono mix.\n\nRecord comes in a plain white poly-lined sleeve. Package includes a 4-page color booklet, cut-outs insert, and a repro of the original inner sleeve.  \n\nSome copies have a \"Made in Canada\" sticker on the back cover.\n\n℗ © 2017 Calderstone Productions Limited (a division of Universal Music Group) / Apple Corps Limited. Artwork © 2017 Apple Corps Limited.",
+  "released_formatted": "2021",
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "6 02567 09834 8",
+      "description": "Text"
+    },
+    {
+      "type": "Label Code",
+      "value": "LC01846"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "B0027772-01 A",
+      "description": "Label A"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "B0027772-01 B",
+      "description": "Label B"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "165018E1 1134994 5745539-A MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+      "description": "Runout Side A, variant 1 "
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "165018E2 1172685 5745539-B MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+      "description": "Runout Side B, variant 1"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "165018E1 1123664 5745539-A MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+      "description": "Runout Side A, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "165018E2 1120770 5745539-B MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+      "description": "Runout Side B, variant 2"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "165018E1 1134994 5745539-A MILES. ABBEY ROAD. 1/2 SPEED. ROOM 30.",
+      "description": "Runout Side A, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "165018E2/B1 1034613 5745539-B MILES. ABBEY ROAD. 1/2 SPEED. ROOM 30.",
+      "description": "Runout Side B, variant 3"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "165018E1 1202022 5745539-A MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+      "description": "Runout Side A, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "165018E2 1199746 5745539-B MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+      "description": "Runout Side B, variant 4"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "165018E1 1134994 5745539-A MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+      "description": "Runout Side A, variant 5"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "165018E2 1131084 5745539-B MILES. ABBEY ROAD 1/2 SPEED. ROOM 30.",
+      "description": "Runout Side B, variant 5"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=xwwABrNLvFs",
+      "title": "Sgt Pepper's Lonely Hearts Club Band",
+      "description": "Provided to YouTube by Universal Music Group\n\nSgt Pepper's Lonely Hearts Club Band · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-",
+      "duration": 123,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=GooL7-iPMYI",
+      "title": "With A Little Help From My Friends",
+      "description": "Provided to YouTube by Universal Music Group\n\nWith A Little Help From My Friends · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-05",
+      "duration": 166,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=l7x-0c9jl4Y",
+      "title": "Lucy In The Sky With Diamonds",
+      "description": "Provided to YouTube by Universal Music Group\n\nLucy In The Sky With Diamonds · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-05-26\n\n",
+      "duration": 208,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=w5F8wG4tUgA",
+      "title": "Getting Better",
+      "description": "Provided to YouTube by Universal Music Group\n\nGetting Better · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-05-26\n\nProducer: Georg",
+      "duration": 168,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=nGRoSJaz-nw",
+      "title": "Fixing A Hole",
+      "description": "Provided to YouTube by Universal Music Group\n\nFixing A Hole · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-05-26\n\nProducer: George",
+      "duration": 158,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=LNsIgZqTTDY",
+      "title": "She's Leaving Home",
+      "description": "Provided to YouTube by Universal Music Group\n\nShe's Leaving Home · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-05-26\n\nProducer: G",
+      "duration": 206,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=TJNndwGFJIM",
+      "title": "Being For The Benefit Of Mr Kite!",
+      "description": "Provided to YouTube by Universal Music Group\n\nBeing For The Benefit Of Mr Kite! · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-05-",
+      "duration": 161,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=Mr54nqD1URA",
+      "title": "Within You Without You",
+      "description": "Provided to YouTube by Universal Music Group\n\nWithin You Without You · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-05-26\n\nProduce",
+      "duration": 308,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=f7TANPFMf1k",
+      "title": "When I'm Sixty Four",
+      "description": "Provided to YouTube by Universal Music Group\n\nWhen I'm Sixty Four · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-05-26\n\nProducer: ",
+      "duration": 161,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=eqe_yLT8wd4",
+      "title": "Lovely Rita",
+      "description": "Provided to YouTube by Universal Music Group\n\nLovely Rita · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-05-26\n\nProducer: George M",
+      "duration": 166,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=Ru3O23zqqaE",
+      "title": "Good Morning Good Morning",
+      "description": "Provided to YouTube by Universal Music Group\n\nGood Morning Good Morning · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-05-26\n\nProd",
+      "duration": 155,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=c6VQJfvkDug",
+      "title": "Sgt Pepper's Lonely Hearts Club Band (Reprise)",
+      "description": "Provided to YouTube by Universal Music Group\n\nSgt Pepper's Lonely Hearts Club Band (Reprise) · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased",
+      "duration": 79,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=YSGHER4BWME",
+      "title": "A Day In The Life",
+      "description": "Provided to YouTube by Universal Music Group\n\nA Day In The Life · The Beatles\n\nSgt. Pepper's Lonely Hearts Club Band\n\n℗ 1967 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited\n\nReleased on: 1967-05-26\n\nProducer: Ge",
+      "duration": 324,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Rock"
+  ],
+  "styles": [
+    "Rock & Roll",
+    "Psychedelic Rock"
+  ],
+  "tracklist": [
+    {
+      "position": "A1",
+      "type_": "track",
+      "title": "Sgt. Pepper's Lonely Hearts Club Band",
+      "duration": "1:57"
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "With A Little Help From My Friends",
+      "duration": "2:34"
+    },
+    {
+      "position": "A3",
+      "type_": "track",
+      "title": "Lucy In The Sky With Diamonds",
+      "duration": "3:21"
+    },
+    {
+      "position": "A4",
+      "type_": "track",
+      "title": "Getting Better",
+      "extraartists": [
+        {
+          "name": "Geoff Emerick",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Principal]",
+          "tracks": "",
+          "id": 264184,
+          "resource_url": "https://api.discogs.com/artists/264184"
+        },
+        {
+          "name": "Ken Townsend",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Principal]",
+          "tracks": "",
+          "id": 298541,
+          "resource_url": "https://api.discogs.com/artists/298541"
+        },
+        {
+          "name": "Malcolm Addey",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Principal]",
+          "tracks": "",
+          "id": 386428,
+          "resource_url": "https://api.discogs.com/artists/386428"
+        },
+        {
+          "name": "Peter Vince",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Principal]",
+          "tracks": "",
+          "id": 405434,
+          "resource_url": "https://api.discogs.com/artists/405434"
+        },
+        {
+          "name": "Graham Kirkby",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Second]",
+          "tracks": "",
+          "id": 482348,
+          "resource_url": "https://api.discogs.com/artists/482348"
+        },
+        {
+          "name": "Ken Scott",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Second]",
+          "tracks": "",
+          "id": 103969,
+          "resource_url": "https://api.discogs.com/artists/103969"
+        },
+        {
+          "name": "Richard Lush",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Second]",
+          "tracks": "",
+          "id": 353778,
+          "resource_url": "https://api.discogs.com/artists/353778"
+        }
+      ],
+      "duration": "2:42"
+    },
+    {
+      "position": "A5",
+      "type_": "track",
+      "title": "Fixing A Hole",
+      "extraartists": [
+        {
+          "name": "Adrian Ibbetson",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Principal]",
+          "tracks": "",
+          "id": 482346,
+          "resource_url": "https://api.discogs.com/artists/482346"
+        }
+      ],
+      "duration": "2:29"
+    },
+    {
+      "position": "A6",
+      "type_": "track",
+      "title": "She's Leaving Home",
+      "extraartists": [
+        {
+          "name": "Ken Scott",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Second]",
+          "tracks": "",
+          "id": 103969,
+          "resource_url": "https://api.discogs.com/artists/103969"
+        },
+        {
+          "name": "Richard Lush",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Second]",
+          "tracks": "",
+          "id": 353778,
+          "resource_url": "https://api.discogs.com/artists/353778"
+        },
+        {
+          "name": "Mike Leander",
+          "anv": "",
+          "join": "",
+          "role": "Orchestrated By",
+          "tracks": "",
+          "id": 224754,
+          "resource_url": "https://api.discogs.com/artists/224754"
+        }
+      ],
+      "duration": "3:19"
+    },
+    {
+      "position": "A7",
+      "type_": "track",
+      "title": "Being For The Benefit Of Mr. Kite !",
+      "duration": "2:35"
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Within You Without You",
+      "duration": "4:57"
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "When I'm Sixty-Four",
+      "extraartists": [
+        {
+          "name": "Phil McDonald",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Second]",
+          "tracks": "",
+          "id": 298540,
+          "resource_url": "https://api.discogs.com/artists/298540"
+        }
+      ],
+      "duration": "2:34"
+    },
+    {
+      "position": "B3",
+      "type_": "track",
+      "title": "Lovely Rita",
+      "duration": "2:39"
+    },
+    {
+      "position": "B4",
+      "type_": "track",
+      "title": "Good Morning Good Morning",
+      "duration": "2:30"
+    },
+    {
+      "position": "B5",
+      "type_": "track",
+      "title": "Sgt. Pepper's Lonely Hearts Club Band (Reprise)",
+      "duration": "1:17"
+    },
+    {
+      "position": "B6",
+      "type_": "track",
+      "title": "A Day In The Life",
+      "extraartists": [
+        {
+          "name": "Phil McDonald",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Second]",
+          "tracks": "",
+          "id": 298540,
+          "resource_url": "https://api.discogs.com/artists/298540"
+        },
+        {
+          "name": "Richard Lush",
+          "anv": "",
+          "join": "",
+          "role": "Engineer [Second]",
+          "tracks": "",
+          "id": 353778,
+          "resource_url": "https://api.discogs.com/artists/353778"
+        }
+      ],
+      "duration": "4:55"
+    }
+  ],
+  "extraartists": [
+    {
+      "name": "Darren Evans (2)",
+      "anv": "",
+      "join": "",
+      "role": "Art Direction",
+      "tracks": "",
+      "id": 1856469,
+      "resource_url": "https://api.discogs.com/artists/1856469"
+    },
+    {
+      "name": "Madame Tussauds",
+      "anv": "",
+      "join": "",
+      "role": "Assemblage [Wax Figures]",
+      "tracks": "",
+      "id": 1201006,
+      "resource_url": "https://api.discogs.com/artists/1201006"
+    },
+    {
+      "name": "Jann Haworth",
+      "anv": "",
+      "join": "",
+      "role": "Assemblage, Set Designer, Sleeve",
+      "tracks": "",
+      "id": 1850222,
+      "resource_url": "https://api.discogs.com/artists/1850222"
+    },
+    {
+      "name": "Adam Sharp",
+      "anv": "",
+      "join": "",
+      "role": "Coordinator [Mix]",
+      "tracks": "",
+      "id": 2308134,
+      "resource_url": "https://api.discogs.com/artists/2308134"
+    },
+    {
+      "name": "M C Productions",
+      "anv": "",
+      "join": "",
+      "role": "Cover",
+      "tracks": "",
+      "id": 1850219,
+      "resource_url": "https://api.discogs.com/artists/1850219"
+    },
+    {
+      "name": "The Apple",
+      "anv": "",
+      "join": "",
+      "role": "Cover",
+      "tracks": "",
+      "id": 1850221,
+      "resource_url": "https://api.discogs.com/artists/1850221"
+    },
+    {
+      "name": "Marijke Koger",
+      "anv": "",
+      "join": "",
+      "role": "Design, Artwork [Liner, Uncredited]",
+      "tracks": "",
+      "id": 1851065,
+      "resource_url": "https://api.discogs.com/artists/1851065"
+    },
+    {
+      "name": "Simon Posthuma",
+      "anv": "",
+      "join": "",
+      "role": "Design, Artwork [Liner, Uncredited]",
+      "tracks": "",
+      "id": 1851064,
+      "resource_url": "https://api.discogs.com/artists/1851064"
+    },
+    {
+      "name": "Aaron Bremner",
+      "anv": "",
+      "join": "",
+      "role": "Editor [Photo]",
+      "tracks": "",
+      "id": 2297014,
+      "resource_url": "https://api.discogs.com/artists/2297014"
+    },
+    {
+      "name": "Dorcas Lynn",
+      "anv": "",
+      "join": "",
+      "role": "Editor [Photo]",
+      "tracks": "",
+      "id": 2042395,
+      "resource_url": "https://api.discogs.com/artists/2042395"
+    },
+    {
+      "name": "Miles Showell",
+      "anv": "",
+      "join": "",
+      "role": "Engineer [Mastering]",
+      "tracks": "",
+      "id": 383408,
+      "resource_url": "https://api.discogs.com/artists/383408"
+    },
+    {
+      "name": "Sam OKell",
+      "anv": "",
+      "join": "",
+      "role": "Engineer [Mix]",
+      "tracks": "",
+      "id": 682308,
+      "resource_url": "https://api.discogs.com/artists/682308"
+    },
+    {
+      "name": "Geoff Emerick",
+      "anv": "",
+      "join": "",
+      "role": "Engineer [Principal]",
+      "tracks": "A1 to A3, A7 to B6",
+      "id": 264184,
+      "resource_url": "https://api.discogs.com/artists/264184"
+    },
+    {
+      "name": "Matthew Cocker",
+      "anv": "",
+      "join": "",
+      "role": "Engineer [Transfer]",
+      "tracks": "",
+      "id": 834582,
+      "resource_url": "https://api.discogs.com/artists/834582"
+    },
+    {
+      "name": "Jeff Jones (11)",
+      "anv": "",
+      "join": "",
+      "role": "Executive-Producer",
+      "tracks": "",
+      "id": 2006455,
+      "resource_url": "https://api.discogs.com/artists/2006455"
+    },
+    {
+      "name": "Miles Showell",
+      "anv": "Miles",
+      "join": "",
+      "role": "Lacquer Cut By",
+      "tracks": "",
+      "id": 383408,
+      "resource_url": "https://api.discogs.com/artists/383408"
+    },
+    {
+      "name": "Greg McAllister",
+      "anv": "",
+      "join": "",
+      "role": "Mixed By [Assistant]",
+      "tracks": "",
+      "id": 4283950,
+      "resource_url": "https://api.discogs.com/artists/4283950"
+    },
+    {
+      "name": "Matt Mysko",
+      "anv": "",
+      "join": "",
+      "role": "Mixed By [Assistant]",
+      "tracks": "",
+      "id": 4456570,
+      "resource_url": "https://api.discogs.com/artists/4456570"
+    },
+    {
+      "name": "Giles Martin",
+      "anv": "",
+      "join": "",
+      "role": "Mixed By [New Stereo Mix By]",
+      "tracks": "",
+      "id": 375987,
+      "resource_url": "https://api.discogs.com/artists/375987"
+    },
+    {
+      "name": "Peter Blake (4)",
+      "anv": "",
+      "join": "",
+      "role": "Painting, Artwork [Insert]",
+      "tracks": "",
+      "id": 1336027,
+      "resource_url": "https://api.discogs.com/artists/1336027"
+    },
+    {
+      "name": "Michael Cooper (8)",
+      "anv": "",
+      "join": "",
+      "role": "Photography By",
+      "tracks": "",
+      "id": 1995933,
+      "resource_url": "https://api.discogs.com/artists/1995933"
+    },
+    {
+      "name": "George Martin",
+      "anv": "",
+      "join": "",
+      "role": "Producer",
+      "tracks": "",
+      "id": 259769,
+      "resource_url": "https://api.discogs.com/artists/259769"
+    },
+    {
+      "name": "Guy Hayden",
+      "anv": "",
+      "join": "",
+      "role": "Producer [Project]",
+      "tracks": "",
+      "id": 1908452,
+      "resource_url": "https://api.discogs.com/artists/1908452"
+    },
+    {
+      "name": "Jonathan Clyde",
+      "anv": "",
+      "join": "",
+      "role": "Producer [Project]",
+      "tracks": "",
+      "id": 1917652,
+      "resource_url": "https://api.discogs.com/artists/1917652"
+    },
+    {
+      "name": "Mike Heatley",
+      "anv": "",
+      "join": "",
+      "role": "Research",
+      "tracks": "",
+      "id": 549878,
+      "resource_url": "https://api.discogs.com/artists/549878"
+    },
+    {
+      "name": "George Harrison",
+      "anv": "Harrison",
+      "join": "",
+      "role": "Written-By",
+      "tracks": "B1",
+      "id": 243955,
+      "resource_url": "https://api.discogs.com/artists/243955"
+    },
+    {
+      "name": "Lennon-McCartney",
+      "anv": "",
+      "join": "",
+      "role": "Written-By",
+      "tracks": "A1 to A7, B2 to B6",
+      "id": 779927,
+      "resource_url": "https://api.discogs.com/artists/779927"
+    }
+  ],
+  "images": [
+    {
+      "type": "primary",
+      "uri": "https://i.discogs.com/-YsLLLxIbzKQTvIqAyk5P_pb8KkbZ5X0XyOPDMy1vcQ/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE3ODg5Mjcz/NjItMjY3NS5wbmc.jpeg",
+      "resource_url": "https://i.discogs.com/-YsLLLxIbzKQTvIqAyk5P_pb8KkbZ5X0XyOPDMy1vcQ/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE3ODg5Mjcz/NjItMjY3NS5wbmc.jpeg",
+      "uri150": "https://i.discogs.com/LXyXES1unDDyeLRLlqFnm6yUYxh1yKX16yF9_cZqx4s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE3ODg5Mjcz/NjItMjY3NS5wbmc.jpeg",
+      "width": 600,
+      "height": 590
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/Z0Zbum8wO3qvXbiE-NJMxARDeHvrTNbohZiad-AJvaA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzE1/NDEtNzIxNy5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/Z0Zbum8wO3qvXbiE-NJMxARDeHvrTNbohZiad-AJvaA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzE1/NDEtNzIxNy5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/dwhitJw4yluuyJXT0SGtY1wO41FOBIySEdmnsEUZcms/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzE1/NDEtNzIxNy5qcGVn.jpeg",
+      "width": 600,
+      "height": 599
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/nJoPg8nWVvppLXJPslEz9v-HWB2T7uXLvMO9yAkoNxk/rs:fit/g:sm/q:90/h:590/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzE1/MzYtNjU5MC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/nJoPg8nWVvppLXJPslEz9v-HWB2T7uXLvMO9yAkoNxk/rs:fit/g:sm/q:90/h:590/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzE1/MzYtNjU5MC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/TpgblbaZ5IOPH6NajPP2kJn8Ne2o1H_-dhHjt7rIZMk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzE1/MzYtNjU5MC5qcGVn.jpeg",
+      "width": 598,
+      "height": 590
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/yihY2_7w75g2gx4f1qEqqL1jRl1pHKrJOpz5XCPJqkw/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzE1/MzYtNzE2Mi5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/yihY2_7w75g2gx4f1qEqqL1jRl1pHKrJOpz5XCPJqkw/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzE1/MzYtNzE2Mi5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/euUKts2CU3dstMQvrlf345KtcCtaK5OIZymBH7m5U28/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzE1/MzYtNzE2Mi5qcGVn.jpeg",
+      "width": 600,
+      "height": 592
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/OmljYF63sPrxjjZQ0rK5EjM_3VnM5HzgN9roVIXW2PY/rs:fit/g:sm/q:90/h:600/w:343/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzI3/NDktNDk1Ni5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/OmljYF63sPrxjjZQ0rK5EjM_3VnM5HzgN9roVIXW2PY/rs:fit/g:sm/q:90/h:600/w:343/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzI3/NDktNDk1Ni5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/iRBzDnBynVHpvP3-l4t9Z2xpGliS5QC-N628Ljyj3ow/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE2NTcxNzI3/NDktNDk1Ni5qcGVn.jpeg",
+      "width": 343,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/LXyXES1unDDyeLRLlqFnm6yUYxh1yKX16yF9_cZqx4s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODA3/NTk0LTE3ODg5Mjcz/NjItMjY3NS5wbmc.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

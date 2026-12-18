@@ -1,0 +1,208 @@
+{
+  "pagination": {
+    "page": 1,
+    "pages": 1,
+    "per_page": 100,
+    "items": 2,
+    "urls": {}
+  },
+  "results": [
+    {
+      "country": "Japan",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Limited Edition",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Walt Disney Records",
+        "Lucasfilm Ltd.",
+        "Lucasfilm Ltd.",
+        "Lucasfilm Ltd.",
+        "Lucasfilm Ltd.",
+        "Lucasfilm Ltd.",
+        "Universal Music LLC",
+        "Universal Music LLC",
+        "Bantha Music",
+        "Warner-Tamerlane Publishing Corp.",
+        "Skywalker Sound",
+        "Bernie Grundman Mastering"
+      ],
+      "type": "release",
+      "genre": [
+        "Stage & Screen"
+      ],
+      "style": [
+        "Score",
+        "Soundtrack"
+      ],
+      "id": 35764129,
+      "barcode": [
+        "4 988031 841983",
+        "4988031841983",
+        "UWJD-9047",
+        "UWJD-9048",
+        "UWJD-9024 A ",
+        "UWJD-9024 B 3",
+        "UWJD-9025 A2 5",
+        "UWJD-9025 B3 4",
+        "¥8,500",
+        "¥7,727",
+        "JASRAC",
+        "BMI"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": true
+      },
+      "master_id": 25529,
+      "master_url": "https://api.discogs.com/masters/25529",
+      "uri": "/release/35764129-John-Williams-4London-Symphony-Orchestra-Star-Wars-A-New-Hope-%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA-%E6%96%B0%E3%81%9F%E3%81%AA%E3%82%8B%E5%B8%8C",
+      "catno": "UWJD-9047/8",
+      "title": "John Williams (4), The London Symphony Orchestra* - Star Wars: A New Hope = スター・ウォーズ / 新たなる希望",
+      "thumb": "https://i.discogs.com/3WVF_wZBhpJlbcmvwkPnsHvlfgpwRttvdnhD2ea3ymw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtNTgzMi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/EVu6FSXUBPOJMSXrQ8IsBhiQJPXHuVY7CvEjUQSCdg8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY0/MTI5LTE3NzczMzA1/NjgtNTgzMi5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/35764129",
+      "community": {
+        "want": 91,
+        "have": 396
+      },
+      "format_quantity": 2,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "text": "Blue [Translucent]",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Limited Edition",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo",
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo",
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo",
+        "Box Set",
+        "Limited Edition"
+      ],
+      "label": [
+        "Walt Disney Records",
+        "Lucasfilm Ltd."
+      ],
+      "type": "release",
+      "genre": [
+        "Stage & Screen"
+      ],
+      "style": [
+        "Score"
+      ],
+      "id": 37196508,
+      "barcode": [
+        "4988031841983",
+        "UWJD-9024 A",
+        "UWJD-9024 B 3",
+        "UWJD-9025 A2 5",
+        "UWJD-9025 B3 4",
+        "4988031841990",
+        "UWJD-9026 A2 3",
+        "UWJD-9026 B 3",
+        "UWJD-9027 A 3",
+        "UWJD-9027 B 4",
+        "4988031842003",
+        "UWJD-9051 #1 A1 (12) ✧✧",
+        "UWJD-9051 #1 B1 (15) ✧✧"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 0,
+      "master_url": null,
+      "uri": "/release/37196508-John-Williams-Star-Wars-%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA-",
+      "catno": "UWJD-9047/51",
+      "title": "John Williams (4) - Star Wars = スター・ウォーズ ",
+      "thumb": "https://i.discogs.com/iXgFkgCmWqDP7nxjWhyJ60i2WsuE0Leg3_NF6EX8M-E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTMtNTc1MS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/WhYfMT9U7qb4qOvvtXXhNzSn7cZ7lTPiIRGxkT9ludw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk2/NTA4LTE3ODIzNTQ3/OTMtNTc1MS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37196508",
+      "community": {
+        "want": 46,
+        "have": 11
+      },
+      "format_quantity": 5,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "text": "Blue [Translucent]",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        },
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "text": "Red [Translucent]",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        },
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Green [Translucent]",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        },
+        {
+          "name": "Box Set",
+          "qty": "1",
+          "descriptions": [
+            "Limited Edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

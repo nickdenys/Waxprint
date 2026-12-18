@@ -1,0 +1,257 @@
+{
+  "id": 28972444,
+  "status": "Accepted",
+  "year": 2011,
+  "resource_url": "https://api.discogs.com/releases/28972444",
+  "uri": "https://www.discogs.com/release/28972444-Pink-Floyd-Wish-You-Were-Here",
+  "artists": [
+    {
+      "name": "Pink Floyd",
+      "anv": "",
+      "join": "",
+      "role": "",
+      "tracks": "",
+      "id": 45467,
+      "resource_url": "https://api.discogs.com/artists/45467",
+      "thumbnail_url": "https://i.discogs.com/zyUnsv1bfvK-OuPqgGHpTYazY9OB1edCnmQLhPynrwc/rs:fit/g:sm/q:90/h:600/w:482/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1NDY3/LTE1NzE0OTkzMDkt/NTY1My5qcGVn.jpeg"
+    }
+  ],
+  "artists_sort": "Pink Floyd",
+  "labels": [
+    {
+      "name": "Harvest",
+      "catno": "SHVL 814",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 2564,
+      "resource_url": "https://api.discogs.com/labels/2564",
+      "thumbnail_url": "https://i.discogs.com/V70cKw5XmG3aw3oTfxD39_6gXY0-bgZjFVyMQcy_kYE/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NjQt/MTY0MjU0NDU2MC02/MTMwLmpwZWc.jpeg"
+    },
+    {
+      "name": "Harvest",
+      "catno": "5099902988016",
+      "entity_type": "1",
+      "entity_type_name": "Label",
+      "id": 2564,
+      "resource_url": "https://api.discogs.com/labels/2564",
+      "thumbnail_url": "https://i.discogs.com/V70cKw5XmG3aw3oTfxD39_6gXY0-bgZjFVyMQcy_kYE/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NjQt/MTY0MjU0NDU2MC02/MTMwLmpwZWc.jpeg"
+    }
+  ],
+  "series": [],
+  "companies": [
+    {
+      "name": "Record Technology Incorporated",
+      "catno": "20120",
+      "entity_type": "17",
+      "entity_type_name": "Pressed By",
+      "id": 66254,
+      "resource_url": "https://api.discogs.com/labels/66254",
+      "thumbnail_url": "https://i.discogs.com/NZIJOUdgmVHURy9AfZAXM0L0OB6S3lijFX4CZ_-nWh4/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY2MjU0/LTE1MTYyOTg3NDIt/NDQxMS5wbmc.jpeg"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": [
+        "LP",
+        "Album",
+        "Test Pressing"
+      ],
+      "text": "180 Gram"
+    }
+  ],
+  "data_quality": "Needs Vote",
+  "community": {
+    "have": 11,
+    "want": 370,
+    "rating": {
+      "count": 0,
+      "average": 0.0
+    },
+    "submitter": {
+      "username": "rockawayrecords",
+      "resource_url": "https://api.discogs.com/users/rockawayrecords"
+    },
+    "contributors": [
+      {
+        "username": "rockawayrecords",
+        "resource_url": "https://api.discogs.com/users/rockawayrecords"
+      }
+    ],
+    "data_quality": "Needs Vote",
+    "status": "Accepted"
+  },
+  "format_quantity": 1,
+  "date_added": "2023-11-20T11:07:37-08:00",
+  "date_changed": "2023-11-20T11:18:30-08:00",
+  "num_for_sale": 0,
+  "lowest_price": null,
+  "master_id": 11703,
+  "master_url": "https://api.discogs.com/masters/11703",
+  "title": "Wish You Were Here",
+  "country": "USA & Canada",
+  "released": "2011-09-30",
+  "notes": "Generic RTI test pressing label has date of production (September 30, 2011) and catalog number (5099902988016) stamped on side A. Blank label on side B. Cover has same information stamped at top right corner on front. \n\nThis variant differs from the officially released version as it has matrix etchings with \"RE4\" after the catalog number (the released version has \"RE3\"). It is unknown whether this differs sonically in any ay from the released version.\n\nThere may be more variants of this test pressing. ",
+  "released_formatted": "30 Sep 2011",
+  "identifiers": [
+    {
+      "type": "Matrix / Runout",
+      "value": "5099902988016A RE4 20120.1(3)...",
+      "description": "Side A, Etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "5099902988016B RE4 20120.2(3)...",
+      "description": "Side B, Etched"
+    },
+    {
+      "type": "Matrix / Runout",
+      "value": "TML-M",
+      "description": "Sides A & B, stamped"
+    }
+  ],
+  "videos": [
+    {
+      "uri": "https://www.youtube.com/watch?v=fYpB74QF_BA",
+      "title": "Pink Floyd - 1st UK press - Wish You Were Here - side 1",
+      "description": "https://pinkfloyd.com/  -  #pinkfloyd - #vinylrecords - #firstpress - COPYRIGHT BELONGS TO THE LEGITIMATE OWNERS, \nif you'd like to support the channel you can buy me a coffee here \nhttps://www.buymeacoffee.com/firstpressn\n\nThere's a wonderful sense of an",
+      "duration": 0,
+      "embed": true
+    },
+    {
+      "uri": "https://www.youtube.com/watch?v=RzXaG_WZlTY",
+      "title": "Pink Floyd - 1st UK press - Wish You Were Here - side 2",
+      "description": "https://pinkfloyd.com/  -  #pinkfloyd - #vinylrecords - #firstpress - COPYRIGHT BELONGS TO THE LEGITIMATE OWNERS, \nif you'd like to support the channel you can buy me a coffee here \nhttps://www.buymeacoffee.com/firstpressn\n\nThere's a wonderful sense of an",
+      "duration": 0,
+      "embed": true
+    }
+  ],
+  "genres": [
+    "Rock"
+  ],
+  "styles": [
+    "Art Rock",
+    "Prog Rock"
+  ],
+  "tracklist": [
+    {
+      "position": "",
+      "type_": "index",
+      "title": "Shine On You Crazy Diamond (1 - 5)",
+      "duration": "",
+      "sub_tracks": [
+        {
+          "position": "A1a",
+          "type_": "track",
+          "title": "Part 1",
+          "duration": ""
+        },
+        {
+          "position": "A1b",
+          "type_": "track",
+          "title": "Part 2",
+          "duration": ""
+        },
+        {
+          "position": "A1c",
+          "type_": "track",
+          "title": "Part 3",
+          "duration": ""
+        },
+        {
+          "position": "A1d",
+          "type_": "track",
+          "title": "Part 4",
+          "duration": ""
+        },
+        {
+          "position": "A1e",
+          "type_": "track",
+          "title": "Part 5",
+          "duration": ""
+        }
+      ]
+    },
+    {
+      "position": "A2",
+      "type_": "track",
+      "title": "Welcome To The Machine",
+      "duration": ""
+    },
+    {
+      "position": "B1",
+      "type_": "track",
+      "title": "Have A Cigar",
+      "duration": ""
+    },
+    {
+      "position": "B2",
+      "type_": "track",
+      "title": "Wish You Were Here",
+      "duration": ""
+    },
+    {
+      "position": "",
+      "type_": "index",
+      "title": "Shine On You Crazy Diamond (6 - 9)",
+      "duration": "",
+      "sub_tracks": [
+        {
+          "position": "B3a",
+          "type_": "track",
+          "title": "Part 6",
+          "duration": ""
+        },
+        {
+          "position": "B3b",
+          "type_": "track",
+          "title": "Part 7",
+          "duration": ""
+        },
+        {
+          "position": "B3c",
+          "type_": "track",
+          "title": "Part 8",
+          "duration": ""
+        },
+        {
+          "position": "B3d",
+          "type_": "track",
+          "title": "Part 9",
+          "duration": ""
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/RlTt3J645g8G4vUyJDD8NMiZz7b4bYaE_dsv0kZfDCs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtNDI0OS5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/RlTt3J645g8G4vUyJDD8NMiZz7b4bYaE_dsv0kZfDCs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtNDI0OS5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/CxsrKeUEpuxijKbERE1aCCuuZlHltnaFYQhRBTaQ5ik/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtNDI0OS5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/SYoOb-Ah0GZNMBDnHjBCsWFgghBkm0SjUqZvSt1bvlw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtMTA2NC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/SYoOb-Ah0GZNMBDnHjBCsWFgghBkm0SjUqZvSt1bvlw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtMTA2NC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/qFUTpMEssytKohEQQyEcKxBR91J2BQ5yQJEGHT0LY7A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtMTA2NC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "type": "secondary",
+      "uri": "https://i.discogs.com/1yVSzX7LkyhZz6HCi-JzV2TJlTJxWcAiTprW9MnYLNw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtODE2OC5qcGVn.jpeg",
+      "resource_url": "https://i.discogs.com/1yVSzX7LkyhZz6HCi-JzV2TJlTJxWcAiTprW9MnYLNw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtODE2OC5qcGVn.jpeg",
+      "uri150": "https://i.discogs.com/KcfFP8SDN4SjAdVaJEDj75av3AQ2UAO4aO1VxiJ7Qiw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtODE2OC5qcGVn.jpeg",
+      "width": 600,
+      "height": 600
+    }
+  ],
+  "thumb": "https://i.discogs.com/CxsrKeUEpuxijKbERE1aCCuuZlHltnaFYQhRBTaQ5ik/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtNDI0OS5qcGVn.jpeg",
+  "estimated_weight": 230,
+  "blocked_from_sale": false,
+  "is_offensive": false
+}

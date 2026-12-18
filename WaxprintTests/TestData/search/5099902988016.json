@@ -1,0 +1,807 @@
+{
+  "pagination": {
+    "page": 1,
+    "pages": 1,
+    "per_page": 100,
+    "items": 10,
+    "urls": {}
+  },
+  "results": [
+    {
+      "country": "Europe",
+      "year": "2016",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Columbia",
+        "Sony Music",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Sony Music Entertainment",
+        "Sony Music Entertainment International Services GmbH",
+        "Sony Music UK",
+        "Record Industry"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Art Rock",
+        "Prog Rock"
+      ],
+      "id": 37292532,
+      "barcode": [
+        "88875184261",
+        "8 88751 84261 8",
+        "BIEM/GEMA",
+        "5099902988016-A",
+        "5099902988016-B"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 11703,
+      "master_url": "https://api.discogs.com/masters/11703",
+      "uri": "/release/37292532-Pink-Floyd-Wish-You-Were-Here-",
+      "catno": "8887518426IA",
+      "title": "Pink Floyd - Wish You Were Here ",
+      "thumb": "https://i.discogs.com/spv086IE4mop2dqQgUJgQ_bJXT54_FJgMKwvMYdRNsg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mjky/NTMyLTE3NzgzMjg0/ODMtNjY5OC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/sLkmwsZa2tVRu1Cv53M90R_p33KfcZWJK2-0F-TcTe8/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mjky/NTMyLTE3NzgzMjg0/ODMtNjY5OC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37292532",
+      "community": {
+        "want": 107,
+        "have": 541
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Worldwide",
+      "year": "2025",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Repress",
+        "Stereo"
+      ],
+      "label": [
+        "Columbia",
+        "Sony Music",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Publishers Ltd.",
+        "Concord Copyrights Limited",
+        "Roger Waters Music Overseas Ltd.",
+        "BMG Rights Management (UK) Limited",
+        "BMG Platinum",
+        "Sony Music Entertainment",
+        "Sony Music Entertainment International Services GmbH",
+        "Record Industry",
+        "Abbey Road Studios"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Prog Rock",
+        "Psychedelic Rock"
+      ],
+      "id": 33628029,
+      "barcode": [
+        "8 88751 84261 8",
+        "BIEM/GEMA",
+        "BMI",
+        "-BG- 17036 5A 5099902988016-A V",
+        "BG C 5099902988016-B V 17036 3B",
+        "-BG- 17036 5A 5099902988016-A V",
+        "-BG- 17036 5B 5099902988016-B V",
+        "-BG- 17036 3A 5099902988016-A V",
+        "-BG- 17036 3B 5099902988016-B V"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 11703,
+      "master_url": "https://api.discogs.com/masters/11703",
+      "uri": "/release/33628029-Pink-Floyd-Wish-You-Were-Here",
+      "catno": "88875184261",
+      "title": "Pink Floyd - Wish You Were Here",
+      "thumb": "https://i.discogs.com/OeYGZWJVmMJcImvU03XSDcMOA_os9w15_-MLOQqOWuM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjI4/MDI5LTE3NDQwMjM1/ODYtNTMzOC5wbmc.jpeg",
+      "cover_image": "https://i.discogs.com/7lYD8KkVFwYr4u_p6IA08o3yApDxOYuv75N8zALryxg/rs:fit/g:sm/q:90/h:475/w:475/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjI4/MDI5LTE3NDQwMjM1/ODYtNTMzOC5wbmc.jpeg",
+      "resource_url": "https://api.discogs.com/releases/33628029",
+      "community": {
+        "want": 638,
+        "have": 3165
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "180g",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Repress",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "US",
+      "year": "2016",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Pink Floyd Records",
+        "Pink Floyd Records",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Publishers Ltd.",
+        "Roger Waters Music Overseas Ltd.",
+        "Muziekuitgeverij Artemis B.V.",
+        "Sony Music Entertainment",
+        "Sony Music Entertainment",
+        "Abbey Road Studios",
+        "Record Industry"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Art Rock",
+        "Prog Rock"
+      ],
+      "id": 9981969,
+      "barcode": [
+        "888751842618",
+        "8 88751 84261 8",
+        "PFRLP9-A (Sony UPC here A)",
+        "PFRLP9-B (Sony UPC here B)",
+        "5099902988016-A V 17036 3A BG",
+        "5099902988016-B V 17036 3B BG",
+        "5099902988016-A V 17036 5A BG",
+        "5099902988016-B V 17036 5B BG",
+        "5099902988016-A V B 17036 3A BG",
+        "5099902988016-B V 17036 3B BG"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 11703,
+      "master_url": "https://api.discogs.com/masters/11703",
+      "uri": "/release/9981969-Pink-Floyd-Wish-You-Were-Here",
+      "catno": "PFRLP9",
+      "title": "Pink Floyd - Wish You Were Here",
+      "thumb": "https://i.discogs.com/nEdsCSRYu0uhdFEoQjQfPYBNZ7-Htgx6Jyxmdg-8-YE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODE5/NjktMTY3NTk4MTY1/NS04Mjk4LmpwZWc.jpeg",
+      "cover_image": "https://i.discogs.com/TXZAFd98K9PFO6VIGsblBO8UouBkXMaA7Rh7A2RGrMY/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODE5/NjktMTY3NTk4MTY1/NS04Mjk4LmpwZWc.jpeg",
+      "resource_url": "https://api.discogs.com/releases/9981969",
+      "community": {
+        "want": 2440,
+        "have": 28088
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "180 Gram",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "USA & Canada",
+      "year": "2011",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Test Pressing"
+      ],
+      "label": [
+        "Harvest",
+        "Harvest",
+        "Record Technology Incorporated"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Art Rock",
+        "Prog Rock"
+      ],
+      "id": 28972444,
+      "barcode": [
+        "5099902988016A RE4 20120.1(3)...",
+        "5099902988016B RE4 20120.2(3)...",
+        "TML-M"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 11703,
+      "master_url": "https://api.discogs.com/masters/11703",
+      "uri": "/release/28972444-Pink-Floyd-Wish-You-Were-Here",
+      "catno": "SHVL 814",
+      "title": "Pink Floyd - Wish You Were Here",
+      "thumb": "https://i.discogs.com/CxsrKeUEpuxijKbERE1aCCuuZlHltnaFYQhRBTaQ5ik/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtNDI0OS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/RlTt3J645g8G4vUyJDD8NMiZz7b4bYaE_dsv0kZfDCs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTcy/NDQ0LTE3MDA1MDc4/MjAtNDI0OS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/28972444",
+      "community": {
+        "want": 369,
+        "have": 11
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "180 Gram",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Test Pressing"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "USA & Canada",
+      "year": "2011",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered"
+      ],
+      "label": [
+        "Harvest",
+        "Harvest",
+        "Abbey Road Studios",
+        "Das Boot Recording",
+        "The Mastering Lab",
+        "The Mastering Lab",
+        "Record Technology Incorporated",
+        "Capitol Records, LLC",
+        "EMI Records Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Publishers Ltd.",
+        "Roger Waters Music Overseas Ltd.",
+        "Muziekuitgeverij Artemis B.V."
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Art Rock",
+        "Prog Rock"
+      ],
+      "id": 3208762,
+      "barcode": [
+        "5099902988016",
+        "0298801 A RE3",
+        "0298801 B RE3",
+        "20131.1(3)...",
+        "20131.2(3)...",
+        "TML-M"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 11703,
+      "master_url": "https://api.discogs.com/masters/11703",
+      "uri": "/release/3208762-Pink-Floyd-Wish-You-Were-Here",
+      "catno": "SHVL 814",
+      "title": "Pink Floyd - Wish You Were Here",
+      "thumb": "https://i.discogs.com/-zV8N2qASgAKOYIYpqEhvwG5DN1eN2O06sz_uO2b-vM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc2/Ni5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/LlD8ci6TKXCpyQ9QhAoi9AvDZBHZbKdbI21np0H0OIw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg3/NjItMTMyMDg3OTc2/Ni5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/3208762",
+      "community": {
+        "want": 1846,
+        "have": 7035
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "180 Gram",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "year": "2013",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Repress"
+      ],
+      "label": [
+        "Harvest",
+        "Parlophone",
+        "EMI Records Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Parlophone Records Ltd.",
+        "Pink Floyd Music Publishers Ltd.",
+        "Roger Waters Music Overseas Ltd.",
+        "Muziekuitgeverij Artemis B.V.",
+        "Warner/Chappell Music Publishing Ltd.",
+        "Warner-Tamerlane Publishing Corp.",
+        "Pink Floyd Music Publishers Inc.",
+        "Abbey Road Studios",
+        "Das Boot Recording",
+        "The Mastering Lab",
+        "The Mastering Lab",
+        "Optimal Media GmbH"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Art Rock",
+        "Prog Rock"
+      ],
+      "id": 7097625,
+      "barcode": [
+        "5099902988016",
+        "0298801 A RE1",
+        "BB 48587-01 A1",
+        "0298801 B RE2",
+        "BB 48587-01 B3",
+        "TML-M",
+        "SDRM-BIEM",
+        "LC0542"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 11703,
+      "master_url": "https://api.discogs.com/masters/11703",
+      "uri": "/release/7097625-Pink-Floyd-Wish-You-Were-Here",
+      "catno": "SHVL 814",
+      "title": "Pink Floyd - Wish You Were Here",
+      "thumb": "https://i.discogs.com/iGJ1Ohvs_vo8ZE-7P3F067xBtY09v_dxzvqaoFFpGPs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTc2/MjUtMTQzMzY4MDE4/NC03NjgxLmpwZWc.jpeg",
+      "cover_image": "https://i.discogs.com/SEAdEPo7lBbsCGzqdUUx2rqq7aFBftDf8bOY78aCONk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTc2/MjUtMTQzMzY4MDE4/NC03NjgxLmpwZWc.jpeg",
+      "resource_url": "https://api.discogs.com/releases/7097625",
+      "community": {
+        "want": 1476,
+        "have": 2473
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "180 Gram",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Repress"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "USA & Canada",
+      "year": "2011",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered"
+      ],
+      "label": [
+        "Harvest",
+        "Harvest",
+        "Abbey Road Studios",
+        "Das Boot Recording",
+        "The Mastering Lab",
+        "The Mastering Lab",
+        "Record Technology Incorporated",
+        "Capitol Records, LLC",
+        "EMI Records Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Publishers Ltd.",
+        "Roger Waters Music Overseas Ltd.",
+        "Muziekuitgeverij Artemis B.V."
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Art Rock",
+        "Prog Rock"
+      ],
+      "id": 27532755,
+      "barcode": [
+        "6 03497 91184 4",
+        "603497911844",
+        "5099902988016A",
+        "5099902988016B",
+        "1-791184A 0298801A RE3 TML-M 20131.1(3) --",
+        "1-791184B 0298801B RE3 TML-M 20131.2(3)···"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 11703,
+      "master_url": "https://api.discogs.com/masters/11703",
+      "uri": "/release/27532755-Pink-Floyd-Wish-You-Were-Here",
+      "catno": "SHVL 814",
+      "title": "Pink Floyd - Wish You Were Here",
+      "thumb": "https://i.discogs.com/W1MAU2gQX6Y-InnRaxnqoZH30wNnpiQ7ldJd4YjnBVg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTMy/NzU1LTE2ODgwODI5/MTItMTc0My5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/9QvvAhQdHf5pmnkzR3hUh1QUYpQ5SIaXVl2oWXn6S5o/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTMy/NzU1LTE2ODgwODI5/MTItMTc0My5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/27532755",
+      "community": {
+        "want": 440,
+        "have": 502
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "180 Gram",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "year": "2011",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Harvest",
+        "Harvest",
+        "EMI Records Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Ltd.",
+        "EMI",
+        "EMI",
+        "Pink Floyd Music Publishers Ltd.",
+        "Roger Waters Music Overseas Ltd.",
+        "Muziekuitgeverij Artemis B.V.",
+        "Warner/Chappell Music Publishing Ltd.",
+        "Pink Floyd Music Publishers Inc.",
+        "Warner-Tamerlane Publishing Corp.",
+        "Abbey Road Studios",
+        "Das Boot Recording",
+        "The Mastering Lab",
+        "The Mastering Lab",
+        "Optimal Media GmbH"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Art Rock",
+        "Prog Rock"
+      ],
+      "id": 3217266,
+      "barcode": [
+        "5 099902 988016",
+        "5099902988016",
+        "Lc0542",
+        "Sdrm-biem",
+        "BUM/STE",
+        "0298801 A RE1 BB48587-01 A1",
+        "0298801 B RE2 TML-M BB48587-01 B3",
+        "0298801 A RE1 2+- BB48587-01 A1",
+        "0298801 B RE2 11- TML-M BB48587-01 B3"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 11703,
+      "master_url": "https://api.discogs.com/masters/11703",
+      "uri": "/release/3217266-Pink-Floyd-Wish-You-Were-Here",
+      "catno": "SHVL 814",
+      "title": "Pink Floyd - Wish You Were Here",
+      "thumb": "https://i.discogs.com/mioUa2T7nIM73Ne31kqZ9CAhXPKjStnm3XYxZ6IEWyI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTcy/NjYtMTY1NzI4Njgy/Ni03MzEyLmpwZWc.jpeg",
+      "cover_image": "https://i.discogs.com/ul5qOmVAV3oSjOkQuUR4zJG3ulBd-Xc0JZx8f71Ar6E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTcy/NjYtMTY1NzI4Njgy/Ni03MzEyLmpwZWc.jpeg",
+      "resource_url": "https://api.discogs.com/releases/3217266",
+      "community": {
+        "want": 1727,
+        "have": 9112
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "180 Gram",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "year": "2016",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Pink Floyd Records",
+        "Pink Floyd Records",
+        "Warner Music Group",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Publishers Ltd.",
+        "Roger Waters Music Overseas Ltd.",
+        "Muziekuitgeverij Artemis B.V.",
+        "Parlophone Records Ltd.",
+        "Parlophone Records Ltd.",
+        "Abbey Road Studios",
+        "Optimal Media GmbH"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Art Rock",
+        "Prog Rock"
+      ],
+      "id": 9180570,
+      "barcode": [
+        "5099902988016",
+        "5 099902 988016",
+        "PFRLP9-A 5099902988016A",
+        "PFRLP9-B 5099902988016B",
+        "5099902987613-A 51 BG24222-01 A1 BG",
+        "5099902987613-B =4 BG24222-01 B1 BG",
+        "5099902987613-A   BG24222-01 A1 15=Λ BG",
+        "5099902987613-B +I ̶L̶ BG24222-01 B1 BG",
+        "5099902987613-A BG24222-01 A1 BG",
+        "5099902987613-B 12=X BG24222-01 B1 BG",
+        "5099902987613-A 17+T BG24222-01 A1 BG",
+        "5099902987613-B  IhI BG24222-01 B1 BG",
+        "5099902987613-A BG24222-01 A1 BG 17=",
+        "5099902987613-B BG24222-01 B1 BG 11I",
+        "5099902987613-A BG24222-01 A1 +8^ BG",
+        "5099902987613-B XI41 BG24222-01 B1 BG",
+        "5099902987613-A ⟘=8 BG24222-01 A1 BG",
+        "5099902987613-B 2=X BG24222-01 B1 BG",
+        "5099902987613-A BG24222-01 A1 BG",
+        "5099902987613-B BG24222-01 B1 BG",
+        "5099902987613-A ||6 BG24222-01 A1 BG",
+        "5099902987613-B 14△  BG24222-01 B1 BG"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_id": 11703,
+      "master_url": "https://api.discogs.com/masters/11703",
+      "uri": "/release/9180570-Pink-Floyd-Wish-You-Were-Here",
+      "catno": "PFRLP9",
+      "title": "Pink Floyd - Wish You Were Here",
+      "thumb": "https://i.discogs.com/vefxpojDHQnXP4h5dsBP4F5JmxH_PJDyUn_nGcFL930/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxODA1/NzAtMTY3NDY2MzA3/NC0zODU3LmpwZWc.jpeg",
+      "cover_image": "https://i.discogs.com/DaUbb7ZXNUZ-QH9CUQ_NbOS01zpG_ZGU6WPy5cJRwWM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxODA1/NzAtMTY3NDY2MzA3/NC0zODU3LmpwZWc.jpeg",
+      "resource_url": "https://api.discogs.com/releases/9180570",
+      "community": {
+        "want": 3631,
+        "have": 35869
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "180g",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "year": "2016",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Reissue",
+        "Remastered",
+        "Stereo"
+      ],
+      "label": [
+        "Pink Floyd Records",
+        "Pink Floyd Records",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Ltd.",
+        "Pink Floyd Music Publishers Ltd.",
+        "Roger Waters Music Overseas Ltd.",
+        "Muziekuitgeverij Artemis B.V.",
+        "Sony Music Entertainment",
+        "Sony Music Entertainment",
+        "Abbey Road Studios",
+        "Optimal Media GmbH"
+      ],
+      "type": "release",
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Art Rock",
+        "Prog Rock"
+      ],
+      "id": 25885156,
+      "barcode": [
+        "5099902988016",
+        "5 099902 988016",
+        "PFRLP9-A",
+        "PFRLP9-B",
+        "5099902988016A",
+        "5099902988016B",
+        "5099902987613-A II8r BG24222-01 A1 BG",
+        "5099902987613-B BG24222-01 B1 BG",
+        "5099902987613-A BG24222-01 A1 BG 18Λ",
+        "5099902987613-B 1LI II/F BG24222-01 B1 BG",
+        "5099902987613-A BG24222-01 A1 15=Λ BG",
+        "5099902987613-B BG24222-01 B1 7I+ BG",
+        "5099902987613-A BG24222-01 A1 BG 17T",
+        "5099902987613-B 11X BG24222-01 B1 BG",
+        "5099902987613-A 5 X + BG24222-01 A1 BG",
+        "5099902987613-B =5 BG24222-01 B1 BG",
+        "5099902987613-A BG24222-07 A7 Λ=8Λ BG",
+        "5099902987613-B BG24222-07 B7 Λ=8Λ BG",
+        "5099902987613-A 5Λ BG24222-07 A7 BG",
+        "5099902987613-B =4 BG24222-01 B7 BG",
+        "5099902987613-A BG24222-01 A1 BG 18=T",
+        "5099902987613-B BG24222-01 B1 BG 15IX",
+        "5099902987613-A BG24222-07 A> 17Λ∆ BG",
+        "5099902987613-B BG24222-07 B> 14II BG",
+        "5099902987613-A BG24222-01 A1 BG 8+x",
+        "5099902987613-B Λ5+Λ BG24222-01 B1 BG",
+        "5099902987613-A V8+Λ BG24222-01 A1 BG",
+        "5099902987613-B ∆=51 BG24222-01 B1 BG",
+        "5099902987613-A BG24222-01 A1 BG = T31  (probably =T31 mirrored & upside down)",
+        "5099902987613-B BG24222-01 B1 BG",
+        "5099902987613-A 17== BG24222-01 A1 BG",
+        "5099902987613-B 12- BG24222-01 B1 BG",
+        "5099902987613-A BG24222-07 A7 VVX BG",
+        "5099902987613-B BG24222-07 B7 VVI BG ",
+        "5099902987613-A BG24222-01 A1 BG IΛFΛ",
+        "5099902987613-B ΛNΛ BG24222-01 B1 BG",
+        "5099902987613-A BG24222-01 A1 BG I181",
+        "5099902987613-B BG24222-01 B1 BG Λ5+Λ",
+        "BG 5099902987613-A h1+ BG24222-01 A1",
+        "BG 5099902987613-B BG24222-01 B1 51⟘",
+        "5099902987613-A BG24222-01 A1 BG 17I-",
+        "5099902987613-B BG24222-01 B1 BG 12I=",
+        "5099902987613-A BG24222-01 A1 BG ΛVZΛ",
+        "5099902987613-B BG24222-01 B1 BG"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": true
+      },
+      "master_id": 11703,
+      "master_url": "https://api.discogs.com/masters/11703",
+      "uri": "/release/25885156-Pink-Floyd-Wish-You-Were-Here",
+      "catno": "PFRLP9",
+      "title": "Pink Floyd - Wish You Were Here",
+      "thumb": "https://i.discogs.com/kUKgGXNqkWRUaKbEcRFaqxrc07_uC9iNpiYhOEKwz8c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODg1/MTU2LTE2OTUyMDA1/ODgtMTk1NS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/QN7zMICI1i2TlBQaM3kCsN0f5ypqlynI3Y9gC97dhTM/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODg1/MTU2LTE2OTUyMDA1/ODgtMTk1NS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/25885156",
+      "community": {
+        "want": 671,
+        "have": 5987
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "180 Gram",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Remastered",
+            "Stereo"
+          ]
+        }
+      ]
+    }
+  ]
+}
