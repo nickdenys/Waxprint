@@ -14,12 +14,12 @@ Nick's part:
 - [ ] Create a Discogs personal access token (Discogs settings → Developers)
 - [x] Pick 20 test records, 10 with a barcode and 10 without (picked from the collection; see the table below)
 - [x] Confirm each test record's collection entry is the exact pressing you own, and that you have all 20 at hand
-- [ ] Add the app as "Waxprint" at App Store Connect → Apps → New App, once its bundle ID is registered
+- [x] Add the app as "Waxprint" at App Store Connect → Apps → New App, once its bundle ID is registered
 
 Build side:
 
 - [x] Create the Xcode project `Waxprint` (SwiftUI, iOS 27, no third-party packages) and register the bundle ID (`com.nickdenys.waxprint`, team 92899GKCYJ)
-- [ ] Upload a first empty build to TestFlight and install it on Nick's iPhone
+- [x] Upload a first build to TestFlight and install it on Nick's iPhone (0.1 build 1, internal group "Nick")
 - [ ] Write a script that downloads the 20 test releases (and their masters' version lists) from Discogs into the repo, for the tests
 
 ## The test records are the hardest albums in Nick's collection
