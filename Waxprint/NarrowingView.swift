@@ -168,6 +168,15 @@ private struct QuestionView: View {
 
     @State private var typed = ""
     @State private var noMatch = false
+    @FocusState private var typing: Bool
+
+    private var hasTyped: Bool { !typed.trimmingCharacters(in: .whitespaces).isEmpty }
+
+    private func checkRunout() {
+        guard hasTyped else { return }
+        typing = false
+        noMatch = !onRunout(typed)
+    }
 
     var body: some View {
         VStack(spacing: 24) {
@@ -181,16 +190,27 @@ private struct QuestionView: View {
             Spacer()
             if question.detail.kind == .runout || question.detail.kind == .runoutReading {
                 let or = question.options.isEmpty ? "Type" : "Or type"
-                VStack(alignment: .leading, spacing: 4) {
+                VStack(alignment: .leading, spacing: 8) {
                     TextField(question.detail.side.map { "\(or) the side \($0) runout" } ?? "\(or) the runout", text: $typed)
                         .textFieldStyle(.roundedBorder)
                         .textInputAutocapitalization(.characters)
                         .autocorrectionDisabled()
-                        .submitLabel(.done)
-                        .onSubmit { noMatch = !onRunout(typed) }
+                        .submitLabel(.go)
+                        .focused($typing)
+                        .onSubmit(checkRunout)
+                        .onChange(of: typed) { noMatch = false }
                     if noMatch {
                         Text("That doesn\u{2019}t match any release\u{2019}s runout closely enough.")
                             .font(.footnote).foregroundStyle(.red)
+                    }
+                    // Only once something is typed with Yes/No on screen, so
+                    // there is one main button at a time.
+                    if question.options.isEmpty || hasTyped {
+                        Button(action: checkRunout) {
+                            Text("Check runout").font(.title3.weight(.medium)).frame(maxWidth: .infinity, minHeight: 44)
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .disabled(!hasTyped)
                     }
                 }
             }
@@ -206,10 +226,11 @@ private struct QuestionView: View {
     private var answers: some View {
         VStack(spacing: 12) {
             ForEach(question.options, id: \.self) { option in
-                Button { onAnswer(option) } label: {
+                let button = Button { onAnswer(option) } label: {
                     Text(option).font(.title3.weight(.medium)).frame(maxWidth: .infinity, minHeight: 44)
                 }
-                .buttonStyle(.borderedProminent)
+                // A typed runout makes "Check runout" the main button.
+                if hasTyped { button.buttonStyle(.bordered) } else { button.buttonStyle(.borderedProminent) }
             }
             Button { onAnswer(nil) } label: {
                 Text("I can't tell").font(.title3).frame(maxWidth: .infinity, minHeight: 44)
