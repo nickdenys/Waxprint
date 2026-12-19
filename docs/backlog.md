@@ -11,7 +11,7 @@ Status: Todo
 Nick's part:
 
 - [ ] Claim the Max API credits (claude.ai → Settings → Billing → API credits), link a Console organization, and create an API key
-- [ ] Create a Discogs personal access token (Discogs settings → Developers)
+- [x] Create a Discogs personal access token (Discogs settings → Developers)
 - [x] Pick 20 test records, 10 with a barcode and 10 without (picked from the collection; see the table below)
 - [x] Confirm each test record's collection entry is the exact pressing you own, and that you have all 20 at hand
 - [x] Add the app as "Waxprint" at App Store Connect → Apps → New App, once its bundle ID is registered
@@ -20,7 +20,7 @@ Build side:
 
 - [x] Create the Xcode project `Waxprint` (SwiftUI, iOS 27, no third-party packages) and register the bundle ID (`com.nickdenys.waxprint`, team 92899GKCYJ)
 - [x] Upload a first build to TestFlight and install it on Nick's iPhone (0.1 build 1, internal group "Nick")
-- [ ] Write a script that downloads the 20 test releases (and their masters' version lists) from Discogs into the repo, for the tests
+- [x] Write a script that downloads the 20 test releases (and their masters' version lists) from Discogs into the repo, for the tests
 
 ## The test records are the hardest albums in Nick's collection
 
@@ -51,15 +51,15 @@ All 20 come from albums with 100 to 778 vinyl versions on Discogs, which is wher
 
 ## Slice 1: Scan a barcode and see the matching releases
 
-Status: Doing. Everything is built. Searching the live API with the app's client lists the right release for all 10 barcoded test records. A test checks that overlapping requests stay within the limit. The app looks up and saves the username on launch in the simulator. The unticked items are built but not yet tried in the running app. The scanner needs a real iPhone, because the simulator has no camera.
+Status: Done. On Nick's iPhone (TestFlight build 1), scanning the 10 barcoded test records works, and the app uses the token from Settings.
 
-- [ ] Settings screen for the Discogs token and Anthropic API key, stored in the Keychain
+- [x] Settings screen for the Discogs token and Anthropic API key, stored in the Keychain
 - [x] Discogs client: the token header, a fixed `User-Agent`, and the throttle that stays under 50 requests a minute, also when requests overlap
 - [x] Look up the username with `GET /oauth/identity` on launch and save it
-- [ ] Barcode scanner (VisionKit, EAN-13 and UPC-A)
+- [x] Barcode scanner (VisionKit, EAN-13 and UPC-A)
 - [x] Search by barcode, limited to vinyl releases
 - [x] Candidate list: cover thumbnail, title, country, year, label and catalog number, format
-- [ ] Tapping a candidate opens it in the Discogs app
+- [x] Tapping a candidate opens it in the Discogs app
 
 **Done when** scanning each of the 10 barcoded test records shows a list that contains the correct release.
 
@@ -92,7 +92,7 @@ Status: Doing. Everything except Claude's part is built, but voice is untested: 
 
 ## Slice 4: Add the record to the collection
 
-Status: Doing. Everything is built. Folders, fields, and the duplicate warning work against Nick's live collection in the simulator (Sgt. Pepper shows "Already in your collection in Pop / Rock"). Adding and setting fields are tested only against a stubbed Discogs, because nothing gets written to the real collection without Nick's OK; whether Discogs accepts the field value as a JSON body is only confirmed by the done test. The done test needs Nick to add 3 records. Saying a condition needs the iPhone's microphone.
+Status: Done, except the timing. On Nick's iPhone, 3 test records went into the chosen folder with the right condition and notes, so Discogs accepts the field values. The 15-second target wasn't timed. Saying a condition is untested, since Nick tested without voice.
 
 - [x] Load folders and custom fields once per launch
 - [x] Duplicate warning when the release is already in the collection
@@ -109,7 +109,7 @@ Status: Doing. Everything is built and works against live Discogs data in the si
 - Duplicate entries for one pressing, where one lists a subset of the other's runouts: A Hard Day's Night (649306, 3 left), Let It Bleed (4730551, 2 left), and 2112 (13580485, 3 left once details load).
 - Pressings that differ only in notes and free-text format details, such as tax codes on the sleeve: Help! (9131502, 33 left), Tapestry (387851, 4 left), and Making Movies (945645, 5 left).
 
-Claude reading the notes, as for Wish You Were Here in slice 2, is the planned fix for the second kind. Saying the catalog number is untested on a device.
+Claude reading the notes, as for Wish You Were Here in slice 2, is the planned fix for the second kind. Typing a catalog number works on Nick's iPhone; saying it is untested.
 
 The decade question is the main splitter in search data, but it's also the riskiest. A repress often prints only the album's original ℗ year, and a wrong decade removes Nick's release. The question tells him not to go by the ℗ year and to skip when unsure. The tests always answer with the release's Discogs year, so they can't catch this mistake.
 
