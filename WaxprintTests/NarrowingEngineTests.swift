@@ -187,6 +187,27 @@ struct NarrowingEngineTests {
         #expect(engine.steps.last?.removed == [1])
     }
 
+    @Test func goingBackUndoesAnswersAndSkipsButKeepsLoadedDetails() throws {
+        let records: [Record] = try Self.load("barcoded.json")
+        let record = try #require(records.first { !Self.needsNotes.contains($0.release) })
+        let full = try Self.candidates(for: record.barcode)
+        var engine = NarrowingEngine(candidates: full.map { Candidate(summary: $0.summary) })
+        let first = try #require(engine.nextQuestion())
+        engine.skip(first)
+        let second = try #require(engine.nextQuestion())
+        let truth = try #require(full.first { $0.id == record.release })
+        engine.answer(second, with: try #require(Self.answer(second, truth: truth, in: engine)))
+        engine.attach(engine.candidates.compactMap { c in full.first { $0.id == c.id }?.release })
+
+        engine.goBack()
+        #expect(engine.steps.isEmpty)
+        #expect(engine.candidates.count == full.count)
+        #expect(engine.candidates.contains { $0.release != nil })
+        engine.goBack()
+        #expect(!engine.canGoBack)
+        #expect(engine.nextQuestion() != nil)
+    }
+
     @Test func regionsSurviveEveryCountryTheyCover() {
         func result(_ id: Int, _ country: String) -> Candidate {
             Candidate(summary: SearchResult(id: id, title: "X", country: country, year: nil, label: nil, catno: nil, format: nil, thumb: nil))

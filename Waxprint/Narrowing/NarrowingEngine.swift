@@ -32,6 +32,10 @@ nonisolated struct NarrowingEngine: Sendable {
     /// The next question, worked out once per change rather than on every
     /// screen refresh: with 600 versions, building the table takes a while.
     private var cachedQuestion: Question?
+    /// The state before each answer, skip, or reading, newest last.
+    private var previous: [NarrowingEngine] = []
+    /// Every release detail loaded so far, so going back keeps them.
+    private var loaded: [Int: Release] = [:]
 
     init(candidates: [Candidate]) {
         self.candidates = candidates
@@ -113,6 +117,7 @@ nonisolated struct NarrowingEngine: Sendable {
     /// Removes the candidates that can't give `answer`. A candidate with no data
     /// for this detail stays.
     mutating func answer(_ question: Question, with answer: String) {
+        remember()
         let answers = DetailTable.build(candidates)[question.detail] ?? [:]
         let removed = candidates.filter { !(answers[$0.id]?.contains(answer) ?? true) }.map(\.id)
         candidates.removeAll { removed.contains($0.id) }
@@ -127,6 +132,7 @@ nonisolated struct NarrowingEngine: Sendable {
     /// given in reply to `question` counts as its answer, so it isn't asked again.
     mutating func read(_ transcript: String, side: String?, answering question: Question? = nil) -> Bool {
         guard let fits = RunoutMatcher.match(transcript, side: side, candidates: candidates) else { return false }
+        remember()
         if let question { asked.insert(question.detail) }
         asked.insert(Detail(kind: .runoutReading, side: side))
         let removed = candidates.filter { !fits.contains($0.id) }.map(\.id)
@@ -139,15 +145,45 @@ nonisolated struct NarrowingEngine: Sendable {
 
     /// "I can't tell": never ask this detail again.
     mutating func skip(_ question: Question) {
+        remember()
         asked.insert(question.detail)
         fruitlessInARow += 1
         cachedQuestion = bestQuestion()
+    }
+
+    var canGoBack: Bool { !previous.isEmpty }
+
+    /// Undoes the last answer, skip, or reading. Release details loaded since
+    /// stay, which can change the question asked next.
+    mutating func goBack() {
+        guard var last = previous.popLast() else { return }
+        last.previous = previous
+        last.loaded = loaded
+        var gained = false
+        for i in last.candidates.indices where last.candidates[i].release == nil {
+            guard let release = loaded[last.candidates[i].id] else { continue }
+            last.candidates[i].release = release
+            gained = true
+        }
+        if gained {
+            last.fruitlessInARow = 0
+            last.cachedQuestion = last.bestQuestion()
+        }
+        self = last
+    }
+
+    private mutating func remember() {
+        var state = self
+        state.previous = []
+        state.loaded = [:]
+        previous.append(state)
     }
 
     /// Swaps in loaded details for candidates that only had search data. The
     /// details bring new questions, so earlier fruitless ones no longer count.
     mutating func attach(_ releases: [Release]) {
         let byID = Dictionary(releases.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        loaded.merge(byID) { _, new in new }
         for i in candidates.indices {
             if let release = byID[candidates[i].id] { candidates[i].release = release }
         }

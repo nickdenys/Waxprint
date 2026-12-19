@@ -73,6 +73,7 @@ Status: Doing. The engine and screens work without Claude, using questions the a
 - [ ] Claude client using structured outputs: next question, and which candidates an answer fits
 - [ ] Question screen: big answer buttons, a text field, and "I can't tell" / "skip" (buttons and "I can't tell" are done; the text field needs Claude)
 - [x] Result screen with the evidence, plus the side-by-side comparison when the list stops shrinking
+- [x] Go back to the previous question, from the question, match, or comparison screen, keeping details already loaded
 - [ ] Unit tests for the engine on the saved test data, with recorded Claude replies (engine tests are done; recorded Claude replies come with the client)
 
 **Done when** all 10 barcoded test records end on the correct release, none ends on a wrong single release, and the app needs 5 questions or fewer on average.

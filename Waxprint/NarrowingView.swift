@@ -61,6 +61,13 @@ struct NarrowingView: View {
             if let error { Text(error).font(.footnote).foregroundStyle(.red).padding() }
         }
         .toolbar {
+            // Also on the match and comparison screens: a wrong tap often ends there.
+            if engine.canGoBack {
+                Button("Previous question", systemImage: "arrow.uturn.backward") {
+                    listenAgain = nil
+                    withAnimation { engine.goBack() }
+                }
+            }
             Button(voiceOn ? "Voice on" : "Voice off", systemImage: voiceOn ? "mic.fill" : "mic.slash") {
                 voiceOn.toggle()
                 if !voiceOn { voice.finish() }
