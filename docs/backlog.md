@@ -125,7 +125,7 @@ Details load once 30 or fewer releases are left, and also for up to 50 when sear
 
 ## Groove redesign
 
-Status: Doing. Every screen is rebuilt in the Groove design from Claude Design's handoff, and simulator screenshots match each board in dark and light. All tests pass. TestFlight build 4 (0.1) has it, with the Settings button fixed,, in the internal group "Nick". Voice timing, haptics, VoiceOver, and the Liquid Glass dock are untested on a device until Nick tries it.
+Status: Doing. Every screen is rebuilt in the Groove design from Claude Design's handoff, and simulator screenshots match each board in dark and light. All tests pass. TestFlight build 5 (0.1) has it, with the Settings button and the review findings fixed,, in the internal group "Nick". Voice timing, haptics, VoiceOver, and the Liquid Glass dock are untested on a device until Nick tries it.
 
 - [x] Colours, type, spacing, and shapes from the design tokens, in dark and light
 - [x] Shared parts: glass dock, count hero, groove disc, edge glow, live caption, answer tiles, grade ruler, fact grid, answer funnel, cover art, buttons
@@ -136,7 +136,7 @@ Status: Doing. Every screen is rebuilt in the Groove design from Claude Design's
 - [x] Dynamic Type through AX5: answers and Start's search panel scroll with the screen, and two-button docks stack
 - [x] Increase Contrast edges and Reduce Motion fallbacks (contrast checked in the simulator; Reduce Motion by code only)
 - [x] Nick picks how Can't tell apart looks with 3 or more releases (stacked cards, Nick's OK)
-- [x] Upload to TestFlight (build 3; build 4 fixes the Settings button on Start)
+- [x] Upload to TestFlight (build 3; build 4 fixes the Settings button on Start; build 5 fixes what a code review found)
 - [ ] Try it on Nick's iPhone, including VoiceOver and voice
 
 **Done when** Nick has used the redesign on his iPhone for a few records and is happy with it.

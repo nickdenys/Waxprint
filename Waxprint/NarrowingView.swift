@@ -32,6 +32,10 @@ struct NarrowingView: View {
     /// A runout reading that matched nothing gets one more listen.
     @State private var listenedAgain = false
     @State private var conversation: Task<Void, Never>?
+    /// The hold before an answer reaches the engine; going back cancels it.
+    @State private var holding: Task<Void, Never>?
+    /// Listening failed once (no microphone access): stop speaking questions.
+    @State private var micUnavailable = false
     @State private var forward = true
     @State private var adding: Candidate?
 
@@ -89,6 +93,7 @@ struct NarrowingView: View {
         .onChange(of: voiceOverOn) { newTurn() }
         .onDisappear {
             conversation?.cancel()
+            holding?.cancel()
             voice.finish()
         }
     }
@@ -118,6 +123,10 @@ struct NarrowingView: View {
         voice.stopSpeaking()
         spokenUpTo = nil
         guard let question = turnKey.question else { return }
+        if micUnavailable, !voiceOverOn {
+            phase = .unavailable
+            return
+        }
         guard voiceOn else {
             phase = .off
             if voiceOverOn { AccessibilityNotification.Announcement(question.detail.prompt).post() }
@@ -133,7 +142,8 @@ struct NarrowingView: View {
             phase = .speaking
             spokenUpTo = 0
             if voiceOverOn {
-                AccessibilityNotification.Announcement(question.detail.prompt).post()
+                // Listening starts only after VoiceOver finishes, or it hears itself.
+                await announce(question.detail.prompt)
             } else {
                 await voice.speak(question.detail.prompt) { spokenUpTo = $0 }
             }
@@ -150,6 +160,7 @@ struct NarrowingView: View {
             said = try await voice.listen(vocabulary: vocabulary, pause: reading ? .seconds(3) : .seconds(1.5))
         } catch {
             guard !Task.isCancelled else { return }
+            micUnavailable = true
             phase = .unavailable
             return
         }
@@ -157,6 +168,11 @@ struct NarrowingView: View {
         guard !said.isEmpty else { phase = .missed(""); return }
 
         if question.detail.kind == .runoutReading {
+            if SpokenAnswer.parse(said, options: []) == .cantTell {
+                phase = .heard(said)
+                land(question, nil, cancelTurn: false)
+                return
+            }
             runout.text = said.uppercased()
             submitRunout(question, heard: true)
             return
@@ -172,7 +188,7 @@ struct NarrowingView: View {
             // A whole runout read out loud answers a runout question too.
             if reading, let fits = RunoutMatcher.match(said, side: side, candidates: engine.candidates) {
                 phase = .heard(said)
-                hold(left: fits.count, for: .milliseconds(900)) { _ = engine.read(said, side: side, answering: question) }
+                hold(question, left: fits.count, for: .milliseconds(900)) { _ = engine.read(said, side: side, answering: question) }
             } else {
                 phase = .missed(said)
             }
@@ -185,23 +201,32 @@ struct NarrowingView: View {
     /// 400 ms hold, then the next question rises in.
     private func land(_ question: NarrowingEngine.Question, _ option: String?, cancelTurn: Bool = true) {
         guard landed == nil, heldLeft == nil else { return }
-        if cancelTurn { conversation?.cancel(); voice.stopSpeaking() }
+        if cancelTurn { stopTurn() }
         landed = .some(option)
-        hold(left: option.flatMap { engine.keeps[$0] } ?? engine.candidates.count, for: .milliseconds(400)) {
+        hold(question, left: option.flatMap { engine.keeps[$0] } ?? engine.candidates.count, for: .milliseconds(400)) {
             if let option { engine.answer(question, with: option) } else { engine.skip(question) }
         }
-        if option == nil { delta = nil }
     }
 
-    /// Shows `left` for `duration`, then applies `change` with the hand-off.
-    private func hold(left: Int, for duration: Duration, then change: @escaping () -> Void) {
+    /// A tap ends the voice turn: stop talking and close the microphone.
+    private func stopTurn() {
+        conversation?.cancel()
+        voice.stopSpeaking()
+        if phase == .speaking || phase == .listening { phase = .idle }
+    }
+
+    /// Shows `left` for `duration`, then applies `change` with the hand-off,
+    /// unless going back or leaving cancelled it, or `question` was replaced.
+    private func hold(_ question: NarrowingEngine.Question, left: Int, for duration: Duration, then change: @escaping () -> Void) {
         let before = engine.candidates.count
         withAnimation(reduceMotion ? nil : .easeOut(duration: 0.4)) {
             heldLeft = left
-            if left < before { delta = before - left }
+            delta = left < before ? before - left : nil
         }
-        Task {
-            try? await Task.sleep(for: duration)
+        holding?.cancel()
+        holding = Task {
+            do { try await Task.sleep(for: duration) } catch { return }
+            guard engine.nextQuestion() == question else { return }
             withAnimation(handoff) {
                 forward = true
                 change()
@@ -229,10 +254,10 @@ struct NarrowingView: View {
             }
             return
         }
-        if !heard { conversation?.cancel(); voice.stopSpeaking() }
+        if !heard { stopTurn() }
         runout.failed = false
         if heard { phase = .heard(text) }
-        hold(left: fits.count, for: .milliseconds(heard ? 900 : 400)) {
+        hold(question, left: fits.count, for: .milliseconds(heard ? 900 : 400)) {
             _ = engine.read(text, side: side, answering: question)
         }
     }
@@ -246,6 +271,7 @@ struct NarrowingView: View {
     }
 
     private func goBack() {
+        holding?.cancel()
         conversation?.cancel()
         voice.stopSpeaking()
         withAnimation(handoff) {
@@ -254,6 +280,19 @@ struct NarrowingView: View {
             delta = nil
             landed = nil
             heldLeft = nil
+        }
+    }
+
+    /// Posts `text` to VoiceOver and returns once it has been read, or after 10 seconds.
+    private func announce(_ text: String) async {
+        await withTaskGroup(of: Void.self) { group in
+            group.addTask {
+                for await _ in NotificationCenter.default.notifications(named: UIAccessibility.announcementDidFinishNotification) { return }
+            }
+            group.addTask { try? await Task.sleep(for: .seconds(10)) }
+            AccessibilityNotification.Announcement(text).post()
+            await group.next()
+            group.cancelAll()
         }
     }
 

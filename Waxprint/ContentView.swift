@@ -34,6 +34,8 @@ struct ContentView: View {
     @State private var listening: Task<Void, Never>?
     @State private var voiceProblem: String?
     @FocusState private var focus: StartScreen.Field?
+    /// "Type the barcode": focus the field once the scanner has closed.
+    @State private var focusAfterScanner = false
 
     var body: some View {
         NavigationStack(path: $path) {
@@ -58,22 +60,31 @@ struct ContentView: View {
                 default: CandidateListView(route: route)
                 }
             }
-            .fullScreenCover(isPresented: $scanning) {
+            .fullScreenCover(isPresented: $scanning, onDismiss: {
+                if focusAfterScanner { focus = .barcode; focusAfterScanner = false }
+            }) {
                 ScannerScreen { barcode in
                     scanning = false
-                    path.append(.barcode(barcode.filter(\.isNumber)))
+                    // Edit search then has the scanned digits to correct.
+                    typedBarcode = barcode.filter(\.isNumber)
+                    path.append(.barcode(typedBarcode))
                 } onFailure: {
                     scanning = false
                     scanProblem = "The camera stopped working. Try again, or type the barcode."
                 } onType: {
                     scanning = false
                     mode = .barcode
-                    focus = .barcode
+                    focusAfterScanner = true
                 }
             }
             // Leaving the screen, for a search, Settings, or the scanner, stops listening.
             .onDisappear { listening?.cancel() }
             .onChange(of: scanning) { if scanning { listening?.cancel() } }
+            // Only the catalog number field has a mic to stop listening with.
+            .onChange(of: mode) {
+                listening?.cancel()
+                voiceProblem = nil
+            }
             .task {
                 await model.loadUsernameIfNeeded()
                 await model.loadCollectionIfNeeded()
@@ -81,6 +92,8 @@ struct ContentView: View {
         }
         .environment(\.startOver) {
             path = []
+            scanProblem = nil
+            voiceProblem = nil
             typedBarcode = ""
             catalogNumber = ""
             artist = ""

@@ -6,6 +6,8 @@ struct AddProgress: Equatable {
     var existing: [CollectionInstance]?
     var checked = false
     var saving = false
+    /// An add was sent; it may have reached Discogs even if it failed.
+    var addAttempted = false
     /// The copy is in the collection, in this folder.
     var addedFolderID: Int?
     var addError: String?
@@ -124,7 +126,7 @@ struct AddSheet: View {
             .surface()
         }
         // An add may have reached Discogs, so the folder can't change after one.
-        .disabled(progress.addedFolderID != nil || progress.saving)
+        .disabled(progress.addAttempted || progress.addedFolderID != nil || progress.saving)
     }
 
     @ViewBuilder
@@ -289,7 +291,7 @@ struct GradeRuler: View {
                 let selected = grade == selection
                 Button { selection = selected ? "" : grade } label: {
                     Text(Grade.short(grade))
-                        .font(.system(size: 14, weight: .semibold, design: .monospaced))
+                        .font(.subheadline.monospaced().weight(.semibold))
                         .lineLimit(1).minimumScaleFactor(0.7)
                         .foregroundStyle(selected ? Color.onAccent : .textSecondary)
                         .frame(maxWidth: .infinity, minHeight: 38)

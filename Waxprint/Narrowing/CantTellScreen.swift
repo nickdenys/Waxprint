@@ -9,6 +9,8 @@ struct CantTellScreen: View {
     var onAdd: (Candidate) -> Void = { _ in }
 
     @Environment(\.openURL) private var openURL
+    @Environment(\.startOver) private var startOver
+    @Environment(\.dynamicTypeSize) private var typeSize
     @ScaledMetric(relativeTo: .title) private var headingSize: CGFloat = 30
     @State private var showSame = false
 
@@ -45,6 +47,15 @@ struct CantTellScreen: View {
             .padding(.bottom, Space.s4)
         }
         .background(Color.bgBase)
+        // None of them may be Nick's copy: Next record leaves without adding.
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                Button { startOver() } label: {
+                    HStack(spacing: Space.s2) { Text("Next record"); Image(systemName: "arrow.right") }
+                        .font(.headline).foregroundStyle(.textPrimary).padding(.horizontal, Space.s2)
+                }
+            }
+        }
         .dock {
             if candidates.count == 2 {
                 GlassDock(stacks: true) {
@@ -53,6 +64,7 @@ struct CantTellScreen: View {
                             VStack(spacing: 0) {
                                 Text("Add this one")
                                 Text(name(candidate, differences)).font(.footnote.weight(.medium)).opacity(0.8)
+                                    .lineLimit(typeSize.isAccessibilitySize ? nil : 1)
                             }
                         }
                         .buttonStyle(CTAButtonStyle(tall: true))
@@ -116,7 +128,7 @@ struct CantTellScreen: View {
             HStack(spacing: 14) {
                 ForEach(candidates) { candidate in
                     Button { openURL(candidate.summary.discogsURL) } label: {
-                        Label("\(name(candidate, differences).split(separator: " ").first.map(String.init) ?? "This") on Discogs", systemImage: "arrow.up.forward")
+                        Label("\(shortName(candidate, differences)) on Discogs", systemImage: "arrow.up.forward")
                             .labelStyle(TrailingIcon())
                             .font(.headline)
                             .foregroundStyle(.accentText)
@@ -200,17 +212,32 @@ struct CantTellScreen: View {
         .accessibilityValue(showSame ? "Expanded" : "Collapsed")
     }
 
-    /// The name that tells a release apart: the first differing plain fact,
-    /// such as its pressing plant.
+    /// The name that tells a release apart: the first plain fact only it
+    /// has, such as its pressing plant.
     private func name(_ candidate: Candidate, _ differences: Differences) -> String {
+        guard let (key, value) = naming(candidate, differences) else { return "Release \(candidate.id)" }
+        return key == "year" ? "The \(value) one" : value
+    }
+
+    /// The name in a few words, for "Delta on Discogs".
+    private func shortName(_ candidate: Candidate, _ differences: Differences) -> String {
+        guard let (key, value) = naming(candidate, differences) else { return "#\(candidate.id)" }
+        if key == "year" { return value }
+        let words = (value.split(separator: ",").first ?? "").split(separator: " ")
+        let count = ["The", "A", "An"].contains(words.first.map(String.init) ?? "") ? 2 : 1
+        return words.prefix(count).joined(separator: " ")
+    }
+
+    private func naming(_ candidate: Candidate, _ differences: Differences) -> (String, String)? {
         let i = candidates.firstIndex(of: candidate) ?? 0
         let order = ["pressing plant", "label", "sleeve printer", "country", "year", "format"]
         for key in order {
-            if let row = differences.differing.first(where: { $0.name == key }), let value = row.values[i] {
-                return key == "year" ? "The \(value) one" : value
+            if let row = differences.differing.first(where: { $0.name == key }), let value = row.values[i],
+               row.values.filter({ $0 == value }).count == 1 {
+                return (key, value)
             }
         }
-        return "Release \(candidate.id)"
+        return nil
     }
 }
 

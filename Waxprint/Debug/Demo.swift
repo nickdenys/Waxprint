@@ -16,6 +16,7 @@ struct DemoRoot: View {
             case "GScanner-aiming": ScannerScreen(onScan: { _ in }, onFailure: {}, onType: {}, still: .some(nil))
             case "GAlbums": pushed { AlbumsScreen(artist: "Sable Hours", title: "Night Ferry", albums: Demo.albums) }
             case "GAlbums-empty": pushed { AlbumsScreen(artist: "Sable Hours", title: "Night Feri", albums: []) }
+            case "GAlbums-error": pushed { AlbumsScreen(artist: "Sable Hours", title: "Night Ferry", albums: nil, error: "The Internet connection appears to be offline.") }
             case "GReleases": pushed { ReleasesScreen(heading: ("Night Ferry", "Sable Hours"), cover: Demo.ferry, results: Demo.results, narrow: .barcode("x")) }
             case "GReleases-loading": pushed { ReleasesScreen(heading: ("Night Ferry", "Sable Hours"), cover: Demo.ferry, results: nil) }
             case "GReleases-empty": pushed { ReleasesScreen(heading: ("Night Ferry", "Sable Hours"), cover: Demo.ferry, results: [], emptyMessage: "Discogs lists no vinyl versions of this album. Another album in the search may be the one.", emptyAction: "Pick another album") }
@@ -66,13 +67,14 @@ private struct DemoQuestion: View {
     @State private var runout = RunoutEntry()
 
     var body: some View {
-        let kind = board.contains("countries") ? "countries" : board.contains("runout") ? "runout" : "answers"
+        let kind = board.contains("countries") ? "countries" : board.contains("runout-yesno") ? "runout-yesno" : board.contains("runout") ? "runout" : "answers"
         let question: NarrowingEngine.Question = switch kind {
         case "countries": .init(detail: Detail(kind: .country), options: Demo.countries.map(\.0))
         case "runout": .init(detail: Detail(kind: .runoutReading, side: "A"), options: [])
+        case "runout-yesno": .init(detail: Detail(kind: .runout, value: "MPO", side: "A"), options: [Detail.yes, Detail.no])
         default: .init(detail: Detail(kind: .country), options: ["Netherlands", "UK", "US"])
         }
-        let keeps = kind == "countries" ? Dictionary(uniqueKeysWithValues: Demo.countries) : ["Netherlands": 12, "UK": 18, "US": 12]
+        let keeps = kind == "runout-yesno" ? [Detail.yes: 8, Detail.no: 34] : kind == "countries" ? Dictionary(uniqueKeysWithValues: Demo.countries) : ["Netherlands": 12, "UK": 18, "US": 12]
         let phase: VoicePhase = switch board {
         case _ where board.contains("listening") || board.contains("runout-error"): .listening
         case _ where board.contains("heard"): .heard("the Netherlands")
@@ -91,6 +93,7 @@ private struct DemoQuestion: View {
         )
         .onAppear {
             if board == "GQuestion-runout" { runout.text = "PB 41447 A2 UTOPIA MS" }
+            if board.contains("yesno-typed") { runout.text = "PB 41447 A2" }
             if board.contains("runout-error") { runout = RunoutEntry(text: "PB 41447 B2 UTOPIA", failed: true, unmatched: ["B2"]) }
         }
     }

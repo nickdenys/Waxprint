@@ -74,6 +74,10 @@ struct QuestionScreen: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private var isReading: Bool { question.detail.kind == .runoutReading }
+    /// A yes/no runout question also takes the whole runout, typed.
+    private var takesRunout: Bool { question.detail.kind == .runout }
+    /// Check runout leads the dock once there's a runout to check.
+    private var checksRunout: Bool { isReading || (takesRunout && !runout.text.trimmingCharacters(in: .whitespaces).isEmpty) }
     private var isGrid: Bool { question.options.count > 6 }
 
     var body: some View {
@@ -197,11 +201,7 @@ struct QuestionScreen: View {
         if isReading {
             VStack(spacing: Space.s2 + 2) {
                 RunoutArc(text: runout.text, unmatched: runout.unmatched, failed: runout.failed)
-                RunoutField(side: question.detail.side, entry: $runout, listening: phase == .listening, voiceAvailable: phase != .unavailable, onSubmit: onRunout, onMic: onStatus)
-                if runout.failed {
-                    FieldError(message: "No runout is close to this. Read it again, or type it.")
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                }
+                runoutEntry
                 cantTellWide(icon: false)
             }
             .padding(.horizontal, Space.s1)
@@ -228,6 +228,16 @@ struct QuestionScreen: View {
                 }
             }
             if !tileForCantTell { cantTellWide(icon: true).padding(.horizontal, Space.s1) }
+            if takesRunout { runoutEntry.padding(.horizontal, Space.s1) }
+        }
+    }
+
+    @ViewBuilder
+    private var runoutEntry: some View {
+        RunoutField(side: question.detail.side, entry: $runout, listening: phase == .listening, voiceAvailable: phase.isOn, onSubmit: onRunout, onMic: onStatus)
+        if runout.failed {
+            FieldError(message: "No runout is close to this. Read it again, or type it.")
+                .frame(maxWidth: .infinity, alignment: .leading)
         }
     }
 
@@ -318,7 +328,7 @@ struct QuestionScreen: View {
             Button("Previous question", systemImage: "arrow.uturn.backward", action: onBack)
                 .buttonStyle(DockIconButtonStyle())
                 .disabled(!canGoBack)
-            if isReading {
+            if checksRunout {
                 Button("Check runout", action: onRunout)
                     .buttonStyle(.cta)
                     .disabled(runout.text.trimmingCharacters(in: .whitespaces).isEmpty)

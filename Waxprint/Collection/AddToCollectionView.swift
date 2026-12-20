@@ -56,7 +56,7 @@ struct AddToCollectionView: View {
     private var progress: AddProgress {
         guard let adder else { return AddProgress() }
         return AddProgress(
-            existing: adder.existing, checked: adder.checked, saving: adder.saving,
+            existing: adder.existing, checked: adder.checked, saving: adder.saving, addAttempted: adder.addAttempted,
             addedFolderID: adder.instanceID == nil ? nil : adder.folderID, addError: adder.addError,
             savedFields: adder.savedFields, failedFields: adder.failedFields, isDone: adder.isDone
         )

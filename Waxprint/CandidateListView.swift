@@ -105,6 +105,7 @@ struct ReleasesScreen: View {
     var onEmpty: () -> Void = {}
 
     @Environment(\.openURL) private var openURL
+    @ScaledMetric(relativeTo: .largeTitle) private var errorIcon: CGFloat = 44
 
     var body: some View {
         ScrollView {
@@ -112,7 +113,7 @@ struct ReleasesScreen: View {
                 if let error {
                     VStack(alignment: .leading, spacing: 6) {
                         Image(systemName: error.localizedCaseInsensitiveContains("offline") ? "wifi.slash" : "exclamationmark.triangle")
-                            .font(.system(size: 44, weight: .medium)).foregroundStyle(.error)
+                            .font(.system(size: errorIcon, weight: .medium)).foregroundStyle(.error)
                         Text("Search failed").displayFont(.questionDisplay).foregroundStyle(.textPrimary).padding(.top, 12)
                         Text(error).font(.questionHint).foregroundStyle(.textSecondary).frame(maxWidth: 300, alignment: .leading)
                     }
@@ -219,20 +220,23 @@ struct ReleasesScreen: View {
 struct ReleaseRow: View {
     let result: SearchResult
 
+    @ScaledMetric(relativeTo: .headline) private var codeBox: CGFloat = 52
+
     var body: some View {
         let code = Vocabulary.countryCode(result.country) ?? "\u{2014}"
         let catno = result.catno.flatMap { $0.isEmpty || $0.lowercased() == "none" ? nil : $0 }
         HStack(spacing: 14) {
             Text(code)
-                .font(.system(size: code.count <= 3 ? 18 : 11, weight: .bold, design: .monospaced))
+                .font(code.count <= 3 ? .headline.monospaced().bold() : .caption2.monospaced().bold())
                 .multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.6)
                 .foregroundStyle(.textPrimary)
-                .frame(width: 52, height: 52)
+                .frame(width: codeBox, height: codeBox)
                 .background(Color.bgInset, in: .rect(cornerRadius: 14, style: .continuous))
             VStack(alignment: .leading, spacing: 2) {
                 (Text(result.label?.first?.replacing(#/\s\(\d+\)$/#, with: "") ?? "Unknown label")
                     + Text(catno.map { " \u{00B7} \($0)" } ?? "").font(.body.monospaced().weight(.semibold)))
-                    .font(.headline).foregroundStyle(.textPrimary).lineLimit(1)
+                    // Two lines, so a long label never cuts off the catalog number.
+                    .font(.headline).foregroundStyle(.textPrimary).lineLimit(2)
                 Text(([result.year].compactMap { $0 } + [(result.format ?? []).filter { $0 != "Vinyl" }.joined(separator: ", ")]).filter { !$0.isEmpty }.joined(separator: " \u{00B7} "))
                     .font(.footnote).foregroundStyle(.textSecondary).lineLimit(1)
             }
@@ -297,7 +301,7 @@ struct AlbumsScreen: View {
 
     var body: some View {
         ScrollView {
-            if let albums, albums.isEmpty || error != nil {
+            if error != nil || albums?.isEmpty == true {
                 empty
             } else if let albums {
                 VStack(alignment: .leading, spacing: 0) {

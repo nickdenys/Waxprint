@@ -21,10 +21,6 @@ struct ScannerScreen: View {
             if still == nil {
                 BarcodeScannerView { barcode in
                     self.found = barcode
-                    Task {
-                        try? await Task.sleep(for: .milliseconds(700))
-                        onScan(barcode)
-                    }
                 } onFailure: {
                     onFailure()
                 }
@@ -34,6 +30,13 @@ struct ScannerScreen: View {
             }
             ScannerOverlay(found: found != nil)
         }
+        // "Got it" for a moment, then hand the code on. Cancel or Type the
+        // barcode in that moment closes the scanner, which cancels this.
+        .task(id: self.found) {
+            guard let barcode = self.found else { return }
+            do { try await Task.sleep(for: .milliseconds(700)) } catch { return }
+            onScan(barcode)
+        }
         .overlay(alignment: .top) {
             HStack {
                 Button("Cancel") { dismiss() }
@@ -41,7 +44,7 @@ struct ScannerScreen: View {
                     .padding(.horizontal, Space.s5).frame(minHeight: Size.tapMin)
                     .glassEffect(.regular.interactive(), in: .capsule)
                 Spacer()
-                Button(torch ? "Torch off" : "Torch", systemImage: torch ? "flashlight.on.fill" : "flashlight.off.fill") { toggleTorch() }
+                Button("Torch", systemImage: torch ? "flashlight.on.fill" : "flashlight.off.fill") { toggleTorch() }
                     .labelStyle(.iconOnly).font(.headline).foregroundStyle(.white)
                     .frame(width: Size.tapMin, height: Size.tapMin)
                     .glassEffect(.regular.interactive(), in: .circle)
