@@ -24,24 +24,39 @@ nonisolated struct Detail: Hashable, Sendable {
 
     var isYesNo: Bool { value != nil }
 
+    /// The question and where to look, spoken together.
+    var prompt: String { [question, hint].compactMap { $0 }.joined(separator: " ") }
+
     /// The question, worded by the app until Claude words it (ADR 3).
-    var prompt: String {
+    var question: String {
         let v = value ?? ""
         switch kind {
-        case .country: return "Where was this pressing made? Look for \u{201C}Made in…\u{201D} on the sleeve or label."
-        case .pressingPlant: return "Who pressed it? Look for the pressing plant on the sleeve or label."
-        case .sleevePrinter: return "Who printed the sleeve? It\u{2019}s usually in small print on the back or the spine."
+        case .country: return "Where was this pressing made?"
+        case .pressingPlant: return "Who pressed it?"
+        case .sleevePrinter: return "Who printed the sleeve?"
         case .catalogNumber: return "Is the catalog number \u{201C}\(v)\u{201D} on the spine, sleeve, or label?"
         case .label: return "Is \u{201C}\(v)\u{201D} printed on the label or sleeve?"
         case .feature: return "Does the sleeve or record show \u{201C}\(v)\u{201D}?"
-        // A decade, not a year. Represses often print only the album's original
-        // ℗ year, and a wrong decade removes Nick's release, so the question
-        // warns against it.
-        case .decade: return "Which decade was this copy pressed in? Not the \u{2117} year on the sleeve: skip if you\u{2019}re not sure."
+        case .decade: return "Which decade was this copy pressed in?"
         case .runout:
             if let side { return "Does the side \(side) runout include \u{201C}\(v)\u{201D}?" }
             return "Does either runout include \u{201C}\(v)\u{201D}?"
         case .runoutReading: return "Read me the \(side.map { "side \($0) " } ?? "")runout."
+        }
+    }
+
+    /// Where to look, set apart under the question.
+    var hint: String? {
+        switch kind {
+        case .country: return "Look for \u{201C}Made in\u{2026}\u{201D} on the sleeve or label."
+        case .pressingPlant: return "Look for the pressing plant on the sleeve or label."
+        case .sleevePrinter: return "It\u{2019}s usually in small print on the back or the spine."
+        // A decade, not a year. Represses often print only the album's original
+        // ℗ year, and a wrong decade removes Nick's release, so the question
+        // warns against it.
+        case .decade: return "Not the \u{2117} year on the sleeve: skip if you\u{2019}re not sure."
+        case .runoutReading: return "Etched in the smooth ring by the label."
+        case .catalogNumber, .label, .feature, .runout: return nil
         }
     }
 

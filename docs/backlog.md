@@ -122,3 +122,21 @@ Details load once 30 or fewer releases are left, and also for up to 50 when sear
 - [x] Engine tests on the 10 no-barcode test records, from both starting points
 
 **Done when** the full 20-record test passes: at least 19 correct, no wrong single match, 5 questions or fewer on average, and under 1 minute on average.
+
+## Groove redesign
+
+Status: Doing. Every screen is rebuilt in the Groove design from Claude Design's handoff, and simulator screenshots match each board in dark and light. All tests pass. TestFlight build 3 (0.1) has it, in the internal group "Nick". Voice timing, haptics, VoiceOver, and the Liquid Glass dock are untested on a device until Nick tries it.
+
+- [x] Colours, type, spacing, and shapes from the design tokens, in dark and light
+- [x] Shared parts: glass dock, count hero, groove disc, edge glow, live caption, answer tiles, grade ruler, fact grid, answer funnel, cover art, buttons
+- [x] Question screen with every voice phase, the country grid, and the runout reading
+- [x] Match, Can't tell apart (2 releases side by side, 3 or more as stacked cards), and Add to collection as a sheet
+- [x] Start with a search mode switch, scanner with torch and "Type the barcode", album picker with "Edit search", matching releases, loading, and Settings
+- [x] The engine reports how many releases each answer keeps, tested on the 20 records
+- [x] Dynamic Type through AX5: answers and Start's search panel scroll with the screen, and two-button docks stack
+- [x] Increase Contrast edges and Reduce Motion fallbacks (contrast checked in the simulator; Reduce Motion by code only)
+- [x] Nick picks how Can't tell apart looks with 3 or more releases (stacked cards, Nick's OK)
+- [x] Upload to TestFlight (build 3)
+- [ ] Try it on Nick's iPhone, including VoiceOver and voice
+
+**Done when** Nick has used the redesign on his iPhone for a few records and is happy with it.

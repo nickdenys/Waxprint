@@ -6,8 +6,15 @@ struct WaxprintApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
-                .environment(model)
+            #if DEBUG
+            if let board = UserDefaults.standard.string(forKey: "demo") {
+                DemoRoot(board: board).environment(model)
+            } else {
+                ContentView().environment(model).tint(.accentText)
+            }
+            #else
+            ContentView().environment(model).tint(.accentText)
+            #endif
         }
     }
 }

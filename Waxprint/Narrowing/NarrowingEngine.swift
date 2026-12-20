@@ -32,6 +32,8 @@ nonisolated struct NarrowingEngine: Sendable {
     /// The next question, worked out once per change rather than on every
     /// screen refresh: with 600 versions, building the table takes a while.
     private var cachedQuestion: Question?
+    /// How many releases each answer to the cached question keeps.
+    private var cachedKeeps: [String: Int] = [:]
     /// The state before each answer, skip, or reading, newest last.
     private var previous: [NarrowingEngine] = []
     /// Every release detail loaded so far, so going back keeps them.
@@ -39,7 +41,7 @@ nonisolated struct NarrowingEngine: Sendable {
 
     init(candidates: [Candidate]) {
         self.candidates = candidates
-        cachedQuestion = bestQuestion()
+        refresh()
     }
 
     /// One candidate left: the match.
@@ -52,10 +54,20 @@ nonisolated struct NarrowingEngine: Sendable {
     /// where no answer removes anyone are never asked.
     func nextQuestion() -> Question? { cachedQuestion }
 
-    private func bestQuestion() -> Question? {
-        guard candidates.count > 1, fruitlessInARow < Self.maxFruitlessInARow else { return nil }
+    /// How many releases each option of `nextQuestion()` would keep, such as
+    /// "Black" → 12, for the answer tiles. Read-only: the same counts the
+    /// engine picks the question by, and answering still removes exactly the
+    /// releases that can't give the answer (ADR 3). Empty for a runout reading.
+    var keeps: [String: Int] { cachedKeeps }
+
+    private mutating func refresh() {
+        (cachedQuestion, cachedKeeps) = bestQuestion()
+    }
+
+    private func bestQuestion() -> (Question?, [String: Int]) {
+        guard candidates.count > 1, fruitlessInARow < Self.maxFruitlessInARow else { return (nil, [:]) }
         let table = DetailTable.build(candidates)
-        var best: (question: Question, worst: Int, total: Int)?
+        var best: (question: Question, worst: Int, total: Int, keeps: [String: Int])?
 
         for (detail, answers) in table where !asked.contains(detail) {
             let options = detail.isYesNo
@@ -76,7 +88,7 @@ nonisolated struct NarrowingEngine: Sendable {
                     < (b.worst, b.total, b.question.detail.kind, b.question.options.count, b.question.detail.value ?? "")
                 if !better { continue }
             }
-            best = (question, worst, total)
+            best = (question, worst, total, Dictionary(uniqueKeysWithValues: zip(options, survivors)))
         }
 
         // Reading a whole runout can split many releases at once, but it's more
@@ -94,10 +106,10 @@ nonisolated struct NarrowingEngine: Sendable {
                 variants.count { $0.isEmpty || $0.contains { Self.withinOneEdit($0, reading) } }
             }.max() ?? candidates.count
             if worst < best?.worst ?? candidates.count {
-                best = (Question(detail: detail, options: []), worst, 0)
+                best = (Question(detail: detail, options: []), worst, 0, [:])
             }
         }
-        return best?.question
+        return (best?.question, best?.keeps ?? [:])
     }
 
     /// At most one inserted, deleted, or changed character apart.
@@ -124,7 +136,7 @@ nonisolated struct NarrowingEngine: Sendable {
         asked.insert(question.detail)
         fruitlessInARow = removed.isEmpty ? fruitlessInARow + 1 : 0
         steps.append(Step(detail: question.detail, answer: answer, removed: removed))
-        cachedQuestion = bestQuestion()
+        refresh()
     }
 
     /// Nick read a runout on `side`. Keeps the candidates it fits (ADR 5);
@@ -139,7 +151,7 @@ nonisolated struct NarrowingEngine: Sendable {
         candidates.removeAll { removed.contains($0.id) }
         fruitlessInARow = removed.isEmpty ? fruitlessInARow + 1 : 0
         steps.append(Step(detail: Detail(kind: .runoutReading, side: side), answer: transcript, removed: removed))
-        cachedQuestion = bestQuestion()
+        refresh()
         return true
     }
 
@@ -148,7 +160,7 @@ nonisolated struct NarrowingEngine: Sendable {
         remember()
         asked.insert(question.detail)
         fruitlessInARow += 1
-        cachedQuestion = bestQuestion()
+        refresh()
     }
 
     var canGoBack: Bool { !previous.isEmpty }
@@ -167,7 +179,7 @@ nonisolated struct NarrowingEngine: Sendable {
         }
         if gained {
             last.fruitlessInARow = 0
-            last.cachedQuestion = last.bestQuestion()
+            last.refresh()
         }
         self = last
     }
@@ -188,7 +200,7 @@ nonisolated struct NarrowingEngine: Sendable {
             if let release = byID[candidates[i].id] { candidates[i].release = release }
         }
         if !releases.isEmpty { fruitlessInARow = 0 }
-        cachedQuestion = bestQuestion()
+        refresh()
     }
 
     /// When search data has nothing left to ask, details load for up to this

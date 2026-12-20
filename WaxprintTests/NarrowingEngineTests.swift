@@ -175,6 +175,43 @@ struct NarrowingEngineTests {
         }
     }
 
+    /// The "keeps 12" on each answer tile is what answering it actually leaves,
+    /// at every step of Nick's path, for all 20 records.
+    @Test func keepsMatchWhatEachAnswerLeaves() throws {
+        let barcoded: [Record] = try Self.load("barcoded.json")
+        let noBarcode: [NoBarcodeRecord] = try Self.load("nobarcode.json")
+        let starts = try barcoded.map { (try Self.candidates(for: $0.barcode), $0.release) }
+            + noBarcode.map { (try Self.versions($0), $0.release) }
+        var checked = 0
+        for (start, truth) in starts {
+            var engine = NarrowingEngine(candidates: start)
+            for _ in 0..<20 {
+                if engine.needsDetails {
+                    engine.attach(engine.candidates.filter { $0.release == nil }.compactMap { Self.details($0.id) })
+                }
+                guard let question = engine.nextQuestion() else { break }
+                if question.detail.kind == .runoutReading {
+                    #expect(engine.keeps.isEmpty)
+                } else {
+                    #expect(Set(engine.keeps.keys) == Set(question.options))
+                    for option in question.options {
+                        var answered = engine
+                        answered.answer(question, with: option)
+                        #expect(engine.keeps[option] == answered.candidates.count, "release \(truth), \(question.detail.summary): \(option)")
+                        checked += 1
+                    }
+                }
+                let current = engine.candidates.first { $0.id == truth }
+                if let current, let answer = Self.answer(question, truth: current, in: engine) {
+                    engine.answer(question, with: answer)
+                } else {
+                    engine.skip(question)
+                }
+            }
+        }
+        #expect(checked > 100)
+    }
+
     @Test func unknownCandidatesSurviveAnswers() {
         func result(_ id: Int, country: String?) -> Candidate {
             Candidate(summary: SearchResult(id: id, title: "X", country: country, year: nil, label: nil, catno: nil, format: nil, thumb: nil))

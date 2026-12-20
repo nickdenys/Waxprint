@@ -12,15 +12,19 @@ enum VoiceError: LocalizedError {
 final class Voice: NSObject, AVSpeechSynthesizerDelegate {
     private let synthesizer = AVSpeechSynthesizer()
     private var speaking: (id: ObjectIdentifier, done: CheckedContinuation<Void, Never>)?
+    /// Called with the end of each word as it starts being spoken, in UTF-16 offsets.
+    private var onWord: ((Int) -> Void)?
 
     override init() {
         super.init()
         synthesizer.delegate = self
     }
 
-    /// Speaks `text` and returns when it's done or interrupted.
-    func speak(_ text: String) async {
+    /// Speaks `text` and returns when it's done or interrupted. `onWord` gets
+    /// the UTF-16 offset where each word ends as it starts being spoken.
+    func speak(_ text: String, onWord: ((Int) -> Void)? = nil) async {
         stopSpeaking()
+        self.onWord = onWord
         Self.activateSession()
         let utterance = AVSpeechUtterance(string: text)
         utterance.voice = AVSpeechSynthesisVoice(language: "en-US")
@@ -39,6 +43,7 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
     }
 
     func stopSpeaking() {
+        onWord = nil
         speaking?.done.resume()
         speaking = nil
         synthesizer.stopSpeaking(at: .immediate)
@@ -55,6 +60,11 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         Task { @MainActor in self.finished(id) }
     }
 
+    nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, willSpeakRangeOfSpeechString characterRange: NSRange, utterance: AVSpeechUtterance) {
+        let id = ObjectIdentifier(utterance), end = characterRange.upperBound
+        Task { @MainActor in if self.speaking?.id == id { self.onWord?(end) } }
+    }
+
     nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel utterance: AVSpeechUtterance) {
         let id = ObjectIdentifier(utterance)
         Task { @MainActor in self.finished(id) }
@@ -62,6 +72,7 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
 
     private func finished(_ id: ObjectIdentifier) {
         guard speaking?.id == id else { return }
+        onWord = nil
         speaking?.done.resume()
         speaking = nil
     }

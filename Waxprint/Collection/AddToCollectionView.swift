@@ -1,11 +1,13 @@
 import SwiftUI
 
 /// Adds the matched release to a folder with condition and notes (ADR 6).
+/// Shown as a sheet; drives AddSheet with the release's CollectionAdder.
 struct AddToCollectionView: View {
     let candidate: Candidate
 
     @Environment(AppModel.self) private var model
-    @Environment(\.openURL) private var openURL
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.startOver) private var startOver
     /// Updated only when a copy is added.
     @AppStorage("lastFolderID") private var lastFolderID = 1
     @State private var folderID = 1
@@ -16,58 +18,34 @@ struct AddToCollectionView: View {
     @State private var error: String?
 
     var body: some View {
-        Form {
-            Section {
-                Text(candidate.summary.title).font(.headline)
-                if let existing = adder?.existing, !existing.isEmpty {
-                    Label(duplicateWarning(existing), systemImage: "exclamationmark.triangle.fill")
-                        .foregroundStyle(.orange)
-                }
+        AddSheet(
+            candidate: candidate,
+            folders: model.folders,
+            folderID: $folderID,
+            fields: model.fields,
+            values: Binding(get: { adder?.values ?? [:] }, set: { adder?.values = $0 }),
+            progress: progress,
+            listeningField: listening?.field,
+            loadError: error ?? model.collectionError,
+            onSave: save,
+            onClose: { dismiss() },
+            onSay: { field in
+                if let listening, listening.field == field.id { listening.task.cancel(); return }
+                guard let adder else { return }
+                listening = (field.id, Task { await listen(for: field, adder: adder) })
+            },
+            onReload: { Task { await load() } },
+            onNextRecord: {
+                dismiss()
+                startOver()
             }
-
-            Section("Folder") {
-                Picker("Folder", selection: $folderID) {
-                    ForEach(model.folders.filter { $0.id != 0 }) { Text($0.name).tag($0.id) }
-                }
-                // An add may have reached Discogs, so the folder can't change after one.
-                .disabled(adder?.addAttempted == true)
-            }
-
-            if let adder {
-                Section {
-                    ForEach(model.fields) { field in
-                        fieldRow(field, adder: adder)
-                    }
-                } header: {
-                    Text("Condition and notes")
-                } footer: {
-                    if let heard { Text(heard) }
-                }
-            }
-
-            Section {
-                Button(action: save) {
-                    HStack {
-                        Text(buttonTitle).font(.headline)
-                        Spacer()
-                        if adder?.saving == true || adder?.checked == false { ProgressView() }
-                    }
-                }
-                .disabled(!canSave)
-                if adder?.isDone == true {
-                    Button("Open in Discogs", systemImage: "arrow.up.forward.app") { openURL(candidate.summary.discogsURL) }
-                }
-                if model.fields.isEmpty, model.collectionError != nil {
-                    Button("Load folders and fields again") { Task { await load() } }
-                }
-            } footer: {
-                if let message = adder?.addError ?? error ?? model.collectionError {
-                    Text(message).foregroundStyle(.red)
-                }
-            }
+        )
+        .safeAreaInset(edge: .top) {
+            if let heard { Banner(.warning, Text(heard)).padding(.horizontal, Space.s4).padding(.top, 60) }
         }
-        .navigationTitle("Add to collection")
-        .navigationBarTitleDisplayMode(.inline)
+        .presentationDragIndicator(.visible)
+        .presentationCornerRadius(Radius.xl)
+        .presentationBackground(Color.bgBase)
         .task { await load() }
         .onDisappear {
             listening?.task.cancel()
@@ -75,55 +53,13 @@ struct AddToCollectionView: View {
         }
     }
 
-    /// Waits for the duplicate check and the fields, so nothing is added
-    /// without a chance to warn or to set the condition.
-    private var canSave: Bool {
-        guard let adder, adder.checked, !adder.saving, !model.fields.isEmpty else { return false }
-        return !adder.isDone
-    }
-
-    private var buttonTitle: String {
-        guard let adder else { return "Add to collection" }
-        if adder.instanceID == nil { return adder.addError == nil ? "Add to collection" : "Try again" }
-        if adder.isDone { return "Added" }
-        return adder.failedFields.isEmpty ? "Save" : "Retry failed fields"
-    }
-
-    @ViewBuilder
-    private func fieldRow(_ field: CollectionField, adder: CollectionAdder) -> some View {
-        let value = Binding(get: { adder.values[field.id] ?? "" }, set: { adder.values[field.id] = $0 })
-        let saved = adder.savedFields.contains(field.id)
-        VStack(alignment: .leading, spacing: 4) {
-            if field.isDropdown {
-                HStack {
-                    Picker(field.name, selection: value) {
-                        Text("Not set").tag("")
-                        ForEach(field.options ?? [], id: \.self) { Text($0).tag($0) }
-                    }
-                    Button {
-                        let task = Task { await listen(for: field, adder: adder) }
-                        listening = (field.id, task)
-                    } label: {
-                        Image(systemName: listening?.field == field.id ? "waveform" : "mic")
-                    }
-                    .buttonStyle(.borderless)
-                    .disabled(listening != nil || saved)
-                    .accessibilityLabel("Say the \(field.name.lowercased())")
-                }
-            } else {
-                TextField(field.name, text: value, axis: .vertical).lineLimit(1...4)
-            }
-            if let failure = adder.failedFields[field.id] {
-                Text("Didn\u{2019}t save: \(failure)").font(.footnote).foregroundStyle(.red)
-            }
-        }
-        .disabled(saved)
-    }
-
-    private func duplicateWarning(_ existing: [CollectionInstance]) -> String {
-        let names = Set(existing.compactMap { copy in model.folders.first { $0.id == copy.folderID }?.name }).sorted()
-        let place = names.isEmpty ? "" : " in \(names.joined(separator: ", "))"
-        return existing.count == 1 ? "Already in your collection\(place)." : "Already in your collection \(existing.count) times\(place)."
+    private var progress: AddProgress {
+        guard let adder else { return AddProgress() }
+        return AddProgress(
+            existing: adder.existing, checked: adder.checked, saving: adder.saving,
+            addedFolderID: adder.instanceID == nil ? nil : adder.folderID, addError: adder.addError,
+            savedFields: adder.savedFields, failedFields: adder.failedFields, isDone: adder.isDone
+        )
     }
 
     private func load() async {

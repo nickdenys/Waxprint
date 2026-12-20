@@ -16,8 +16,17 @@ nonisolated struct SearchResult: Decodable, Identifiable, Hashable, Sendable {
     let catno: String?
     let format: [String]?
     let thumb: String?
+    /// The full-size cover (search results only); costs no extra request.
+    var coverImage: String? = nil
+
+    enum CodingKeys: String, CodingKey {
+        case id, title, country, year, label, catno, format, thumb
+        case coverImage = "cover_image"
+    }
 
     var thumbURL: URL? { thumb.flatMap { URL(string: $0) } }
+    /// The large cover when there is one, else the thumbnail.
+    var coverURL: URL? { coverImage.flatMap { URL(string: $0) } ?? thumbURL }
     var discogsURL: URL { URL(string: "https://www.discogs.com/release/\(id)")! }
 }
 
@@ -133,8 +142,15 @@ nonisolated struct MasterResult: Decodable, Identifiable, Hashable, Sendable {
     let format: [String]?
     let country: String?
     let thumb: String?
+    var coverImage: String? = nil
+
+    enum CodingKeys: String, CodingKey {
+        case id, title, year, format, country, thumb
+        case coverImage = "cover_image"
+    }
 
     var thumbURL: URL? { thumb.flatMap { URL(string: $0) } }
+    var coverURL: URL? { coverImage.flatMap { URL(string: $0) } ?? thumbURL }
     var isLP: Bool { format?.contains("LP") ?? false }
 }
 
