@@ -9,6 +9,7 @@ enum Route: Hashable {
     case album(artist: String, title: String)
     case master(MasterResult)
     case narrow(results: [SearchResult], title: String?, cover: URL?)
+    case settings
 }
 
 /// The vinyl releases matching a barcode, a catalog number, or one album.
@@ -47,6 +48,7 @@ struct CandidateListView: View {
             return (parts.title, parts.artist)
         case .album(let artist, let title): return (title, artist)
         case .narrow(_, let title, _): return (title ?? "", nil)
+        case .settings: return ("", nil)
         }
     }
 
@@ -59,7 +61,7 @@ struct CandidateListView: View {
         switch route {
         case .barcode(let barcode): "Discogs has no vinyl release with barcode \(barcode)."
         case .catalogNumber(let number): "Discogs has no vinyl release with catalog number \(number). Check it, or search by artist and title."
-        case .album, .master, .narrow: "Discogs lists no vinyl versions of this album. Another album in the search may be the one."
+        case .album, .master, .narrow, .settings: "Discogs lists no vinyl versions of this album. Another album in the search may be the one."
         }
     }
 
@@ -71,7 +73,7 @@ struct CandidateListView: View {
             case .barcode(let barcode): results = try await discogs.releases(barcode: barcode)
             case .catalogNumber(let number): results = try await discogs.releases(catalogNumber: number)
             case .master(let master): results = try await discogs.vinylVersions(masterID: master.id)
-            case .album, .narrow: return
+            case .album, .narrow, .settings: return
             }
         } catch {
             self.error = error.localizedDescription

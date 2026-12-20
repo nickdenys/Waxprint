@@ -54,10 +54,10 @@ struct ContentView: View {
                 case .album(let artist, let title): AlbumListView(artist: artist, title: title)
                 case .narrow(let results, let title, let cover):
                     NarrowingView(results: results, album: title.map { ($0, cover) })
+                case .settings: SettingsView()
                 default: CandidateListView(route: route)
                 }
             }
-            .navigationDestination(for: SettingsRoute.self) { _ in SettingsView() }
             .fullScreenCover(isPresented: $scanning) {
                 ScannerScreen { barcode in
                     scanning = false
@@ -136,8 +136,6 @@ struct ContentView: View {
     }
 }
 
-/// Settings is pushed by value, so the Start screen's gear needs no state.
-struct SettingsRoute: Hashable {}
 
 /// Start: the record-shaped Scan button, and a glass panel to search by
 /// barcode, catalog number, or artist and title. Stateless.
@@ -171,7 +169,7 @@ struct StartScreen: View {
                 }
                 .padding(.horizontal, Space.s5)
                 if !hasToken {
-                    NavigationLink(value: SettingsRoute()) {
+                    NavigationLink(value: Route.settings) {
                         HStack(spacing: 14) {
                             Image(systemName: "key.fill").font(.title2).foregroundStyle(.accentText)
                             VStack(alignment: .leading, spacing: 2) {
@@ -209,7 +207,7 @@ struct StartScreen: View {
         .overlay { if listening { EdgeGlow(state: .listening) } }
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
-                NavigationLink(value: SettingsRoute()) { Label("Settings", systemImage: "gearshape") }
+                NavigationLink(value: Route.settings) { Label("Settings", systemImage: "gearshape") }
                     .tint(.textPrimary)
             }
         }
