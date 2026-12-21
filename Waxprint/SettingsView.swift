@@ -82,7 +82,7 @@ struct SettingsScreen: View {
                 if !voiceLog.isEmpty {
                     VStack(alignment: .leading, spacing: Space.s2) {
                         HStack {
-                            Text("Last voice attempt").font(.headline).foregroundStyle(.textPrimary)
+                            Text("Voice log").font(.headline).foregroundStyle(.textPrimary)
                             Spacer()
                             Button("Copy", systemImage: "doc.on.doc") { UIPasteboard.general.string = voiceLog }
                                 .font(.subheadline.weight(.semibold)).foregroundStyle(.accentText)

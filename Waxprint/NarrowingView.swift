@@ -156,7 +156,7 @@ struct NarrowingView: View {
         let reading = question.detail.kind == .runout || question.detail.kind == .runoutReading
         let said: String
         do {
-            said = try await voice.listen(vocabulary: vocabulary, pause: reading ? .seconds(3) : .seconds(1.5)) {
+            said = try await voice.listen(source: "Question: \(question.detail.kind)", vocabulary: vocabulary, pause: reading ? .seconds(3) : .seconds(1.5)) {
                 if !Task.isCancelled { phase = .listening }
             }
         } catch {

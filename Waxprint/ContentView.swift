@@ -138,8 +138,11 @@ struct ContentView: View {
         // Lets other apps' audio return to full volume.
         defer { voice.finish(); listening = nil }
         do {
-            let said = try await voice.listen(vocabulary: [], pause: .seconds(2))
-            guard !said.isEmpty else { return }
+            let said = try await voice.listen(source: "Start: catalog number", vocabulary: [], pause: .seconds(2))
+            guard !said.isEmpty else {
+                voiceProblem = "Didn\u{2019}t hear a catalog number. Try again, or type it."
+                return
+            }
             catalogNumber = SpokenAnswer.catalogNumber(said)
             voiceProblem = nil
         } catch {

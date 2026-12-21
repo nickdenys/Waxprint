@@ -89,8 +89,9 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
     /// `pause`, or after 40 seconds. `vocabulary` primes recognition with
     /// words like "UTOPIA". `onListening` runs once the microphone is open,
     /// since setting up can take a moment and words said before are lost.
-    @concurrent nonisolated func listen(vocabulary: [String], pause: Duration, onListening: @escaping @MainActor @Sendable () -> Void = {}) async throws -> String {
-        VoiceLog.begin()
+    /// `source` names the screen in the voice log, such as "Start: catalog number".
+    @concurrent nonisolated func listen(source: String, vocabulary: [String], pause: Duration, onListening: @escaping @MainActor @Sendable () -> Void = {}) async throws -> String {
+        VoiceLog.begin(source)
         do {
             let said = try await listenOnce(vocabulary: vocabulary, pause: pause, onListening: onListening)
             VoiceLog.add("Done: \(said.isEmpty ? "heard no words" : "\u{201C}\(said)\u{201D}")")
@@ -124,11 +125,11 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
 
         // The provider also sets up the audio session for recording, as in
         // Apple's sample; speak(_:) sets it back up for the speaker.
+        VoiceLog.add("Audio session before: \(Self.describeSession())")
         let input = try await Self.step("Opening the microphone") {
             try await CaptureInputSequenceProvider.providerWithSession(from: microphone, compatibleWith: modules)
         }
-        let session = AVAudioSession.sharedInstance()
-        VoiceLog.add("Audio session \(session.category.rawValue), \(session.mode.rawValue); input \(session.currentRoute.inputs.map(\.portName).joined(separator: ", "))")
+        VoiceLog.add("Audio session after: \(Self.describeSession())")
         let analyzer = SpeechAnalyzer(modules: modules)
         let context = AnalysisContext()
         context.contextualStrings[.general] = Array(vocabulary.prefix(100))
@@ -152,10 +153,19 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
             }
             return parts.joined(separator: " ")
         }
+        let observers = Self.observeInterruptions(of: input.captureSession) { reason in
+            streamError.withLock { $0 = $0 ?? reason }
+        }
+        defer { observers.forEach(NotificationCenter.default.removeObserver) }
+        let meter = AudioMeter(input.captureSession)
+        defer { meter.summarize() }
         do {
             try await Self.step("Starting speech recognition") {
                 try await analyzer.setContext(context)
-                try await analyzer.start(inputSequence: input.analyzerInputs)
+                try await analyzer.start(inputSequence: input.analyzerInputs.map { input in
+                    meter.measure(input)
+                    return input
+                })
             }
             input.captureSession.startRunning()
             guard input.captureSession.isRunning else {
@@ -181,6 +191,43 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
             }
             throw error
         }
+    }
+
+    private nonisolated static func describeSession() -> String {
+        let session = AVAudioSession.sharedInstance()
+        let inputs = session.currentRoute.inputs.map(\.portName).joined(separator: ", ")
+        return "\(session.category.rawValue), \(session.mode.rawValue), input \(inputs.isEmpty ? "none" : inputs), input available \(session.isInputAvailable)"
+    }
+
+    /// Logs capture errors, interruptions (a call, Siri, another app taking
+    /// the microphone) and route changes while listening; `onFailure` gets
+    /// a capture error or interruption as the reason listening failed.
+    private nonisolated static func observeInterruptions(of capture: AVCaptureSession, onFailure: @escaping @Sendable (String) -> Void) -> [any NSObjectProtocol] {
+        let center = NotificationCenter.default
+        return [
+            center.addObserver(forName: AVCaptureSession.runtimeErrorNotification, object: capture, queue: nil) { note in
+                let error = note.userInfo?[AVCaptureSessionErrorKey] as? any Error
+                VoiceLog.add("Capture error: \(error.map { String(reflecting: $0) } ?? "unknown")")
+                onFailure("The microphone stopped: \(error?.localizedDescription ?? "unknown error").")
+            },
+            center.addObserver(forName: AVCaptureSession.wasInterruptedNotification, object: capture, queue: nil) { note in
+                let reason = note.userInfo?[AVCaptureSessionInterruptionReasonKey] as? Int
+                VoiceLog.add("Capture interrupted, reason \(reason.map(String.init) ?? "unknown")")
+                onFailure("Another app or a call took the microphone.")
+            },
+            center.addObserver(forName: AVCaptureSession.interruptionEndedNotification, object: capture, queue: nil) { _ in
+                VoiceLog.add("Capture interruption ended")
+            },
+            center.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: nil) { note in
+                let type = note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt
+                // 1 is began, 0 ended.
+                VoiceLog.add("Audio session interruption, type \(type.map(String.init) ?? "unknown")")
+            },
+            center.addObserver(forName: AVAudioSession.routeChangeNotification, object: nil, queue: nil) { note in
+                let reason = note.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt
+                VoiceLog.add("Audio route changed (reason \(reason.map(String.init) ?? "unknown")): \(describeSession())")
+            },
+        ]
     }
 
     /// Runs one step of listening, naming it in any error so a failure on
@@ -232,27 +279,85 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
     }
 }
 
-/// What happened during the last listen, with seconds since it started,
-/// for Settings to show and copy when voice misbehaves on the phone.
+/// What happened during the last few listens, with seconds since each
+/// started, for Settings to show and copy when voice misbehaves.
 nonisolated enum VoiceLog {
-    private static let state = Mutex<(start: ContinuousClock.Instant, lines: [String])>((.now, []))
-
-    static func begin() {
-        let now = ContinuousClock.now
-        let date = Date.now.formatted(date: .abbreviated, time: .standard)
-        state.withLock { $0 = (now, ["Listen started \(date)"]) }
+    private struct Attempt {
+        var start: ContinuousClock.Instant
+        var lines: [String]
     }
 
-    static func add(_ line: String) {
+    private static let attempts = Mutex<[Attempt]>([])
+
+    static func begin(_ source: String) {
         let now = ContinuousClock.now
-        state.withLock { s in
-            let elapsed = (now - s.start).components
-            let seconds = Double(elapsed.seconds) + Double(elapsed.attoseconds) / 1e18
-            s.lines.append(String(format: "%6.2f s  ", seconds) + line)
+        let date = Date.now.formatted(date: .abbreviated, time: .standard)
+        attempts.withLock { a in
+            a.insert(Attempt(start: now, lines: ["\(source), \(date)"]), at: 0)
+            a = Array(a.prefix(5))
         }
     }
 
-    static var text: String { state.withLock { $0.lines.joined(separator: "\n") } }
+    /// Adds a line to the newest attempt.
+    static func add(_ line: String) {
+        let now = ContinuousClock.now
+        attempts.withLock { a in
+            guard !a.isEmpty else { return }
+            let elapsed = (now - a[0].start).components
+            let seconds = Double(elapsed.seconds) + Double(elapsed.attoseconds) / 1e18
+            a[0].lines.append(String(format: "%6.2f s  ", seconds) + line)
+        }
+    }
+
+    /// Newest first, a blank line between attempts.
+    static var text: String {
+        attempts.withLock { $0.map { $0.lines.joined(separator: "\n") }.joined(separator: "\n\n") }
+    }
+}
+
+/// Counts the audio reaching the analyzer and logs the microphone's level
+/// each second, so the log shows whether it hears anything at all.
+private nonisolated final class AudioMeter: Sendable {
+    private struct State {
+        var chunks = 0
+        var seconds = 0.0
+        var lastLog: ContinuousClock.Instant?
+    }
+
+    private let state = Mutex(State())
+    /// Read only for their level; the capture session owns them.
+    nonisolated(unsafe) private let channels: [AVCaptureAudioChannel]
+
+    init(_ capture: AVCaptureSession) {
+        channels = capture.connections.flatMap(\.audioChannels)
+    }
+
+    func measure(_ input: AnalyzerInput) {
+        let now = ContinuousClock.now
+        let line: String? = state.withLock { s in
+            s.chunks += 1
+            s.seconds += input.bufferDuration.seconds.isFinite ? input.bufferDuration.seconds : 0
+            if s.chunks == 1 {
+                s.lastLog = now
+                return "First audio: \(input.bufferFormat.sampleRate) Hz"
+            }
+            guard let last = s.lastLog, now - last >= .seconds(1) else { return nil }
+            s.lastLog = now
+            return "Microphone level \(level)"
+        }
+        if let line { VoiceLog.add(line) }
+    }
+
+    func summarize() {
+        let (chunks, seconds) = state.withLock { ($0.chunks, $0.seconds) }
+        VoiceLog.add(chunks == 0 ? "No audio reached speech recognition" : String(format: "Audio: %d chunks, %.1f s", chunks, seconds))
+    }
+
+    /// Near −120 dB is silence; speech close to the phone is roughly −40 to −10 dB.
+    private var level: String {
+        guard !channels.isEmpty else { return "unknown (no audio channel)" }
+        return channels.map { String(format: "%.0f dB", $0.averagePowerLevel) }.joined(separator: ", ")
+    }
 }
 
 /// When Nick started talking and when he last went quiet.

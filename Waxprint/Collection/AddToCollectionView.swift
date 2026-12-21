@@ -89,19 +89,22 @@ struct AddToCollectionView: View {
 
     /// Listens for a condition such as "very good plus" and picks it.
     private func listen(for field: CollectionField, adder: CollectionAdder) async {
-        defer { listening = nil }
+        // Lets other apps' audio return to full volume.
+        defer { voice?.finish(); listening = nil }
         let options = field.options ?? []
         let voice = self.voice ?? Voice()
         self.voice = voice
         let vocabulary = Array(Set(options.flatMap { SpokenAnswer.gradeNames($0) }.flatMap { $0.split(separator: " ").map(String.init) }))
         do {
-            let said = try await voice.listen(vocabulary: vocabulary, pause: .seconds(1.5))
+            let said = try await voice.listen(source: "Add to collection: \(field.name)", vocabulary: vocabulary, pause: .seconds(1.5))
             guard !Task.isCancelled else { return }
             if let grade = SpokenAnswer.grade(said, options: options) {
                 adder.values[field.id] = grade
                 heard = nil
             } else if !said.isEmpty {
                 heard = "Didn\u{2019}t catch one condition in \u{201C}\(said)\u{201D}. Pick it instead."
+            } else {
+                heard = "Didn\u{2019}t hear a condition. Try again, or pick it."
             }
         } catch {
             guard !Task.isCancelled else { return }

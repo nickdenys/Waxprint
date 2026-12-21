@@ -143,15 +143,22 @@ private struct DemoSettings: View {
 /// Fictional data shaped like the design's: "Night Ferry" by Sable Hours.
 enum Demo {
     static let voiceLog = """
-    Listen started 21 Dec 2026 at 14:02:11
+    Start: catalog number, 21 Dec 2026 at 14:02:11
       0.01 s  Microphone access granted: iPhone Microphone
       0.04 s  Dictation locale en_US; installed: en_US
       0.09 s  Speech model ready
-      0.41 s  Audio session AVAudioSessionCategoryPlayAndRecord, AVAudioSessionModeDefault; input iPhone Microphone
+      0.41 s  Audio session after: AVAudioSessionCategoryPlayAndRecord, AVAudioSessionModeDefault, input iPhone Microphone, input available true
       0.52 s  Microphone open, listening
+      0.55 s  First audio: 16000.0 Hz
       1.37 s  Speech detected
+      1.56 s  Microphone level -24 dB
       3.10 s  Transcriber error: SFSpeechError(code: 2)
+      3.10 s  Audio: 31 chunks, 2.6 s
       3.10 s  Failed: Speech recognition failed: The operation couldn\u{2019}t be completed.
+
+    Question: country, 21 Dec 2026 at 13:58:40
+      0.01 s  Microphone access granted: iPhone Microphone
+      8.20 s  Done: heard no words
     """
     static let ferry = URL(string: "demo://ferry")
     static let remaster = URL(string: "demo://remaster")
