@@ -295,13 +295,24 @@ struct NarrowingEngineTests {
     @Test func spokenQuestionsDropQuotesSoNumbersArentInches() {
         let shown = Detail(kind: .catalogNumber, value: "SES 123").question
         let spoken = Voice.spoken(shown)
-        #expect(spoken == "Is the catalog number  SES 123  on the spine, sleeve, or label?")
-        // Word highlighting maps spoken offsets back onto the shown text.
-        #expect(spoken.utf16.count == shown.utf16.count)
+        #expect(spoken.text == "Is the catalog number  SES 123  on the spine, sleeve, or label?")
+        #expect(spoken.shownOffset == Array(0...shown.utf16.count))
+    }
+
+    @Test func longNumbersAreReadDigitByDigit() {
+        let shown = "Is it \u{201C}88875184261\u{201D} from 1975, 180g?"
+        let spoken = Voice.spoken(shown)
+        #expect(spoken.text == "Is it  8 8 8 7 5 1 8 4 2 6 1  from 1975, 180g?")
+        // Word highlighting maps the end of each spoken digit onto the shown text:
+        // the second "8" ends after two shown digits, the number's end after all 11.
+        let second = spoken.text.utf16.count - " 8 7 5 1 8 4 2 6 1  from 1975, 180g?".utf16.count
+        #expect(spoken.shownOffset[second] == "Is it \u{201C}88".utf16.count)
+        #expect(spoken.shownOffset["Is it  8 8 8 7 5 1 8 4 2 6 1".utf16.count] == "Is it \u{201C}88875184261".utf16.count)
+        #expect(spoken.shownOffset.last == shown.utf16.count)
     }
 
     @Test func misreadWordsGetTheirPronunciation() {
-        let text = Voice.spoken(Detail(kind: .feature, value: "180g Live").question) + " Not the \u{2117} year. Read me the side A runout. A Ltd record."
+        let text = Voice.spoken(Detail(kind: .feature, value: "180g Live").question).text + " Not the \u{2117} year. Read me the side A runout. A Ltd record."
         let spoken = Voice.pronounced(text)
         var marked: [String] = []
         spoken.enumerateAttribute(NSAttributedString.Key(AVSpeechSynthesisIPANotationAttribute), in: NSRange(location: 0, length: spoken.length)) { value, range, _ in

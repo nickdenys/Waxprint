@@ -21,6 +21,8 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
     private var speaking: (id: ObjectIdentifier, done: CheckedContinuation<Void, Never>)?
     /// Called with the end of each word as it starts being spoken, in UTF-16 offsets.
     private var onWord: ((Int) -> Void)?
+    /// For each UTF-16 offset in the spoken text, the offset in the shown text.
+    private var shownOffset: [Int] = []
 
     override init() {
         super.init()
@@ -33,7 +35,9 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         stopSpeaking()
         self.onWord = onWord
         Self.activateSession()
-        let utterance = AVSpeechUtterance(attributedString: Self.pronounced(Self.spoken(text)))
+        let spoken = Self.spoken(text)
+        shownOffset = spoken.shownOffset
+        let utterance = AVSpeechUtterance(attributedString: Self.pronounced(spoken.text))
         utterance.voice = AVSpeechSynthesisVoice(language: "en-US")
         await withCheckedContinuation { done in
             speaking = (ObjectIdentifier(utterance), done)
@@ -41,11 +45,29 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         }
     }
 
+    /// What the voice reads for `text`, and for each UTF-16 offset in it the
+    /// matching offset in `text`, so word highlighting follows the shown text.
     /// The voice reads a closing quote after a number as inches ("SES 123
-    /// inches"), so quote marks become spaces. Each is one UTF-16 unit, like
-    /// a space, so `onWord`'s offsets still point into the shown text.
-    nonisolated static func spoken(_ text: String) -> String {
-        String(text.map { "\"\u{201C}\u{201D}\u{2033}".contains($0) ? " " : $0 })
+    /// inches"), so quote marks become spaces. Numbers of 5 digits or more,
+    /// such as catalog numbers, get spaces between the digits so they're read
+    /// one digit at a time; years and "180g" stay whole.
+    nonisolated static func spoken(_ text: String) -> (text: String, shownOffset: [Int]) {
+        let longNumbers = text.ranges(of: /\d{5,}/)
+        var spoken = "", offsets: [Int] = [], shown = 0
+        for index in text.indices {
+            let character = text[index], width = character.utf16.count
+            let said: Character = "\"\u{201C}\u{201D}\u{2033}".contains(character) ? " " : character
+            spoken.append(said)
+            offsets += Array(repeating: shown, count: said.utf16.count)
+            shown += width
+            let next = text.index(after: index)
+            if next < text.endIndex, longNumbers.contains(where: { $0.contains(index) && $0.contains(next) }) {
+                spoken.append(" ")
+                offsets.append(shown)
+            }
+        }
+        offsets.append(shown)
+        return (spoken, offsets)
     }
 
     /// Words in questions and Discogs values the voice says wrong, with what
@@ -105,7 +127,9 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
 
     nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, willSpeakRangeOfSpeechString characterRange: NSRange, utterance: AVSpeechUtterance) {
         let id = ObjectIdentifier(utterance), end = characterRange.upperBound
-        Task { @MainActor in if self.speaking?.id == id { self.onWord?(end) } }
+        Task { @MainActor in
+            if self.speaking?.id == id { self.onWord?(self.shownOffset[min(end, self.shownOffset.count - 1)]) }
+        }
     }
 
     nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel utterance: AVSpeechUtterance) {
