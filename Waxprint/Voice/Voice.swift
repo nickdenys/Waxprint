@@ -33,7 +33,7 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         stopSpeaking()
         self.onWord = onWord
         Self.activateSession()
-        let utterance = AVSpeechUtterance(string: text)
+        let utterance = AVSpeechUtterance(string: Self.spoken(text))
         utterance.voice = AVSpeechSynthesisVoice(language: "en-US")
         await withCheckedContinuation { done in
             speaking = (ObjectIdentifier(utterance), done)
@@ -41,8 +41,14 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         }
     }
 
-    /// Speaker output and microphone input. Listening leaves the session to
-    /// the capture provider, which sets it up for recording.
+    /// The voice reads a closing quote after a number as inches ("SES 123
+    /// inches"), so quote marks become spaces. Each is one UTF-16 unit, like
+    /// a space, so `onWord`'s offsets still point into the shown text.
+    nonisolated static func spoken(_ text: String) -> String {
+        String(text.map { "\"\u{201C}\u{201D}\u{2033}".contains($0) ? " " : $0 })
+    }
+
+    /// Speaker output and microphone input, for speaking and listening.
     nonisolated static func activateSession() {
         let session = AVAudioSession.sharedInstance()
         try? session.setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .duckOthers])
@@ -97,6 +103,9 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
             let said = try await listenOnce(vocabulary: vocabulary, pause: pause, onListening: onListening, onWords: onWords)
             VoiceLog.add("Done: \(said.isEmpty ? "heard no words" : "\u{201C}\(said)\u{201D}")")
             return said
+        } catch is CancellationError where Task.isCancelled {
+            VoiceLog.add("Cancelled: tapped, answered, or left the screen")
+            throw CancellationError()
         } catch {
             VoiceLog.add("Failed: \(error.localizedDescription)")
             throw error
@@ -219,10 +228,24 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
             VoiceLog.add("Stopped listening")
             try Task.checkCancellation()
             stopMicrophone()
-            try await Self.step("Finishing speech recognition") { try await analyzer.finalize(through: nil) }
+            // On Nick's iPhone finalizing once never returned after "No" was
+            // heard, so it gets 2 seconds, then the words so far are used.
+            let finalized = await withTaskGroup(of: Bool.self) { group in
+                group.addTask { (try? await analyzer.finalize(through: nil)) != nil }
+                group.addTask {
+                    try? await Task.sleep(for: .seconds(2))
+                    return false
+                }
+                let first = await group.next() ?? false
+                if !first { await analyzer.cancelAndFinishNow() }
+                group.cancelAll()
+                return first
+            }
+            if !finalized { VoiceLog.add("Finishing took over 2 s; using the words so far") }
             await analyzer.cancelAndFinishNow()
-            return try await Self.step("Reading the transcript") { try await transcript.value }
+            let said = try await Self.step("Reading the transcript") { try await transcript.value }
                 .trimmingCharacters(in: .whitespacesAndNewlines)
+            return said.isEmpty ? hearing.words : said
         } catch {
             transcript.cancel()
             stopMicrophone()
@@ -372,6 +395,9 @@ private nonisolated final class Hearing: Sendable {
     }
 
     private let state = Mutex(State())
+
+    /// The latest words, final or not.
+    var words: String { state.withLock { $0.words } }
 
     func update(_ words: String) {
         let now = ContinuousClock.now

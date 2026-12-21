@@ -267,4 +267,12 @@ struct NarrowingEngineTests {
         #expect(Detail(kind: .feature, value: "12\" 45 RPM").question == "Does the sleeve or record show \u{201C}12-inch 45 RPM\u{201D}?")
         #expect(Detail(kind: .feature, value: "Gatefold").question == "Does the sleeve or record show \u{201C}Gatefold\u{201D}?")
     }
+
+    @Test func spokenQuestionsDropQuotesSoNumbersArentInches() {
+        let shown = Detail(kind: .catalogNumber, value: "SES 123").question
+        let spoken = Voice.spoken(shown)
+        #expect(spoken == "Is the catalog number  SES 123  on the spine, sleeve, or label?")
+        // Word highlighting maps spoken offsets back onto the shown text.
+        #expect(spoken.utf16.count == shown.utf16.count)
+    }
 }
