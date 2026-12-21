@@ -15,6 +15,8 @@ struct AddToCollectionView: View {
     @State private var voice: Voice?
     @State private var listening: (field: Int, task: Task<Void, Never>)?
     @State private var heard: String?
+    /// What Nick has said so far while listening for a condition.
+    @State private var hearing = ""
     @State private var error: String?
 
     var body: some View {
@@ -41,7 +43,14 @@ struct AddToCollectionView: View {
             }
         )
         .safeAreaInset(edge: .top) {
-            if let heard { Banner(.warning, Text(heard)).padding(.horizontal, Space.s4).padding(.top, 60) }
+            if let heard {
+                Banner(.warning, Text(heard)).padding(.horizontal, Space.s4).padding(.top, 60)
+            } else if listening != nil, !hearing.isEmpty {
+                LiveCaption(label: "Hearing", labelColor: .accentText, text: "\u{201C}\(hearing)\u{201D}", textColor: .textPrimary, small: true, latest: true)
+                    .padding(.horizontal, 14).padding(.vertical, Space.s3)
+                    .surface(radius: 18)
+                    .padding(.horizontal, Space.s4).padding(.top, 60)
+            }
         }
         .presentationDragIndicator(.visible)
         .presentationCornerRadius(Radius.xl)
@@ -90,13 +99,16 @@ struct AddToCollectionView: View {
     /// Listens for a condition such as "very good plus" and picks it.
     private func listen(for field: CollectionField, adder: CollectionAdder) async {
         // Lets other apps' audio return to full volume.
-        defer { voice?.finish(); listening = nil }
+        defer { voice?.finish(); listening = nil; hearing = "" }
+        heard = nil
         let options = field.options ?? []
         let voice = self.voice ?? Voice()
         self.voice = voice
         let vocabulary = Array(Set(options.flatMap { SpokenAnswer.gradeNames($0) }.flatMap { $0.split(separator: " ").map(String.init) }))
         do {
-            let said = try await voice.listen(source: "Add to collection: \(field.name)", vocabulary: vocabulary, pause: .seconds(1.5))
+            let said = try await voice.listen(source: "Add to collection: \(field.name)", vocabulary: vocabulary, pause: .seconds(1.5)) { } onWords: { words in
+                if !Task.isCancelled { hearing = words }
+            }
             guard !Task.isCancelled else { return }
             if let grade = SpokenAnswer.grade(said, options: options) {
                 adder.values[field.id] = grade

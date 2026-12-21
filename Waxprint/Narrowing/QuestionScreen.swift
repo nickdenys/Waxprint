@@ -53,6 +53,8 @@ struct QuestionScreen: View {
     /// How many releases each option keeps.
     let keeps: [String: Int]
     let phase: VoicePhase
+    /// What Nick has said so far while listening.
+    var liveWords = ""
     /// How far the question has been read aloud, in UTF-16 offsets into the prompt.
     var spokenUpTo: Int?
     /// The option that just landed (nil for I can't tell), held for a moment before the hand-off.
@@ -175,6 +177,8 @@ struct QuestionScreen: View {
     @ViewBuilder
     private var caption: some View {
         switch phase {
+        case .listening where !liveWords.isEmpty:
+            LiveCaption(label: "Listening", labelColor: .accentText, text: "\u{201C}\(liveWords)\u{201D}", textColor: .textPrimary, latest: true)
         case .listening:
             LiveCaption(label: "Listening", labelColor: .accentText, text: sayPrompt, textColor: .textTertiary)
         case .heard(let said):
@@ -433,6 +437,8 @@ struct LiveCaption: View {
     let text: String
     let textColor: Color
     var small = false
+    /// One line that keeps the end, for words still coming in.
+    var latest = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.s1) {
@@ -441,7 +447,9 @@ struct LiveCaption: View {
                 if small { Text(text).font(.body.weight(.semibold)) } else { Text(text).displayFont(.captionLive) }
             }
             .foregroundStyle(textColor)
-            .fixedSize(horizontal: false, vertical: true)
+            .lineLimit(latest ? 1 : nil)
+            .truncationMode(.head)
+            .fixedSize(horizontal: false, vertical: !latest)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .accessibilityElement(children: .combine)

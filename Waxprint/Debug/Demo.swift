@@ -87,6 +87,7 @@ private struct DemoQuestion: View {
         let landed = board.contains("heard")
         QuestionScreen(
             question: question, left: kind == "runout" ? 3 : 42, start: 42, keeps: keeps, phase: phase,
+            liveWords: board.contains("words") ? "I think it says made in the Nether" : "",
             spokenUpTo: phase == .speaking ? (kind == "countries" ? 10 : 15) : nil,
             landed: landed ? .some("Netherlands") : nil, heldLeft: landed ? 12 : nil, delta: landed ? 30 : nil,
             runout: $runout

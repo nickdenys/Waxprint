@@ -36,6 +36,8 @@ struct NarrowingView: View {
     @State private var holding: Task<Void, Never>?
     /// Listening failed once: stop speaking questions, and keep showing why.
     @State private var voiceFailure: VoicePhase?
+    /// What Nick has said so far in this listen.
+    @State private var liveWords = ""
     @State private var forward = true
     @State private var adding: Candidate?
 
@@ -61,7 +63,7 @@ struct NarrowingView: View {
             } else if let question = engine.nextQuestion() {
                 QuestionScreen(
                     question: question, left: engine.candidates.count, start: results.count, keeps: engine.keeps,
-                    phase: phase, spokenUpTo: spokenUpTo, landed: landed, heldLeft: heldLeft, delta: delta,
+                    phase: phase, liveWords: liveWords, spokenUpTo: spokenUpTo, landed: landed, heldLeft: heldLeft, delta: delta,
                     runout: $runout, canGoBack: engine.canGoBack, step: turnKey.hashValue, forward: forward,
                     onAnswer: { land(question, $0) },
                     onRunout: { submitRunout(question, heard: false) },
@@ -155,9 +157,15 @@ struct NarrowingView: View {
         // Reading a runout takes longer, with pauses while tilting the record.
         let reading = question.detail.kind == .runout || question.detail.kind == .runoutReading
         let said: String
+        liveWords = ""
         do {
             said = try await voice.listen(source: "Question: \(question.detail.kind)", vocabulary: vocabulary, pause: reading ? .seconds(3) : .seconds(1.5)) {
                 if !Task.isCancelled { phase = .listening }
+            } onWords: { words in
+                guard !Task.isCancelled else { return }
+                liveWords = words
+                // A runout being read fills its field as it's said.
+                if question.detail.kind == .runoutReading { runout.text = words.uppercased() }
             }
         } catch {
             guard !Task.isCancelled else { return }

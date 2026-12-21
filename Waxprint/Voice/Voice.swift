@@ -87,13 +87,14 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
     /// Listens in English, off the main thread. Gives up after 8 seconds if
     /// Nick says nothing, and otherwise ends once he has been quiet for
     /// `pause`, or after 40 seconds. `vocabulary` primes recognition with
-    /// words like "UTOPIA". `onListening` runs once the microphone is open,
+    /// words like "UTOPIA". `onWords` gets what's been said so far, while
+    /// Nick talks. `onListening` runs once the microphone is open,
     /// since setting up can take a moment and words said before are lost.
     /// `source` names the screen in the voice log, such as "Start: catalog number".
-    @concurrent nonisolated func listen(source: String, vocabulary: [String], pause: Duration, onListening: @escaping @MainActor @Sendable () -> Void = {}) async throws -> String {
+    @concurrent nonisolated func listen(source: String, vocabulary: [String], pause: Duration, onListening: @escaping @MainActor @Sendable () -> Void = {}, onWords: @escaping @MainActor @Sendable (String) -> Void = { _ in }) async throws -> String {
         VoiceLog.begin(source)
         do {
-            let said = try await listenOnce(vocabulary: vocabulary, pause: pause, onListening: onListening)
+            let said = try await listenOnce(vocabulary: vocabulary, pause: pause, onListening: onListening, onWords: onWords)
             VoiceLog.add("Done: \(said.isEmpty ? "heard no words" : "\u{201C}\(said)\u{201D}")")
             return said
         } catch {
@@ -102,7 +103,7 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         }
     }
 
-    @concurrent private nonisolated func listenOnce(vocabulary: [String], pause: Duration, onListening: @escaping @MainActor @Sendable () -> Void) async throws -> String {
+    @concurrent private nonisolated func listenOnce(vocabulary: [String], pause: Duration, onListening: @escaping @MainActor @Sendable () -> Void, onWords: @escaping @MainActor @Sendable (String) -> Void) async throws -> String {
         guard await AVCaptureDevice.requestAccess(for: .audio), let microphone = AVCaptureDevice.default(for: .audio) else {
             throw VoiceError.noMicrophone
         }
@@ -111,7 +112,7 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
             throw VoiceError.failed(step: "English dictation", reason: "This iPhone doesn\u{2019}t support it.")
         }
         VoiceLog.add("Dictation locale \(locale.identifier); installed: \(await DictationTranscriber.installedLocales.map(\.identifier).joined(separator: ", "))")
-        let transcriber = DictationTranscriber(locale: locale, preset: .shortDictation)
+        let transcriber = DictationTranscriber(locale: locale, preset: .progressiveShortDictation)
         let detector = SpeechDetector(detectionOptions: .init(sensitivityLevel: .medium), reportResults: true)
         let modules: [any SpeechModule] = [transcriber, detector]
         try await Self.step("Downloading the speech model") {
@@ -138,12 +139,22 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         // other calls only throw CancellationError, so this keeps the real one.
         let streamError = Mutex<String?>(nil)
         let transcript = Task {
+            // Volatile results are guesses that a final result later
+            // replaces, so only final ones make up the answer.
             var parts: [String] = []
+            var loggedGuess = false
             do {
                 for try await result in transcriber.results {
                     let text = String(result.text.characters)
-                    VoiceLog.add("Transcriber: \u{201C}\(text)\u{201D}\(result.isFinal ? "" : " (not final)")")
-                    parts.append(text)
+                    if result.isFinal {
+                        VoiceLog.add("Transcriber: \u{201C}\(text)\u{201D}")
+                        parts.append(text)
+                    } else if !loggedGuess {
+                        VoiceLog.add("Transcriber first guess: \u{201C}\(text)\u{201D}")
+                        loggedGuess = true
+                    }
+                    let soFar = (parts + (result.isFinal ? [] : [text])).joined(separator: " ")
+                    await onWords(soFar.trimmingCharacters(in: .whitespacesAndNewlines))
                 }
                 VoiceLog.add("Transcriber finished")
             } catch {
