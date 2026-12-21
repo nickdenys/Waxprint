@@ -36,13 +36,19 @@ nonisolated struct Detail: Hashable, Sendable {
         case .sleevePrinter: return "Who printed the sleeve?"
         case .catalogNumber: return "Is the catalog number \u{201C}\(v)\u{201D} on the spine, sleeve, or label?"
         case .label: return "Is \u{201C}\(v)\u{201D} printed on the label or sleeve?"
-        case .feature: return "Does the sleeve or record show \u{201C}\(v)\u{201D}?"
+        case .feature: return "Does the sleeve or record show \u{201C}\(Self.inches(v))\u{201D}?"
         case .decade: return "Which decade was this copy pressed in?"
         case .runout:
             if let side { return "Does the side \(side) runout include \u{201C}\(v)\u{201D}?" }
             return "Does either runout include \u{201C}\(v)\u{201D}?"
         case .runoutReading: return "Read me the \(side.map { "side \($0) " } ?? "")runout."
         }
+    }
+
+    /// Discogs writes sizes like `7"`; inside quotes that reads as `“7"”`,
+    /// and a voice says "7 quote", so they become "7-inch".
+    static func inches(_ value: String) -> String {
+        value.replacing(/(\d+(?:\.\d+)?)\s*(?:"|\u{201D}|\u{2033}|'')/) { "\($0.1)-inch" }
     }
 
     /// Where to look, set apart under the question.
@@ -69,7 +75,7 @@ nonisolated struct Detail: Hashable, Sendable {
         case .sleevePrinter: return "Sleeve printed by"
         case .catalogNumber: return "Catalog number \u{201C}\(v)\u{201D}"
         case .label: return "Label \u{201C}\(v)\u{201D}"
-        case .feature: return "Shows \u{201C}\(v)\u{201D}"
+        case .feature: return "Shows \u{201C}\(Self.inches(v))\u{201D}"
         case .decade: return "Pressed in"
         case .runout: return "\(side.map { "Side \($0) runout" } ?? "Runout") includes \u{201C}\(v)\u{201D}"
         case .runoutReading: return side.map { "Side \($0) runout" } ?? "Runout"

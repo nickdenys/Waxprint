@@ -261,4 +261,10 @@ struct NarrowingEngineTests {
         #expect(DetailTable.normalize("180g") == DetailTable.normalize("180 Gram"))
         #expect(DetailTable.normalize("Red") != DetailTable.normalize("Red Transparent"))
     }
+
+    @Test func sizesReadAsInchesInQuestions() {
+        #expect(Detail(kind: .feature, value: "7\"").question == "Does the sleeve or record show \u{201C}7-inch\u{201D}?")
+        #expect(Detail(kind: .feature, value: "12\" 45 RPM").question == "Does the sleeve or record show \u{201C}12-inch 45 RPM\u{201D}?")
+        #expect(Detail(kind: .feature, value: "Gatefold").question == "Does the sleeve or record show \u{201C}Gatefold\u{201D}?")
+    }
 }
