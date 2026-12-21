@@ -62,7 +62,7 @@ Search results and version lists already show country, label, catalog number, an
 
 ## ADR 5: Spoken runouts are matched against what the candidates can be
 
-**Decision.** After the app speaks a question, it starts listening on its own. Nick doesn't have to tap anything with the record in his hands. The `SpeechDetector` module ends the answer when he stops talking. Recognition runs on the phone with `DictationTranscriber` in English. Before a runout question, the app fills its `contextualStrings` with the words in the remaining candidates' runouts, such as `UTOPIA` and `MS`, within Apple's limit of 100 phrases.
+**Decision.** After the app speaks a question, it starts listening on its own. Nick doesn't have to tap anything with the record in his hands. The answer ends when he stops talking: when the transcriber's words stop changing for a short pause. The `SpeechDetector` module was meant to do this, but on Nick's iPhone it reported nothing at all. Recognition runs on the phone with `DictationTranscriber` in English. Before a runout question, the app fills its `contextualStrings` with the words in the remaining candidates' runouts, such as `UTOPIA` and `MS`, within Apple's limit of 100 phrases.
 
 The answer is then matched in three steps:
 

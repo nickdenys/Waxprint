@@ -113,8 +113,9 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         }
         VoiceLog.add("Dictation locale \(locale.identifier); installed: \(await DictationTranscriber.installedLocales.map(\.identifier).joined(separator: ", "))")
         let transcriber = DictationTranscriber(locale: locale, preset: .progressiveShortDictation)
-        let detector = SpeechDetector(detectionOptions: .init(sensitivityLevel: .medium), reportResults: true)
-        let modules: [any SpeechModule] = [transcriber, detector]
+        // No SpeechDetector: on Nick's iPhone it reported nothing at all, so
+        // the end of an answer comes from the words instead (Hearing).
+        let modules: [any SpeechModule] = [transcriber]
         try await Self.step("Downloading the speech model") {
             if let install = try await AssetInventory.assetInstallationRequest(supporting: modules) {
                 VoiceLog.add("Downloading the speech model")
@@ -138,6 +139,7 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         // Results arrive here; when the analyzer stops on an error, its
         // other calls only throw CancellationError, so this keeps the real one.
         let streamError = Mutex<String?>(nil)
+        let hearing = Hearing()
         let transcript = Task {
             // Volatile results are guesses that a final result later
             // replaces, so only final ones make up the answer.
@@ -154,9 +156,15 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
                         loggedGuess = true
                     }
                     let soFar = (parts + (result.isFinal ? [] : [text])).joined(separator: " ")
-                    await onWords(soFar.trimmingCharacters(in: .whitespacesAndNewlines))
+                        .trimmingCharacters(in: .whitespacesAndNewlines)
+                    hearing.update(soFar)
+                    await onWords(soFar)
                 }
                 VoiceLog.add("Transcriber finished")
+            } catch is CancellationError {
+                // Finishing the analyzer ends the results this way, after
+                // every result already given, so those still count.
+                VoiceLog.add("Transcriber stopped")
             } catch {
                 VoiceLog.add("Transcriber error: \(String(reflecting: error))")
                 streamError.withLock { $0 = $0 ?? error.localizedDescription }
@@ -190,9 +198,11 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
             }
             VoiceLog.add("Microphone open, listening")
             await onListening()
-            if let detectorError = await waitForEndOfAnswer(detector, pause: pause) {
-                streamError.withLock { $0 = $0 ?? detectorError }
+            let start = ContinuousClock.now
+            while !Task.isCancelled, streamError.withLock({ $0 }) == nil, !hearing.isDone(since: start, pause: pause) {
+                try? await Task.sleep(for: .milliseconds(250))
             }
+            VoiceLog.add("Stopped listening")
             try Task.checkCancellation()
             try await Self.step("Finishing speech recognition") { try await analyzer.finalize(through: nil) }
             await analyzer.cancelAndFinishNow()
@@ -260,39 +270,6 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         } catch {
             throw VoiceError.failed(step: name, reason: error.localizedDescription)
         }
-    }
-
-    /// Returns when the answer ends, with the speech detector's error if it failed.
-    @concurrent private nonisolated func waitForEndOfAnswer(_ detector: SpeechDetector, pause: Duration) async -> String? {
-        let hearing = Hearing()
-        let start = ContinuousClock.now
-        let failure = Mutex<String?>(nil)
-        await withTaskGroup(of: Void.self) { group in
-            group.addTask {
-                do {
-                    for try await result in detector.results {
-                        VoiceLog.add(result.speechDetected ? "Speech detected" : "Quiet")
-                        hearing.update(speech: result.speechDetected)
-                    }
-                    VoiceLog.add("Speech detector finished")
-                } catch {
-                    VoiceLog.add("Speech detector error: \(String(reflecting: error))")
-                    failure.withLock { $0 = error.localizedDescription }
-                }
-            }
-            group.addTask {
-                while !Task.isCancelled {
-                    try? await Task.sleep(for: .milliseconds(250))
-                    if hearing.isDone(since: start, pause: pause) {
-                        VoiceLog.add("Stopped listening")
-                        return
-                    }
-                }
-            }
-            await group.next()
-            group.cancelAll()
-        }
-        return failure.withLock { $0 }
     }
 }
 
@@ -391,32 +368,32 @@ private nonisolated final class AudioMeter: Sendable {
     }
 }
 
-/// When Nick started talking and when he last went quiet.
+/// When Nick's words last changed. While he talks, the transcriber keeps
+/// revising its guess, so words that stop changing mean he has stopped.
 private nonisolated final class Hearing: Sendable {
     private struct State {
-        var heard = false
-        var silentSince: ContinuousClock.Instant?
+        var words = ""
+        var changed: ContinuousClock.Instant?
     }
 
     private let state = Mutex(State())
 
-    func update(speech: Bool) {
+    func update(_ words: String) {
         let now = ContinuousClock.now
         state.withLock { s in
-            if speech {
-                s.heard = true
-                s.silentSince = nil
-            } else if s.heard, s.silentSince == nil {
-                s.silentSince = now
-            }
+            guard words != s.words else { return }
+            s.words = words
+            if !words.isEmpty { s.changed = now }
         }
     }
 
+    /// Done once the words have stood still for `pause`, after 8 seconds
+    /// without any, or after 40 seconds in all.
     func isDone(since start: ContinuousClock.Instant, pause: Duration) -> Bool {
         let now = ContinuousClock.now
         return state.withLock { s in
-            if let quiet = s.silentSince { return now - quiet >= pause }
-            return now - start >= (s.heard ? .seconds(40) : .seconds(8))
+            guard let changed = s.changed else { return now - start >= .seconds(8) }
+            return now - changed >= pause || now - start >= .seconds(40)
         }
     }
 }
