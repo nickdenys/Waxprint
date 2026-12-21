@@ -13,10 +13,14 @@ enum VoicePhase: Equatable {
     /// Voice is on, but the microphone is closed (stopped by a tap).
     case idle
     case off
-    /// Listening failed, for example without microphone access.
-    case unavailable
+    /// Listening failed: nil without microphone access, otherwise what went wrong.
+    case unavailable(String?)
 
-    var isOn: Bool { self != .off && self != .unavailable }
+    var isOn: Bool { self != .off && !isUnavailable }
+
+    var isUnavailable: Bool {
+        if case .unavailable = self { true } else { false }
+    }
 
     var glow: GlowState? {
         switch self {
@@ -179,8 +183,16 @@ struct QuestionScreen: View {
             LiveCaption(label: "Didn\u{2019}t catch an answer in", labelColor: .warning, text: "\u{201C}\(said)\u{201D}", textColor: .textPrimary)
         case .missed:
             LiveCaption(label: "Didn\u{2019}t hear an answer", labelColor: .warning, text: sayPrompt, textColor: .textTertiary)
-        case .unavailable:
+        case .unavailable(nil):
             LiveCaption(label: "No microphone", labelColor: .error, text: "Allow it in Settings to answer by voice. Tapping always works.", textColor: .textSecondary, small: true)
+        case .unavailable(let reason?):
+            // The system's reason can be long, so it's smaller than a caption.
+            VStack(alignment: .leading, spacing: Space.s1) {
+                Text("Voice isn\u{2019}t working").font(.footnote.weight(.semibold)).foregroundStyle(Color.error)
+                Text(reason).font(.footnote).foregroundStyle(Color.textSecondary).fixedSize(horizontal: false, vertical: true)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .accessibilityElement(children: .combine)
         case .speaking, .idle, .off:
             EmptyView()
         }
@@ -337,8 +349,8 @@ struct QuestionScreen: View {
             }
             Button(phase.isOn ? "Voice on" : "Voice off", systemImage: phase.isOn ? "mic.fill" : "mic.slash", action: onToggleVoice)
                 .buttonStyle(DockIconButtonStyle(tint: phase.isOn ? .accentText : .textPrimary))
-                .disabled(phase == .unavailable)
-                .accessibilityLabel(phase == .unavailable ? "Voice unavailable" : "Voice")
+                .disabled(phase.isUnavailable)
+                .accessibilityLabel(phase.isUnavailable ? "Voice unavailable" : "Voice")
                 .accessibilityValue(phase.isOn ? "On" : "Off")
         }
     }
@@ -362,8 +374,8 @@ struct VoiceStatus: View {
         }
         .buttonStyle(.plain)
         // Not `.disabled`: the status stays readable in its own colour.
-        .allowsHitTesting(phase != .off && phase != .unavailable)
-        .accessibilityRemoveTraits(phase == .off || phase == .unavailable ? .isButton : [])
+        .allowsHitTesting(phase != .off && !phase.isUnavailable)
+        .accessibilityRemoveTraits(phase == .off || phase.isUnavailable ? .isButton : [])
         .accessibilityLabel(accessibility)
         .accessibilityAddTraits(.updatesFrequently)
     }
@@ -408,7 +420,8 @@ struct VoiceStatus: View {
         case .missed: "Didn\u{2019}t catch that. Tap to say it again."
         case .idle: "Tap to answer by voice."
         case .off: "Voice is off. Tap an answer."
-        case .unavailable: "No microphone. Tap an answer."
+        case .unavailable(nil): "No microphone. Tap an answer."
+        case .unavailable(let reason?): "Voice isn\u{2019}t working. \(reason) Tap an answer."
         }
     }
 }

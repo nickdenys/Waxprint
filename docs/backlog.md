@@ -80,7 +80,7 @@ Status: Doing. The engine and screens work without Claude, using questions the a
 
 ## Slice 3: Answer by voice
 
-Status: Doing. Everything except Claude's part is built, but voice is untested: the simulator has no microphone or speech model, so listening needs Nick's iPhone. On the saved data, 198 simulated readings that differ from Discogs' text (started elsewhere on the circle, misheard, or both) never lost the true release, and 142 removed at least one other release. A runout question also takes a typed runout. Claude's help for close runouts waits for the Anthropic API key.
+Status: Doing. Everything except Claude's part is built, but voice doesn't work yet on Nick's iPhone: in his first try the app heard nothing, even though it has microphone access. Every listening failure used to show "No microphone", so the question screen now names the step that failed and the system's reason, listening follows Apple's sample setup, and "Listening" shows only once the microphone is open. The simulator has no microphone or speech model, so listening needs Nick's iPhone. On the saved data, 198 simulated readings that differ from Discogs' text (started elsewhere on the circle, misheard, or both) never lost the true release, and 142 removed at least one other release. A runout question also takes a typed runout. Claude's help for close runouts waits for the Anthropic API key.
 
 - [x] Speak each question aloud
 - [x] Listen automatically after the question, in English, and stop when Nick stops talking (built, untested on a device: waits 8 s for him to start, ends after a 1.5 s pause, or 3 s on runout questions)

@@ -81,7 +81,7 @@ private struct DemoQuestion: View {
         case "GQuestion-runout": .heard("PB 41447 A2 UTOPIA MS")
         case _ where board.contains("missed"): .missed("kind of over there, maybe")
         case _ where board.contains("voice-off"): .off
-        case _ where board.contains("no-mic"): .unavailable
+        case _ where board.contains("no-mic"): .unavailable(nil)
         default: .speaking
         }
         let landed = board.contains("heard")

@@ -4,8 +4,15 @@ import Synchronization
 
 enum VoiceError: LocalizedError {
     case noMicrophone
+    /// A step of listening failed, with the system's reason.
+    case failed(step: String, reason: String)
 
-    var errorDescription: String? { "Waxprint can't use the microphone. Allow it in Settings, or tap your answers." }
+    var errorDescription: String? {
+        switch self {
+        case .noMicrophone: "Waxprint can't use the microphone. Allow it in Settings, or tap your answers."
+        case .failed(let step, let reason): "\(step) failed: \(reason)"
+        }
+    }
 }
 
 /// Speaks questions and listens for answers, all on the phone (ADR 5).
@@ -34,8 +41,8 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         }
     }
 
-    /// Speaker output and microphone input. The capture session doesn't set
-    /// this up itself, so listening calls it too.
+    /// Speaker output and microphone input. Listening leaves the session to
+    /// the capture provider, which sets it up for recording.
     nonisolated static func activateSession() {
         let session = AVAudioSession.sharedInstance()
         try? session.setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .duckOthers])
@@ -80,23 +87,30 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
     /// Listens in English, off the main thread. Gives up after 8 seconds if
     /// Nick says nothing, and otherwise ends once he has been quiet for
     /// `pause`, or after 40 seconds. `vocabulary` primes recognition with
-    /// words like "UTOPIA".
-    @concurrent nonisolated func listen(vocabulary: [String], pause: Duration) async throws -> String {
+    /// words like "UTOPIA". `onListening` runs once the microphone is open,
+    /// since setting up can take a moment and words said before are lost.
+    @concurrent nonisolated func listen(vocabulary: [String], pause: Duration, onListening: @escaping @MainActor @Sendable () -> Void = {}) async throws -> String {
         guard await AVCaptureDevice.requestAccess(for: .audio), let microphone = AVCaptureDevice.default(for: .audio) else {
             throw VoiceError.noMicrophone
         }
-        Self.activateSession()
-        let transcriber = DictationTranscriber(locale: Locale(identifier: "en_US"), preset: .shortDictation)
+        guard let locale = await DictationTranscriber.supportedLocale(equivalentTo: Locale(identifier: "en_US")) else {
+            throw VoiceError.failed(step: "English dictation", reason: "This iPhone doesn\u{2019}t support it.")
+        }
+        let transcriber = DictationTranscriber(locale: locale, preset: .shortDictation)
         let detector = SpeechDetector(detectionOptions: .init(sensitivityLevel: .medium), reportResults: true)
         let modules: [any SpeechModule] = [transcriber, detector]
-        if let install = try await AssetInventory.assetInstallationRequest(supporting: modules) {
-            try await install.downloadAndInstall()
+        try await Self.step("Downloading the speech model") {
+            if let install = try await AssetInventory.assetInstallationRequest(supporting: modules) {
+                try await install.downloadAndInstall()
+            }
         }
         try Task.checkCancellation()
 
-        let input = try await CaptureInputSequenceProvider.providerWithSession(from: microphone, compatibleWith: modules)
-        // Keep the speaker route set up for questions.
-        input.captureSession.automaticallyConfiguresApplicationAudioSession = false
+        // The provider also sets up the audio session for recording, as in
+        // Apple's sample; speak(_:) sets it back up for the speaker.
+        let input = try await Self.step("Opening the microphone") {
+            try await CaptureInputSequenceProvider.providerWithSession(from: microphone, compatibleWith: modules)
+        }
         let analyzer = SpeechAnalyzer(modules: modules)
         let context = AnalysisContext()
         context.contextualStrings[.general] = Array(vocabulary.prefix(100))
@@ -107,20 +121,39 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
             return parts.joined(separator: " ")
         }
         do {
-            try await analyzer.setContext(context)
-            if !input.captureSession.isRunning { input.captureSession.startRunning() }
-            try await analyzer.start(inputSequence: input.analyzerInputs)
+            try await Self.step("Starting speech recognition") {
+                try await analyzer.setContext(context)
+                try await analyzer.start(inputSequence: input.analyzerInputs)
+            }
+            input.captureSession.startRunning()
+            guard input.captureSession.isRunning else {
+                throw VoiceError.failed(step: "Opening the microphone", reason: "The capture session didn\u{2019}t start.")
+            }
+            await onListening()
             await waitForEndOfAnswer(detector, pause: pause)
             try Task.checkCancellation()
-            try await analyzer.finalize(through: nil)
+            try await Self.step("Finishing speech recognition") { try await analyzer.finalize(through: nil) }
             await analyzer.cancelAndFinishNow()
             input.captureSession.stopRunning()
-            return try await transcript.value.trimmingCharacters(in: .whitespacesAndNewlines)
+            return try await Self.step("Reading the transcript") { try await transcript.value }
+                .trimmingCharacters(in: .whitespacesAndNewlines)
         } catch {
             transcript.cancel()
             await analyzer.cancelAndFinishNow()
             input.captureSession.stopRunning()
             throw error
+        }
+    }
+
+    /// Runs one step of listening, naming it in any error so a failure on
+    /// the phone says where it happened.
+    private nonisolated static func step<T>(_ name: String, _ work: () async throws -> T) async throws -> T {
+        do {
+            return try await work()
+        } catch let error as CancellationError {
+            throw error
+        } catch {
+            throw VoiceError.failed(step: name, reason: error.localizedDescription)
         }
     }
 

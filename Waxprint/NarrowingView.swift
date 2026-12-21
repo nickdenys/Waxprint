@@ -34,8 +34,8 @@ struct NarrowingView: View {
     @State private var conversation: Task<Void, Never>?
     /// The hold before an answer reaches the engine; going back cancels it.
     @State private var holding: Task<Void, Never>?
-    /// Listening failed once (no microphone access): stop speaking questions.
-    @State private var micUnavailable = false
+    /// Listening failed once: stop speaking questions, and keep showing why.
+    @State private var voiceFailure: VoicePhase?
     @State private var forward = true
     @State private var adding: Candidate?
 
@@ -123,8 +123,8 @@ struct NarrowingView: View {
         voice.stopSpeaking()
         spokenUpTo = nil
         guard let question = turnKey.question else { return }
-        if micUnavailable, !voiceOverOn {
-            phase = .unavailable
+        if let voiceFailure, !voiceOverOn {
+            phase = voiceFailure
             return
         }
         guard voiceOn else {
@@ -150,18 +150,20 @@ struct NarrowingView: View {
             spokenUpTo = nil
         }
         guard !Task.isCancelled else { return }
-        phase = .listening
         let side = question.detail.side
         let vocabulary = RunoutMatcher.vocabulary(side: side, candidates: engine.candidates)
         // Reading a runout takes longer, with pauses while tilting the record.
         let reading = question.detail.kind == .runout || question.detail.kind == .runoutReading
         let said: String
         do {
-            said = try await voice.listen(vocabulary: vocabulary, pause: reading ? .seconds(3) : .seconds(1.5))
+            said = try await voice.listen(vocabulary: vocabulary, pause: reading ? .seconds(3) : .seconds(1.5)) {
+                if !Task.isCancelled { phase = .listening }
+            }
         } catch {
             guard !Task.isCancelled else { return }
-            micUnavailable = true
-            phase = .unavailable
+            let failure: VoicePhase = if case VoiceError.noMicrophone = error { .unavailable(nil) } else { .unavailable(error.localizedDescription) }
+            voiceFailure = failure
+            phase = failure
             return
         }
         guard !Task.isCancelled else { return }
