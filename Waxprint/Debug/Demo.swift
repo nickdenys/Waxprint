@@ -28,7 +28,7 @@ struct DemoRoot: View {
                 .navigationBarBackButtonHidden().toolbar { ToolbarItem(placement: .topBarLeading) { Button("Back", systemImage: "chevron.backward") {} } }
             case "GCantTell3": pushed { CantTellScreen(candidates: Demo.tied + [Demo.third], steps: Demo.steps) }
             case "GAdd", "GAdd-saving", "GAdd-failed", "GAdd-added": DemoAdd(state: name)
-            case "GSettings", "GSettings-error": pushed { DemoSettings(error: name.hasSuffix("error")) }
+            case "GSettings", "GSettings-error", "GSettings-voicelog": pushed { DemoSettings(error: name.hasSuffix("error"), voiceLog: name.hasSuffix("voicelog")) }
             default: Text("No board \(board)")
             }
         }
@@ -129,17 +129,30 @@ private struct DemoAdd: View {
 
 private struct DemoSettings: View {
     let error: Bool
+    var voiceLog = false
     @State private var token = "abcdefghijklmnopqrstuvwx"
     @State private var key = "abcdefghijklmnopqrstuvwx"
 
     var body: some View {
         SettingsScreen(discogsToken: $token, anthropicKey: $key, username: "sable_collector", keySaved: true,
-                       error: error ? "Couldn\u{2019}t save to the Keychain. Try again." : nil)
+                       error: error ? "Couldn\u{2019}t save to the Keychain. Try again." : nil,
+                       voiceLog: voiceLog ? Demo.voiceLog : "")
     }
 }
 
 /// Fictional data shaped like the design's: "Night Ferry" by Sable Hours.
 enum Demo {
+    static let voiceLog = """
+    Listen started 21 Dec 2026 at 14:02:11
+      0.01 s  Microphone access granted: iPhone Microphone
+      0.04 s  Dictation locale en_US; installed: en_US
+      0.09 s  Speech model ready
+      0.41 s  Audio session AVAudioSessionCategoryPlayAndRecord, AVAudioSessionModeDefault; input iPhone Microphone
+      0.52 s  Microphone open, listening
+      1.37 s  Speech detected
+      3.10 s  Transcriber error: SFSpeechError(code: 2)
+      3.10 s  Failed: Speech recognition failed: The operation couldn\u{2019}t be completed.
+    """
     static let ferry = URL(string: "demo://ferry")
     static let remaster = URL(string: "demo://remaster")
     static let live = URL(string: "demo://live")

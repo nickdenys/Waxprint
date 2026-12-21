@@ -14,7 +14,7 @@ struct SettingsView: View {
         SettingsScreen(
             discogsToken: $discogsToken, anthropicKey: $anthropicKey,
             username: username, keySaved: Keychain.string(for: Keychain.anthropicAPIKey)?.isEmpty == false,
-            checking: checking, error: error
+            checking: checking, error: error, voiceLog: VoiceLog.text
         ) { Task { await save() } }
     }
 
@@ -50,6 +50,8 @@ struct SettingsScreen: View {
     let keySaved: Bool
     var checking = false
     var error: String?
+    /// The last listen, step by step, to copy when voice misbehaves.
+    var voiceLog = ""
     var onSave: () -> Void = {}
 
     var body: some View {
@@ -77,6 +79,22 @@ struct SettingsScreen: View {
                     .labelStyle(TopAlignedLabel(spacing: 10))
                     .font(.subheadline).foregroundStyle(.textSecondary)
                     .padding(.horizontal, Space.s1).padding(.top, Space.s1)
+                if !voiceLog.isEmpty {
+                    VStack(alignment: .leading, spacing: Space.s2) {
+                        HStack {
+                            Text("Last voice attempt").font(.headline).foregroundStyle(.textPrimary)
+                            Spacer()
+                            Button("Copy", systemImage: "doc.on.doc") { UIPasteboard.general.string = voiceLog }
+                                .font(.subheadline.weight(.semibold)).foregroundStyle(.accentText)
+                        }
+                        Text(voiceLog).font(.caption.monospaced()).foregroundStyle(.textSecondary)
+                            .textSelection(.enabled)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .padding(Space.s4)
+                    .surface()
+                    .padding(.top, Space.s4)
+                }
             }
             .padding(.horizontal, Space.s4)
             .padding(.bottom, Space.s8)
