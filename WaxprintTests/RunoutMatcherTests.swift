@@ -114,6 +114,21 @@ struct SpokenAnswerTests {
         #expect(SpokenAnswer.parse("Let me tell us… it's UK", options: ["UK", "US"]) == nil)
     }
 
+    @Test func partialWordsAnswerOnlyWhenNothingMoreCanChangeIt() {
+        let countries = ["Netherlands", "UK", "US", "USA & Europe"]
+        #expect(SpokenAnswer.parse("United", options: countries, partial: true) == nil)
+        #expect(SpokenAnswer.parse("United Kingdom", options: countries, partial: true) == .option("UK"))
+        // "USA" may still become "USA and Europe".
+        #expect(SpokenAnswer.parse("USA", options: countries, partial: true) == nil)
+        #expect(SpokenAnswer.parse("USA", options: countries) == .option("US"))
+        #expect(SpokenAnswer.parse("USA and Europe", options: countries, partial: true) == .option("USA & Europe"))
+        let yesNo = [Detail.yes, Detail.no]
+        // "I'm not" may still become "I'm not sure".
+        #expect(SpokenAnswer.parse("I'm not", options: yesNo, partial: true) == nil)
+        #expect(SpokenAnswer.parse("I'm not sure", options: yesNo, partial: true) == .cantTell)
+        #expect(SpokenAnswer.parse("No", options: yesNo, partial: true) == .option(Detail.no))
+    }
+
     @Test func decadesBySpokenName() {
         let decades = ["1960s", "1970s", "2010s"]
         #expect(SpokenAnswer.parse("the seventies", options: decades) == .option("1970s"))

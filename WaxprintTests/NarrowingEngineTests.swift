@@ -1,3 +1,4 @@
+import AVFoundation
 import Foundation
 import Synchronization
 import Testing
@@ -274,5 +275,17 @@ struct NarrowingEngineTests {
         #expect(spoken == "Is the catalog number  SES 123  on the spine, sleeve, or label?")
         // Word highlighting maps spoken offsets back onto the shown text.
         #expect(spoken.utf16.count == shown.utf16.count)
+    }
+
+    @Test func misreadWordsGetTheirPronunciation() {
+        let text = Voice.spoken(Detail(kind: .feature, value: "180g Live").question) + " Not the \u{2117} year. Read me the side A runout. A Ltd record."
+        let spoken = Voice.pronounced(text)
+        var marked: [String] = []
+        spoken.enumerateAttribute(NSAttributedString.Key(AVSpeechSynthesisIPANotationAttribute), in: NSRange(location: 0, length: spoken.length)) { value, range, _ in
+            if let value = value as? String { marked.append((spoken.string as NSString).substring(with: range) + "=" + value) }
+        }
+        // The article "A" starting a sentence keeps its own pronunciation.
+        #expect(marked == ["record=ˈɹɛkɚd", "g=ɡɹæm", "Live=laɪv", "\u{2117}=pi", "A=eɪ", "Ltd=ˈlɪmɪtɪd", "record=ˈɹɛkɚd"])
+        #expect(spoken.string == text)
     }
 }

@@ -33,7 +33,7 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         stopSpeaking()
         self.onWord = onWord
         Self.activateSession()
-        let utterance = AVSpeechUtterance(string: Self.spoken(text))
+        let utterance = AVSpeechUtterance(attributedString: Self.pronounced(Self.spoken(text)))
         utterance.voice = AVSpeechSynthesisVoice(language: "en-US")
         await withCheckedContinuation { done in
             speaking = (ObjectIdentifier(utterance), done)
@@ -46,6 +46,36 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
     /// a space, so `onWord`'s offsets still point into the shown text.
     nonisolated static func spoken(_ text: String) -> String {
         String(text.map { "\"\u{201C}\u{201D}\u{2033}".contains($0) ? " " : $0 })
+    }
+
+    /// Words in questions and Discogs values the voice says wrong, with what
+    /// to say instead, in IPA. Only the captured part gets the pronunciation.
+    nonisolated(unsafe) private static let pronunciations: [(Regex<(Substring, Substring)>, String)] = [
+        // The noun, not the verb re-CORD: "Does the sleeve or record show…".
+        (/(?i)\b(record)\b/, "ˈɹɛkɚd"),
+        (/(?i)\b(records)\b/, "ˈɹɛkɚdz"),
+        // Discogs' "Live" format is the adjective, not the verb "liv".
+        (/\b(Live)\b/, "laɪv"),
+        // "side A runout" read as the article: "side uh".
+        (/\bside (A)\b/, "eɪ"),
+        (/\b(Ltd)\b/, "ˈlɪmɪtɪd"),
+        (/\b(Mfg)\b/, "ˌmænjəˈfæktʃɚɪŋ"),
+        // "180g" read as "180 gee".
+        (/\d(g)\b/, "ɡɹæm"),
+        // The decade hint's "℗ year".
+        (/(℗)/, "pi"),
+    ]
+
+    /// Gives words the voice says wrong their right pronunciation. The text
+    /// stays the same, so `onWord`'s offsets still match.
+    nonisolated static func pronounced(_ text: String) -> NSAttributedString {
+        let result = NSMutableAttributedString(string: text)
+        for (pattern, ipa) in pronunciations {
+            for match in text.matches(of: pattern) {
+                result.addAttribute(NSAttributedString.Key(AVSpeechSynthesisIPANotationAttribute), value: ipa, range: NSRange(match.output.1.startIndex..<match.output.1.endIndex, in: text))
+            }
+        }
+        return result
     }
 
     /// Speaker output and microphone input, for speaking and listening.

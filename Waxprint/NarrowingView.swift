@@ -11,6 +11,7 @@ struct NarrowingView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.accessibilityVoiceOverEnabled) private var voiceOverOn
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.startOver) private var startOver
     @State private var engine: NarrowingEngine
     /// Releases whose details were requested, loaded or not; never retried.
     @State private var tried: Set<Int> = []
@@ -88,6 +89,12 @@ struct NarrowingView: View {
                     Button("Back to the last question", systemImage: "chevron.backward", action: goBack)
                 }
             }
+            // Results have Next record there instead.
+            if !atResult {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button("Stop and go to Start", systemImage: "xmark") { startOver() }
+                }
+            }
         }
         .sheet(item: $adding) { AddToCollectionView(candidate: $0) }
         .task(id: pendingDetails) { await loadDetails(pendingDetails) }
@@ -162,10 +169,17 @@ struct NarrowingView: View {
             said = try await voice.listen(source: "Question: \(question.detail.kind)", vocabulary: vocabulary, pause: reading ? .seconds(3) : .seconds(1.5)) {
                 if !Task.isCancelled { phase = .listening }
             } onWords: { words in
-                guard !Task.isCancelled else { return }
+                // Stops once an answer landed or a tap ended the turn.
+                guard phase == .listening else { return }
                 liveWords = words
                 // A runout being read fills its field as it's said.
                 if question.detail.kind == .runoutReading { runout.text = words.uppercased() }
+                // A clear answer lands at once, without waiting for Nick to
+                // stop talking; landing ends the turn, which closes the mic.
+                // Runouts take pauses while reading, so they wait.
+                guard !reading, let answer = SpokenAnswer.parse(words, options: question.options, partial: true) else { return }
+                land(question, answer.option)
+                phase = .heard(words)
             }
         } catch {
             guard !Task.isCancelled else { return }

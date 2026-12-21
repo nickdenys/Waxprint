@@ -5,9 +5,17 @@ nonisolated enum SpokenAnswer: Equatable {
     case option(String)
     case cantTell
 
-    /// Nil when nothing in the transcript matches an option.
-    static func parse(_ transcript: String, options: [String]) -> SpokenAnswer? {
+    /// The option it picks; nil for I can't tell.
+    var option: String? {
+        if case .option(let option) = self { option } else { nil }
+    }
+
+    /// Nil when nothing in the transcript matches an option. `partial` is for
+    /// words still coming in: nil while the last word could start "can't
+    /// tell", "don't know" or "not sure", since "not" alone reads as No.
+    static func parse(_ transcript: String, options: [String], partial: Bool = false) -> SpokenAnswer? {
         let said = words(transcript)
+        if partial, let last = said.last, ["not", "can", "can't", "cannot", "don't", "dont"].contains(last) { return nil }
         let text = said.joined(separator: " ")
         if ["can't tell", "cannot tell", "can not tell", "don't know", "dont know", "skip", "no idea", "not sure"].contains(where: text.contains) {
             return .cantTell
@@ -28,7 +36,14 @@ nonisolated enum SpokenAnswer: Equatable {
         // "USA & Europe"). Two different options named is unclear.
         let key = { (option: String) in self.words(option).joined(separator: " ") }
         let distinct = named.filter { option in !named.contains { $0 != option && key($0).contains(key(option)) } }
-        return distinct.count == 1 ? .option(distinct[0]) : nil
+        guard distinct.count == 1 else { return nil }
+        // Mid-sentence, "USA" may still become "USA and Europe": an option
+        // that's the start of a longer one waits for Nick to stop talking.
+        if partial {
+            let heard = (key(distinct[0]) + aliases(distinct[0])).split(separator: "|").map { " \($0) " }
+            if options.contains(where: { other in other != distinct[0] && heard.contains { " \(key(other)) ".contains($0) } }) { return nil }
+        }
+        return .option(distinct[0])
     }
 
     /// The condition grade Nick said, such as "very good plus", "V G plus", or
