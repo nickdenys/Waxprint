@@ -175,7 +175,13 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
                 try await analyzer.setContext(context)
                 try await analyzer.start(inputSequence: input.analyzerInputs.map { input in
                     meter.measure(input)
-                    return input
+                    // On Nick's iPhone the provider's timestamps overlap,
+                    // and the analyzer stops with "Audio input timestamp
+                    // overlaps or precedes prior audio input". Without a
+                    // start time each chunk follows the one before, as
+                    // live audio does. `buffer` is deprecated, but it's
+                    // the only way to rebuild an input without its time.
+                    return AnalyzerInput(buffer: input.buffer)
                 })
             }
             input.captureSession.startRunning()
@@ -333,6 +339,9 @@ private nonisolated final class AudioMeter: Sendable {
         var chunks = 0
         var seconds = 0.0
         var lastLog: ContinuousClock.Instant?
+        /// Where the previous chunk ended, in the provider's timestamps.
+        var lastEnd: CMTime?
+        var overlaps = 0
     }
 
     private let state = Mutex(State())
@@ -348,6 +357,17 @@ private nonisolated final class AudioMeter: Sendable {
         let line: String? = state.withLock { s in
             s.chunks += 1
             s.seconds += input.bufferDuration.seconds.isFinite ? input.bufferDuration.seconds : 0
+            var overlap: String?
+            if let start = input.bufferStartTime {
+                if let end = s.lastEnd, start < end {
+                    s.overlaps += 1
+                    if s.overlaps <= 3 {
+                        overlap = String(format: "Audio timestamp overlap: chunk starts %.1f ms before the previous one ended", (end - start).seconds * 1000)
+                    }
+                }
+                s.lastEnd = start + input.bufferDuration
+            }
+            if let overlap { return overlap }
             if s.chunks == 1 {
                 s.lastLog = now
                 return "First audio: \(input.bufferFormat.sampleRate) Hz"
@@ -360,8 +380,8 @@ private nonisolated final class AudioMeter: Sendable {
     }
 
     func summarize() {
-        let (chunks, seconds) = state.withLock { ($0.chunks, $0.seconds) }
-        VoiceLog.add(chunks == 0 ? "No audio reached speech recognition" : String(format: "Audio: %d chunks, %.1f s", chunks, seconds))
+        let (chunks, seconds, overlaps) = state.withLock { ($0.chunks, $0.seconds, $0.overlaps) }
+        VoiceLog.add(chunks == 0 ? "No audio reached speech recognition" : String(format: "Audio: %d chunks, %.1f s, %d timestamp overlaps", chunks, seconds, overlaps))
     }
 
     /// Near −120 dB is silence; speech close to the phone is roughly −40 to −10 dB.
