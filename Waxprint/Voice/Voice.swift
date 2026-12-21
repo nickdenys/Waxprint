@@ -104,10 +104,8 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
     }
 
     @concurrent private nonisolated func listenOnce(vocabulary: [String], pause: Duration, onListening: @escaping @MainActor @Sendable () -> Void, onWords: @escaping @MainActor @Sendable (String) -> Void) async throws -> String {
-        guard await AVCaptureDevice.requestAccess(for: .audio), let microphone = AVCaptureDevice.default(for: .audio) else {
-            throw VoiceError.noMicrophone
-        }
-        VoiceLog.add("Microphone access granted: \(microphone.localizedName)")
+        guard await AVAudioApplication.requestRecordPermission() else { throw VoiceError.noMicrophone }
+        VoiceLog.add("Microphone access granted")
         guard let locale = await DictationTranscriber.supportedLocale(equivalentTo: Locale(identifier: "en_US")) else {
             throw VoiceError.failed(step: "English dictation", reason: "This iPhone doesn\u{2019}t support it.")
         }
@@ -125,13 +123,24 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         VoiceLog.add("Speech model ready")
         try Task.checkCancellation()
 
-        // The provider also sets up the audio session for recording, as in
-        // Apple's sample; speak(_:) sets it back up for the speaker.
-        VoiceLog.add("Audio session before: \(Self.describeSession())")
-        let input = try await Self.step("Opening the microphone") {
-            try await CaptureInputSequenceProvider.providerWithSession(from: microphone, compatibleWith: modules)
+        // The microphone feeds an audio engine, and AnalyzerInputConverter
+        // turns its buffers into analyzer input without timestamps. Apple's
+        // CaptureInputSequenceProvider changed the audio session's category
+        // after a question was spoken, and the timestamps it then sent
+        // overlapped, which stops the analyzer. The session stays the one
+        // the question was spoken in, so the route doesn't change.
+        Self.activateSession()
+        VoiceLog.add("Audio session: \(Self.describeSession())")
+        nonisolated(unsafe) let converter = try await Self.step("Preparing the audio") {
+            try await AnalyzerInputConverter.converter(compatibleWith: modules)
         }
-        VoiceLog.add("Audio session after: \(Self.describeSession())")
+        let engine = AVAudioEngine()
+        let microphone = engine.inputNode
+        let format = microphone.outputFormat(forBus: 0)
+        VoiceLog.add("Microphone format: \(format.sampleRate) Hz, \(format.channelCount) channel(s)")
+        guard format.sampleRate > 0, format.channelCount > 0 else {
+            throw VoiceError.failed(step: "Opening the microphone", reason: "The microphone gave no audio format.")
+        }
         let analyzer = SpeechAnalyzer(modules: modules)
         let context = AnalysisContext()
         context.contextualStrings[.general] = Array(vocabulary.prefix(100))
@@ -172,30 +181,35 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
             }
             return parts.joined(separator: " ")
         }
-        let observers = Self.observeInterruptions(of: input.captureSession) { reason in
+        let observers = Self.observeInterruptions(of: engine) { reason in
             streamError.withLock { $0 = $0 ?? reason }
         }
         defer { observers.forEach(NotificationCenter.default.removeObserver) }
-        let meter = AudioMeter(input.captureSession)
+        let meter = AudioMeter()
         defer { meter.summarize() }
+        let (inputs, feed) = AsyncStream.makeStream(of: AnalyzerInput.self)
+        // Runs on the audio thread, one buffer at a time.
+        microphone.installTap(onBus: 0, bufferSize: 4096, format: format) { buffer, _ in
+            meter.measure(buffer)
+            do {
+                for input in try converter.convert(buffer, at: nil) { feed.yield(input) }
+            } catch {
+                VoiceLog.add("Audio conversion error: \(String(reflecting: error))")
+                streamError.withLock { $0 = $0 ?? error.localizedDescription }
+            }
+        }
+        func stopMicrophone() {
+            microphone.removeTap(onBus: 0)
+            engine.stop()
+            if let rest = try? converter.flush() { rest.forEach { feed.yield($0) } }
+            feed.finish()
+        }
         do {
             try await Self.step("Starting speech recognition") {
                 try await analyzer.setContext(context)
-                try await analyzer.start(inputSequence: input.analyzerInputs.map { input in
-                    meter.measure(input)
-                    // On Nick's iPhone the provider's timestamps overlap,
-                    // and the analyzer stops with "Audio input timestamp
-                    // overlaps or precedes prior audio input". Without a
-                    // start time each chunk follows the one before, as
-                    // live audio does. `buffer` is deprecated, but it's
-                    // the only way to rebuild an input without its time.
-                    return AnalyzerInput(buffer: input.buffer)
-                })
+                try await analyzer.start(inputSequence: inputs)
             }
-            input.captureSession.startRunning()
-            guard input.captureSession.isRunning else {
-                throw VoiceError.failed(step: "Opening the microphone", reason: "The capture session didn\u{2019}t start.")
-            }
+            try await Self.step("Opening the microphone") { try engine.start() }
             VoiceLog.add("Microphone open, listening")
             await onListening()
             let start = ContinuousClock.now
@@ -204,15 +218,15 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
             }
             VoiceLog.add("Stopped listening")
             try Task.checkCancellation()
+            stopMicrophone()
             try await Self.step("Finishing speech recognition") { try await analyzer.finalize(through: nil) }
             await analyzer.cancelAndFinishNow()
-            input.captureSession.stopRunning()
             return try await Self.step("Reading the transcript") { try await transcript.value }
                 .trimmingCharacters(in: .whitespacesAndNewlines)
         } catch {
             transcript.cancel()
+            stopMicrophone()
             await analyzer.cancelAndFinishNow()
-            input.captureSession.stopRunning()
             if !Task.isCancelled, let reason = streamError.withLock({ $0 }) {
                 throw VoiceError.failed(step: "Speech recognition", reason: reason)
             }
@@ -226,29 +240,22 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         return "\(session.category.rawValue), \(session.mode.rawValue), input \(inputs.isEmpty ? "none" : inputs), input available \(session.isInputAvailable)"
     }
 
-    /// Logs capture errors, interruptions (a call, Siri, another app taking
-    /// the microphone) and route changes while listening; `onFailure` gets
-    /// a capture error or interruption as the reason listening failed.
-    private nonisolated static func observeInterruptions(of capture: AVCaptureSession, onFailure: @escaping @Sendable (String) -> Void) -> [any NSObjectProtocol] {
+    /// Logs interruptions (a call, Siri, another app taking the microphone),
+    /// route changes, and audio engine restarts while listening; `onFailure`
+    /// gets an interruption or engine restart as the reason listening failed.
+    private nonisolated static func observeInterruptions(of engine: AVAudioEngine, onFailure: @escaping @Sendable (String) -> Void) -> [any NSObjectProtocol] {
         let center = NotificationCenter.default
         return [
-            center.addObserver(forName: AVCaptureSession.runtimeErrorNotification, object: capture, queue: nil) { note in
-                let error = note.userInfo?[AVCaptureSessionErrorKey] as? any Error
-                VoiceLog.add("Capture error: \(error.map { String(reflecting: $0) } ?? "unknown")")
-                onFailure("The microphone stopped: \(error?.localizedDescription ?? "unknown error").")
-            },
-            center.addObserver(forName: AVCaptureSession.wasInterruptedNotification, object: capture, queue: nil) { note in
-                let reason = note.userInfo?[AVCaptureSessionInterruptionReasonKey] as? Int
-                VoiceLog.add("Capture interrupted, reason \(reason.map(String.init) ?? "unknown")")
-                onFailure("Another app or a call took the microphone.")
-            },
-            center.addObserver(forName: AVCaptureSession.interruptionEndedNotification, object: capture, queue: nil) { _ in
-                VoiceLog.add("Capture interruption ended")
+            // The engine stops itself when the audio hardware changes.
+            center.addObserver(forName: .AVAudioEngineConfigurationChange, object: engine, queue: nil) { _ in
+                VoiceLog.add("Audio engine configuration changed: \(describeSession())")
+                onFailure("The microphone stopped when the audio route changed.")
             },
             center.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: nil) { note in
                 let type = note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt
                 // 1 is began, 0 ended.
                 VoiceLog.add("Audio session interruption, type \(type.map(String.init) ?? "unknown")")
+                if type == 1 { onFailure("Another app or a call took the microphone.") }
             },
             center.addObserver(forName: AVAudioSession.routeChangeNotification, object: nil, queue: nil) { note in
                 let reason = note.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt
@@ -309,62 +316,50 @@ nonisolated enum VoiceLog {
     }
 }
 
-/// Counts the audio reaching the analyzer and logs the microphone's level
-/// each second, so the log shows whether it hears anything at all.
+/// Counts the microphone's audio and logs its loudest level each second,
+/// so the log shows whether it hears anything at all.
 private nonisolated final class AudioMeter: Sendable {
     private struct State {
-        var chunks = 0
+        var buffers = 0
         var seconds = 0.0
+        var peak: Float = 0
         var lastLog: ContinuousClock.Instant?
-        /// Where the previous chunk ended, in the provider's timestamps.
-        var lastEnd: CMTime?
-        var overlaps = 0
     }
 
     private let state = Mutex(State())
-    /// Read only for their level; the capture session owns them.
-    nonisolated(unsafe) private let channels: [AVCaptureAudioChannel]
 
-    init(_ capture: AVCaptureSession) {
-        channels = capture.connections.flatMap(\.audioChannels)
-    }
-
-    func measure(_ input: AnalyzerInput) {
+    func measure(_ buffer: AVAudioPCMBuffer) {
+        let level = Self.peak(of: buffer)
         let now = ContinuousClock.now
         let line: String? = state.withLock { s in
-            s.chunks += 1
-            s.seconds += input.bufferDuration.seconds.isFinite ? input.bufferDuration.seconds : 0
-            var overlap: String?
-            if let start = input.bufferStartTime {
-                if let end = s.lastEnd, start < end {
-                    s.overlaps += 1
-                    if s.overlaps <= 3 {
-                        overlap = String(format: "Audio timestamp overlap: chunk starts %.1f ms before the previous one ended", (end - start).seconds * 1000)
-                    }
-                }
-                s.lastEnd = start + input.bufferDuration
-            }
-            if let overlap { return overlap }
-            if s.chunks == 1 {
+            s.buffers += 1
+            s.seconds += Double(buffer.frameLength) / buffer.format.sampleRate
+            s.peak = max(s.peak, level)
+            if s.buffers == 1 {
                 s.lastLog = now
-                return "First audio: \(input.bufferFormat.sampleRate) Hz"
+                return "First audio"
             }
             guard let last = s.lastLog, now - last >= .seconds(1) else { return nil }
-            s.lastLog = now
-            return "Microphone level \(level)"
+            defer { s.peak = 0; s.lastLog = now }
+            return "Microphone level \(Self.decibels(s.peak))"
         }
         if let line { VoiceLog.add(line) }
     }
 
     func summarize() {
-        let (chunks, seconds, overlaps) = state.withLock { ($0.chunks, $0.seconds, $0.overlaps) }
-        VoiceLog.add(chunks == 0 ? "No audio reached speech recognition" : String(format: "Audio: %d chunks, %.1f s, %d timestamp overlaps", chunks, seconds, overlaps))
+        let (buffers, seconds) = state.withLock { ($0.buffers, $0.seconds) }
+        VoiceLog.add(buffers == 0 ? "No audio from the microphone" : String(format: "Audio: %d buffers, %.1f s", buffers, seconds))
     }
 
-    /// Near −120 dB is silence; speech close to the phone is roughly −40 to −10 dB.
-    private var level: String {
-        guard !channels.isEmpty else { return "unknown (no audio channel)" }
-        return channels.map { String(format: "%.0f dB", $0.averagePowerLevel) }.joined(separator: ", ")
+    /// Silence is below about −60 dB; speech close to the phone is roughly −30 to −5 dB.
+    private static func decibels(_ peak: Float) -> String {
+        peak > 0 ? String(format: "%.0f dB", 20 * log10(peak)) : "silent"
+    }
+
+    private static func peak(of buffer: AVAudioPCMBuffer) -> Float {
+        guard let data = buffer.floatChannelData else { return 0 }
+        let samples = UnsafeBufferPointer(start: data[0], count: Int(buffer.frameLength))
+        return samples.reduce(0) { max($0, abs($1)) }
     }
 }
 
