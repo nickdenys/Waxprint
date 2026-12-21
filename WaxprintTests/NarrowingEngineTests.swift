@@ -295,8 +295,18 @@ struct NarrowingEngineTests {
     @Test func spokenQuestionsDropQuotesSoNumbersArentInches() {
         let shown = Detail(kind: .catalogNumber, value: "SES 123").question
         let spoken = Voice.spoken(shown)
-        #expect(spoken.text == "Is the catalog number  SES 123  on the spine, sleeve, or label?")
-        #expect(spoken.shownOffset == Array(0...shown.utf16.count))
+        #expect(spoken.text == "Is the catalog number  SES 1 2 3  on the spine, sleeve, or label?")
+        #expect(spoken.shownOffset.last == shown.utf16.count)
+    }
+
+    @Test func numbersInCodesAreReadDigitByDigitButUnitsStayWhole() {
+        let said = { (text: String) in Voice.spoken(text).text }
+        // Codes, quoted or not, are spelled out.
+        #expect(said("Is it SLS-123 or SES123/45?") == "Is it SLS-1 2 3 or SES1 2 3/4 5?")
+        #expect(said("Does either runout include \u{201C}YEX 773-1\u{201D}?") == "Does either runout include  YEX 7 7 3-1 ?")
+        // Units, decades, ordinals and years stay whole, in quotes or not.
+        #expect(said("Does the sleeve or record show \u{201C}12-inch 45 RPM 180g\u{201D}?") == "Does the sleeve or record show  12-inch 45 RPM 180g ?")
+        #expect(said("Was it pressed in the 1970s, on the 20th, in 1975?") == "Was it pressed in the 1970s, on the 20th, in 1975?")
     }
 
     @Test func longNumbersAreReadDigitByDigit() {

@@ -48,11 +48,10 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
     /// What the voice reads for `text`, and for each UTF-16 offset in it the
     /// matching offset in `text`, so word highlighting follows the shown text.
     /// The voice reads a closing quote after a number as inches ("SES 123
-    /// inches"), so quote marks become spaces. Numbers of 5 digits or more,
-    /// such as catalog numbers, get spaces between the digits so they're read
-    /// one digit at a time; years and "180g" stay whole.
+    /// inches"), so quote marks become spaces. Numbers in codes get spaces
+    /// between their digits so they're read one digit at a time (see `spelled`).
     nonisolated static func spoken(_ text: String) -> (text: String, shownOffset: [Int]) {
-        let longNumbers = text.ranges(of: /\d{5,}/)
+        let longNumbers = spelled(text)
         var spoken = "", offsets: [Int] = [], shown = 0
         for index in text.indices {
             let character = text[index], width = character.utf16.count
@@ -68,6 +67,28 @@ final class Voice: NSObject, AVSpeechSynthesizerDelegate {
         }
         offsets.append(shown)
         return (spoken, offsets)
+    }
+
+    /// The numbers to read one digit at a time: those inside a quoted Discogs
+    /// value ("SES 123"), those joined to letters, "-" or "/" ("SLS-123"), and
+    /// any of 5 digits or more. Units, decades and ordinals stay whole: "180g",
+    /// "12-inch", "45 RPM", "1970s", "20th".
+    nonisolated static func spelled(_ text: String) -> [Range<String.Index>] {
+        var quoted: [Range<String.Index>] = []
+        var open: String.Index?
+        for index in text.indices {
+            if text[index] == "\u{201C}" { open = index }
+            if text[index] == "\u{201D}", let start = open { quoted.append(start..<index); open = nil }
+        }
+        let joiner = { (c: Character?) in c.map { $0.isLetter || $0 == "-" || $0 == "/" } ?? false }
+        return text.ranges(of: /\d{2,}/).filter { run in
+            if text[run.upperBound...].prefixMatch(of: /(?i)g\b|-inch|\s*(?:rpm|\u{2153})|s\b|st\b|nd\b|rd\b|th\b/) != nil { return false }
+            let before = run.lowerBound > text.startIndex ? text[text.index(before: run.lowerBound)] : nil
+            let after = run.upperBound < text.endIndex ? text[run.upperBound] : nil
+            return text.distance(from: run.lowerBound, to: run.upperBound) >= 5
+                || quoted.contains { $0.contains(run.lowerBound) }
+                || joiner(before) || joiner(after)
+        }
     }
 
     /// Words in questions and Discogs values the voice says wrong, with what
