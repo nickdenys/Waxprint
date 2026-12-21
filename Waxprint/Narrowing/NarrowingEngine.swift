@@ -10,6 +10,18 @@ nonisolated struct NarrowingEngine: Sendable {
         let options: [String]
     }
 
+    /// A yes/no question Claude found in Discogs' notes, with each release's
+    /// answer where the notes say it (ADR 3: the engine still decides).
+    struct NoteQuestion: Hashable, Sendable, Codable {
+        /// Short, for the evidence list: "Cat# on inner sleeve".
+        let name: String
+        let question: String
+        /// Releases whose notes say the answer is yes, and no. Releases in
+        /// neither, or in both, survive either answer.
+        let yes: Set<Int>
+        let no: Set<Int>
+    }
+
     struct Step: Hashable, Sendable {
         let detail: Detail
         let answer: String
@@ -38,6 +50,10 @@ nonisolated struct NarrowingEngine: Sendable {
     private var previous: [NarrowingEngine] = []
     /// Every release detail loaded so far, so going back keeps them.
     private var loaded: [Int: Release] = [:]
+    /// Every question Claude found in the notes, kept when going back too.
+    private var notes: [NoteQuestion] = []
+    /// The releases Claude has compared, once per stuck set.
+    private var notesCompared: [Set<Int>] = []
 
     init(candidates: [Candidate]) {
         self.candidates = candidates
@@ -66,7 +82,7 @@ nonisolated struct NarrowingEngine: Sendable {
 
     private func bestQuestion() -> (Question?, [String: Int]) {
         guard candidates.count > 1, fruitlessInARow < Self.maxFruitlessInARow else { return (nil, [:]) }
-        let table = DetailTable.build(candidates)
+        let table = self.table
         var best: (question: Question, worst: Int, total: Int, keeps: [String: Int])?
 
         for (detail, answers) in table where !asked.contains(detail) {
@@ -112,6 +128,46 @@ nonisolated struct NarrowingEngine: Sendable {
         return (best?.question, best?.keeps ?? [:])
     }
 
+    /// The answers each candidate could give, for every detail: Discogs' data,
+    /// plus Claude's note questions.
+    private var table: DetailTable.Table {
+        var table = DetailTable.build(candidates)
+        let ids = Set(candidates.map(\.id))
+        for note in notes {
+            let detail = Detail(kind: .note, value: note.name, asking: note.question)
+            for id in note.yes.symmetricDifference(note.no) where ids.contains(id) {
+                table[detail, default: [:]][id] = [note.yes.contains(id) ? Detail.yes : Detail.no]
+            }
+        }
+        return table
+    }
+
+    /// What each candidate could answer to `detail`; a candidate left out survives any answer.
+    func answers(to detail: Detail) -> [Int: Set<String>] { table[detail] ?? [:] }
+
+    /// Nothing left to ask would end on Can't tell apart, so Claude should
+    /// compare the notes: the only Claude call in the app, made as late as
+    /// possible to keep costs down. Once per set of releases; a smaller set
+    /// stuck later was already in what Claude saw.
+    var needsNotes: Bool {
+        guard match == nil, nextQuestion() == nil, !needsDetails,
+              candidates.count <= Self.stuckDetailLimit,
+              candidates.contains(where: { !($0.release?.notes ?? "").isEmpty }) else { return false }
+        let ids = Set(candidates.map(\.id))
+        return !notesCompared.contains { $0.isSuperset(of: ids) }
+    }
+
+    /// Adds questions Claude found comparing the notes of the releases left,
+    /// or none when it found nothing; either way they aren't compared again.
+    /// The engine asks them only where they split the releases left, like
+    /// any other question.
+    mutating func addNotes(_ questions: [NoteQuestion]) {
+        notesCompared.append(Set(candidates.map(\.id)))
+        notes += questions
+        if !questions.isEmpty { fruitlessInARow = 0 }
+        refresh()
+    }
+
     /// At most one inserted, deleted, or changed character apart.
     static func withinOneEdit(_ a: String, _ b: String) -> Bool {
         let a = Array(a.utf8), b = Array(b.utf8)
@@ -130,7 +186,7 @@ nonisolated struct NarrowingEngine: Sendable {
     /// for this detail stays.
     mutating func answer(_ question: Question, with answer: String) {
         remember()
-        let answers = DetailTable.build(candidates)[question.detail] ?? [:]
+        let answers = self.answers(to: question.detail)
         let removed = candidates.filter { !(answers[$0.id]?.contains(answer) ?? true) }.map(\.id)
         candidates.removeAll { removed.contains($0.id) }
         asked.insert(question.detail)
@@ -171,7 +227,9 @@ nonisolated struct NarrowingEngine: Sendable {
         guard var last = previous.popLast() else { return }
         last.previous = previous
         last.loaded = loaded
-        var gained = false
+        var gained = last.notes != notes
+        last.notes = notes
+        last.notesCompared = notesCompared
         for i in last.candidates.indices where last.candidates[i].release == nil {
             guard let release = loaded[last.candidates[i].id] else { continue }
             last.candidates[i].release = release
@@ -188,6 +246,8 @@ nonisolated struct NarrowingEngine: Sendable {
         var state = self
         state.previous = []
         state.loaded = [:]
+        state.notes = []
+        state.notesCompared = []
         previous.append(state)
     }
 

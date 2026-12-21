@@ -8,6 +8,9 @@ nonisolated struct Detail: Hashable, Sendable {
         case country, catalogNumber, label, feature, decade, runout, pressingPlant, sleevePrinter
         /// Nick reads a whole runout, asked for or offered in reply to a runout question.
         case runoutReading
+        /// A yes/no question Claude found in Discogs' notes, asked only once
+        /// nothing else tells the releases apart.
+        case note
 
         static func < (a: Kind, b: Kind) -> Bool { a.rawValue < b.rawValue }
     }
@@ -18,6 +21,8 @@ nonisolated struct Detail: Hashable, Sendable {
     var value: String?
     /// For runout details, the side ("A", "B", …), or nil when Discogs doesn't say.
     var side: String?
+    /// For a note, the question as Claude worded it; `value` is its short name.
+    var asking: String?
 
     static let yes = "Yes"
     static let no = "No"
@@ -42,6 +47,7 @@ nonisolated struct Detail: Hashable, Sendable {
             if let side { return "Does the side \(side) runout include \u{201C}\(v)\u{201D}?" }
             return "Does either runout include \u{201C}\(v)\u{201D}?"
         case .runoutReading: return "Read me the \(side.map { "side \($0) " } ?? "")runout."
+        case .note: return asking ?? v
         }
     }
 
@@ -62,7 +68,7 @@ nonisolated struct Detail: Hashable, Sendable {
         // warns against it.
         case .decade: return "Not the \u{2117} year on the sleeve: skip if you\u{2019}re not sure."
         case .runoutReading: return "Etched in the smooth ring by the label."
-        case .catalogNumber, .label, .feature, .runout: return nil
+        case .catalogNumber, .label, .feature, .runout, .note: return nil
         }
     }
 
@@ -79,6 +85,7 @@ nonisolated struct Detail: Hashable, Sendable {
         case .decade: return "Pressed in"
         case .runout: return "\(side.map { "Side \($0) runout" } ?? "Runout") includes \u{201C}\(v)\u{201D}"
         case .runoutReading: return side.map { "Side \($0) runout" } ?? "Runout"
+        case .note: return v
         }
     }
 }

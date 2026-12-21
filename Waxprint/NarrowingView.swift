@@ -48,7 +48,9 @@ struct NarrowingView: View {
         _engine = State(initialValue: NarrowingEngine(candidates: results.map { Candidate(summary: $0) }))
     }
 
-    private var atResult: Bool { progress == nil && pendingDetails.isEmpty && (engine.match != nil || engine.nextQuestion() == nil) }
+    private var atResult: Bool {
+        progress == nil && pendingDetails.isEmpty && !pendingNotes && (engine.match != nil || engine.nextQuestion() == nil)
+    }
 
     private var voiceOn: Bool { voiceOverOn ? voiceOverListens : voiceSetting }
     private var handoff: Animation { reduceMotion ? .easeInOut(duration: 0.15) : .spring(duration: 0.35, bounce: 0.15) }
@@ -59,6 +61,8 @@ struct NarrowingView: View {
                 LoadingScreen(done: progress.done, total: progress.total, album: album)
             } else if !pendingDetails.isEmpty {
                 LoadingScreen(done: 0, total: pendingDetails.count, album: album)
+            } else if pendingNotes {
+                LoadingScreen(done: 0, total: engine.candidates.count, album: album, comparingNotes: true)
             } else if let match = engine.match {
                 MatchScreen(candidate: match, steps: engine.steps, start: results.count) { adding = match }
             } else if let question = engine.nextQuestion() {
@@ -98,6 +102,7 @@ struct NarrowingView: View {
         }
         .sheet(item: $adding) { AddToCollectionView(candidate: $0) }
         .task(id: pendingDetails) { await loadDetails(pendingDetails) }
+        .task(id: pendingNotes) { if pendingNotes { await compareNotes() } }
         .onChange(of: turnKey, initial: true) { newTurn() }
         .onChange(of: voiceOverOn) { newTurn() }
         .onDisappear {
@@ -379,5 +384,27 @@ struct NarrowingView: View {
         // Marked only now: changing pendingDetails earlier would cancel this load.
         tried.formUnion(ids)
         engine.attach(releases)
+    }
+
+    // MARK: Notes
+
+    /// Nothing left to ask would end on Can't tell apart: Claude compares
+    /// the notes first, if there's a key. The only Claude call in the app.
+    private var pendingNotes: Bool {
+        progress == nil && pendingDetails.isEmpty && model.claude != nil && engine.needsNotes
+    }
+
+    private func compareNotes() async {
+        guard let claude = model.claude else { return }
+        var questions: [NarrowingEngine.NoteQuestion] = []
+        do {
+            questions = try await claude.noteQuestions(engine.candidates)
+        } catch {
+            guard !Task.isCancelled else { return }
+            self.error = "Couldn\u{2019}t compare the notes: \(error.localizedDescription)"
+        }
+        guard !Task.isCancelled else { return }
+        // Recorded even when Claude failed or found nothing, so it isn't asked again.
+        withAnimation(handoff) { engine.addNotes(questions) }
     }
 }

@@ -5,6 +5,9 @@ import Observation
 @Observable
 final class AppModel {
     private(set) var discogs: DiscogsClient?
+    /// Nil without an Anthropic key; narrowing then ends on Can't tell apart
+    /// where Claude would have compared the notes.
+    private(set) var claude: ClaudeClient?
     /// Loaded once per launch (ADR 6).
     private(set) var folders: [CollectionFolder] = []
     private(set) var fields: [CollectionField] = []
@@ -25,6 +28,11 @@ final class AppModel {
         token = token ?? ProcessInfo.processInfo.environment["DISCOGS_TOKEN"]
         #endif
         discogs = token.map { DiscogsClient(token: $0) }
+        var key = Keychain.string(for: Keychain.anthropicAPIKey)
+        #if DEBUG
+        key = key ?? ProcessInfo.processInfo.environment["ANTHROPIC_API_KEY"]
+        #endif
+        claude = key.flatMap { $0.isEmpty ? nil : ClaudeClient(apiKey: $0) }
         adders = [:]
         folders = []
         fields = []

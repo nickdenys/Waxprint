@@ -1,4 +1,5 @@
 import AVFoundation
+import CryptoKit
 import Foundation
 import Synchronization
 import Testing
@@ -8,10 +9,6 @@ import Testing
 /// (scripts/fetch-testdata.sh), answering every question the way Nick's own copy would.
 struct NarrowingEngineTests {
     static let data = URL(filePath: #filePath).deletingLastPathComponent().appending(path: "TestData")
-
-    /// Wish You Were Here (2016): 9180570 matches it on every structured field;
-    /// only the notes differ (catalog number printed on the inner sleeve).
-    static let needsNotes: Set<Int> = [25885156]
 
     struct Record: Decodable { let release: Int; let barcode: String }
 
@@ -27,7 +24,7 @@ struct NarrowingEngineTests {
     /// Nick's answer: his release's single answer, or nil ("I can't tell") when
     /// Discogs lists several or none for it.
     static func answer(_ question: NarrowingEngine.Question, truth: Candidate, in engine: NarrowingEngine) -> String? {
-        let answers = DetailTable.build(engine.candidates)[question.detail]?[truth.id]
+        let answers = engine.answers(to: question.detail)[truth.id]
         guard let answers, answers.count == 1 else { return nil }
         return answers.first
     }
@@ -58,8 +55,28 @@ struct NarrowingEngineTests {
         return release
     }
 
+    /// Request hashes with no recorded reply; run scripts/record-claude.sh.
+    static let missingReplies = Mutex<Set<String>>([])
+
+    /// Claude's recorded reply comparing these releases' notes, keyed by a
+    /// hash of the request, so changing the prompt asks for a new recording.
+    /// A missing reply's request goes to TestData/claude/requests.
+    static func recordedNotes(_ candidates: [Candidate]) -> [NarrowingEngine.NoteQuestion] {
+        let body = ClaudeClient.notesRequest(candidates)
+        let key = SHA256.hash(data: body).prefix(8).map { String(format: "%02x", $0) }.joined()
+        let folder = data.appending(path: "claude")
+        guard let reply = try? Data(contentsOf: folder.appending(path: "\(key).json")) else {
+            try? FileManager.default.createDirectory(at: folder.appending(path: "requests"), withIntermediateDirectories: true)
+            try? body.write(to: folder.appending(path: "requests/\(key).json"))
+            missingReplies.withLock { _ = $0.insert(key) }
+            return []
+        }
+        return (try? ClaudeClient.noteQuestions(from: reply, candidates: candidates)) ?? []
+    }
+
     /// Asks and answers as Nick's copy would, loading full details once few
-    /// enough are left, as the app does.
+    /// enough are left and asking Claude about the notes when stuck, as the
+    /// app does.
     static func narrow(_ start: [Candidate], truth: Int) -> Outcome {
         var engine = NarrowingEngine(candidates: start)
         var asked = 0
@@ -67,7 +84,13 @@ struct NarrowingEngineTests {
             if engine.needsDetails {
                 engine.attach(engine.candidates.filter { $0.release == nil }.compactMap { details($0.id) })
             }
-            guard let question = engine.nextQuestion() else { break }
+            guard let question = engine.nextQuestion() else {
+                if engine.needsNotes {
+                    engine.addNotes(recordedNotes(engine.candidates))
+                    continue
+                }
+                break
+            }
             asked += 1
             let current = engine.candidates.first { $0.id == truth }
             if question.detail.kind == .runoutReading {
@@ -128,6 +151,8 @@ struct NarrowingEngineTests {
         }
         let missing = Self.missingDetails.withLock { $0 }
         #expect(missing.isEmpty, "add to TestData/details-needed.txt and rerun scripts/fetch-testdata.sh: \(missing.sorted())")
+        let unrecorded = Self.missingReplies.withLock { $0 }
+        #expect(unrecorded.isEmpty, "run scripts/record-claude.sh to record Claude's replies: \(unrecorded.sorted())")
         // The other six end side by side with Discogs entries that list a
         // subset of the same runouts, or that differ only in notes (docs/backlog.md).
         #expect(correct >= 4)
@@ -143,19 +168,17 @@ struct NarrowingEngineTests {
         var correct = 0, asked = 0
         for record in records {
             let outcome = try Self.run(record)
-            if Self.needsNotes.contains(record.release) {
-                withKnownIssue("Only Discogs' notes tell it apart from its twin release") {
-                    #expect(outcome.correct)
-                }
-            } else {
-                #expect(outcome.correct, "release \(record.release) ended with \(outcome.left) left after \(outcome.questions) questions")
-            }
+            // Wish You Were Here (25885156) differs from 9180570 only in its
+            // notes, so it relies on the recorded Claude reply.
+            #expect(outcome.correct, "release \(record.release) ended with \(outcome.left) left after \(outcome.questions) questions")
             #expect(!outcome.wrongSingle, "release \(record.release) ended on the wrong release")
             if outcome.correct { correct += 1 }
             asked += outcome.questions
         }
+        let unrecorded = Self.missingReplies.withLock { $0 }
+        #expect(unrecorded.isEmpty, "run scripts/record-claude.sh to record Claude's replies: \(unrecorded.sorted())")
         // Slice 2 is done when all 10 end on the right release with 5 questions or fewer on average.
-        #expect(correct == 10 - Self.needsNotes.count)
+        #expect(correct == 10)
         #expect(Double(asked) / 10 <= 5)
     }
 
@@ -227,7 +250,7 @@ struct NarrowingEngineTests {
 
     @Test func goingBackUndoesAnswersAndSkipsButKeepsLoadedDetails() throws {
         let records: [Record] = try Self.load("barcoded.json")
-        let record = try #require(records.first { !Self.needsNotes.contains($0.release) })
+        let record = try #require(records.first)
         let full = try Self.candidates(for: record.barcode)
         var engine = NarrowingEngine(candidates: full.map { Candidate(summary: $0.summary) })
         let first = try #require(engine.nextQuestion())

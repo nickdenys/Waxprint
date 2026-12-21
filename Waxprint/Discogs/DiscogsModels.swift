@@ -71,6 +71,9 @@ nonisolated struct Release: Decodable, Identifiable, Hashable, Sendable {
     let formats: [Format]?
     let identifiers: [Identifier]?
     let companies: [Company]?
+    /// Free text by Discogs users; tells some near-identical pressings apart
+    /// (“cat# on the inner sleeve”), and only Claude reads it.
+    var notes: String? = nil
 }
 
 nonisolated struct SearchPage: Decodable, Sendable {

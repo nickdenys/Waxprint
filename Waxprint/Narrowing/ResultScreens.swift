@@ -236,11 +236,13 @@ struct EvidenceList: View {
 }
 
 /// Details are loading: the record turns at 33⅓ while the count fills.
+/// Also shown while Claude compares the notes of the `total` releases left.
 struct LoadingScreen: View {
     let done: Int
     let total: Int
     /// The album, for the title pill.
     var album: (title: String, cover: URL?)?
+    var comparingNotes = false
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -251,17 +253,21 @@ struct LoadingScreen: View {
                     .frame(maxWidth: .infinity)
                     .padding(.top, Space.s8)
                 VStack(alignment: .leading, spacing: Space.s2) {
-                    Text("Loading release details").kicker().foregroundStyle(.textSecondary)
+                    Text(comparingNotes ? "Comparing Discogs notes" : "Loading release details").kicker().foregroundStyle(.textSecondary)
                     HStack(alignment: .firstTextBaseline, spacing: Space.s3) {
-                        Text(done, format: .number).displayFont(.countHeroSmall).foregroundStyle(.textPrimary)
+                        Text(comparingNotes ? total : done, format: .number).displayFont(.countHeroSmall).foregroundStyle(.textPrimary)
                             .contentTransition(reduceMotion ? .identity : .numericText())
-                        Text("of \(total)").font(.count).foregroundStyle(.textSecondary)
+                        Text(comparingNotes ? "releases left" : "of \(total)").font(.count).foregroundStyle(.textSecondary)
                     }
-                    ProgressView(value: Double(done), total: Double(max(total, 1)))
-                        .progressViewStyle(GrooveProgressStyle())
-                        .padding(.top, 10)
-                        .accessibilityLabel("Release details loaded")
-                    Text("This can take a minute. Details stay on this iPhone, so the next record from this album is quicker.")
+                    if !comparingNotes {
+                        ProgressView(value: Double(done), total: Double(max(total, 1)))
+                            .progressViewStyle(GrooveProgressStyle())
+                            .padding(.top, 10)
+                            .accessibilityLabel("Release details loaded")
+                    }
+                    Text(comparingNotes
+                         ? "Nothing in Discogs\u{2019} details tells these apart, so Claude is reading their notes for something you can check."
+                         : "This can take a minute. Details stay on this iPhone, so the next record from this album is quicker.")
                         .font(.body).foregroundStyle(.textSecondary)
                         .fixedSize(horizontal: false, vertical: true)
                         .padding(.top, 6)

@@ -22,6 +22,7 @@ struct DemoRoot: View {
             case "GReleases-empty": pushed { ReleasesScreen(heading: ("Night Ferry", "Sable Hours"), cover: Demo.ferry, results: [], emptyMessage: "Discogs lists no vinyl versions of this album. Another album in the search may be the one.", emptyAction: "Pick another album") }
             case "GReleases-error": pushed { ReleasesScreen(heading: ("Night Ferry", "Sable Hours"), cover: Demo.ferry, results: nil, error: "The Internet connection appears to be offline.") }
             case "GLoading": pushed { LoadingScreen(done: 16, total: 42, album: ("Night Ferry", Demo.ferry)) }
+            case "GLoading-notes": pushed { LoadingScreen(done: 0, total: 2, album: ("Night Ferry", Demo.ferry), comparingNotes: true) }
             case let q where q.hasPrefix("GQuestion"): pushed {
                 DemoQuestion(board: q)
                     .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("Stop and go to Start", systemImage: "xmark") {} } }

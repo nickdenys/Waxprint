@@ -10,7 +10,7 @@ Status: Todo
 
 Nick's part:
 
-- [ ] Claim the Max API credits (claude.ai → Settings → Billing → API credits), link a Console organization, and create an API key
+- [x] Claim the Max API credits (claude.ai → Settings → Billing → API credits), link a Console organization, and create an API key
 - [x] Create a Discogs personal access token (Discogs settings → Developers)
 - [x] Pick 20 test records, 10 with a barcode and 10 without (picked from the collection; see the table below)
 - [x] Confirm each test record's collection entry is the exact pressing you own, and that you have all 20 at hand
@@ -65,16 +65,16 @@ Status: Done. On Nick's iPhone (TestFlight build 1), scanning the 10 barcoded te
 
 ## Slice 2: Narrow down to one release with taps
 
-Status: Doing. The engine and screens work without Claude, using questions the app words itself. On the saved data, 9 of the 10 barcoded records end on the right release, with 1.7 questions on average and never a wrong single match. Wish You Were Here (25885156) ends beside 9180570: the two differ only in Discogs' notes (the catalog number printed on the inner sleeve), which the engine can't read. Claude reading the notes is the planned fix. The Claude client waits for the Anthropic API key.
+Status: Doing. The engine and screens word their own questions. Claude is called only when narrowing would otherwise end on "can't tell apart" and some of the releases left have Discogs notes: it reads the notes and returns yes/no questions with which releases each answer fits, and the engine asks them like any other (Nick's choice, to keep costs down). On the saved data, all 10 barcoded records now end on the right release, never on a wrong single match. Only Wish You Were Here (25885156) needs Claude: it differs from 9180570 only in its notes ("Is the catalog number printed low on the right side of the inner sleeve?"). That reply cost about 1,900 tokens on Haiku. The app needs the Anthropic API key in Settings for this; without it, narrowing ends on the comparison as before. Untested on Nick's iPhone.
 
 - [x] Narrowing engine: the candidate list, how each detail splits it, and the record of which answers kept each release
 - [x] Load full release details once 30 or fewer candidates are left, cached on disk
 - [x] Script that saves the barcode searches and release details for the 10 barcoded test records (`scripts/fetch-testdata.sh`)
-- [ ] Claude client using structured outputs: next question, and which candidates an answer fits
+- [ ] Claude client using structured outputs: next question, and which candidates an answer fits (done for questions from Discogs notes; the engine still words the other questions)
 - [ ] Question screen: big answer buttons, a text field, and "I can't tell" / "skip" (buttons and "I can't tell" are done; the text field needs Claude)
 - [x] Result screen with the evidence, plus the side-by-side comparison when the list stops shrinking
 - [x] Go back to the previous question, from the question, match, or comparison screen, keeping details already loaded
-- [ ] Unit tests for the engine on the saved test data, with recorded Claude replies (engine tests are done; recorded Claude replies come with the client)
+- [x] Unit tests for the engine on the saved test data, with recorded Claude replies (`scripts/record-claude.sh` records any missing reply)
 
 **Done when** all 10 barcoded test records end on the correct release, none ends on a wrong single release, and the app needs 5 questions or fewer on average.
 
@@ -110,7 +110,7 @@ Status: Doing. Everything is built and works against live Discogs data in the si
 - Duplicate entries for one pressing, where one lists a subset of the other's runouts: A Hard Day's Night (649306, 3 left), Let It Bleed (4730551, 2 left), and 2112 (13580485, 3 left once details load).
 - Pressings that differ only in notes and free-text format details, such as tax codes on the sleeve: Help! (9131502, 33 left), Tapestry (387851, 4 left), and Making Movies (945645, 5 left).
 
-Claude reading the notes, as for Wish You Were Here in slice 2, is the planned fix for the second kind. Typing a catalog number works on Nick's iPhone; saying it is untested.
+Claude reading the notes, as for Wish You Were Here in slice 2, can't fix the second kind: none of these releases has notes in the saved data, so the differences live only in free-text format details. Typing a catalog number works on Nick's iPhone; saying it is untested.
 
 The decade question is the main splitter in search data, but it's also the riskiest. A repress often prints only the album's original ℗ year, and a wrong decade removes Nick's release. The question tells him not to go by the ℗ year and to skip when unsure. The tests always answer with the release's Discogs year, so they can't catch this mistake.
 
